@@ -25,7 +25,7 @@ export function LanguageSwitcher({ locale, label, className }: { locale: Locale;
             aria-current={l === locale ? "true" : undefined}
             className={clsx(
               "inline-flex min-h-11 items-center px-1 transition-colors",
-              l === locale ? "font-semibold text-charcoal" : "text-brown hover:text-charcoal",
+              l === locale ? "font-semibold text-brown" : "text-muted hover:text-brown",
             )}
           >
             {localeLabel[l]}

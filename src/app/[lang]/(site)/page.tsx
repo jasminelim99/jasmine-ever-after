@@ -1,6 +1,6 @@
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { Hero } from "@/components/home/hero";
-import { QuickAccess } from "@/components/home/quick-access";
+import { FeatureIndex } from "@/components/home/feature-index";
 import { Glance } from "@/components/home/glance";
 import { HowItWorks } from "@/components/home/how-it-works";
 import { Inspiration } from "@/components/home/inspiration";
@@ -14,7 +14,7 @@ export default async function HomePage() {
   return (
     <>
       <Hero locale={locale} dict={dict} />
-      <QuickAccess locale={locale} dict={dict} />
+      <FeatureIndex locale={locale} dict={dict} />
       <Glance locale={locale} dict={dict} />
       <HowItWorks dict={dict} />
       <Inspiration dict={dict} />

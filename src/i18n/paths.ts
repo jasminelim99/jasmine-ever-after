@@ -7,5 +7,16 @@ export function href(locale: Locale, path = ""): string {
   return `/${locale}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-export const featureIds = ["dashboard", "budget", "guests", "checklist", "vendors", "assistant"] as const;
+export const featureIds = ["dashboard", "budget", "guests", "checklist", "vendors", "seating", "assistant"] as const;
+
+/** Where each planning tool lives inside the planner. */
+export const planPath: Record<FeatureId, string> = {
+  dashboard: "/plan",
+  budget: "/plan/budget",
+  guests: "/plan/guests",
+  checklist: "/plan/checklist",
+  vendors: "/plan/vendors",
+  seating: "/plan/seating",
+  assistant: "/plan/assistant",
+};
 export type FeatureId = (typeof featureIds)[number];

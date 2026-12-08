@@ -1,4 +1,14 @@
-import { CalendarCheck, LayoutGrid, MessageCircleHeart, Store, Users, Wallet, type LucideProps } from "lucide-react";
+import {
+  Armchair,
+  CalendarCheck,
+  LayoutGrid,
+  MessageCircleHeart,
+  Settings2,
+  Store,
+  Users,
+  Wallet,
+  type LucideProps,
+} from "lucide-react";
 
 const icons = {
   dashboard: LayoutGrid,
@@ -6,7 +16,9 @@ const icons = {
   guests: Users,
   checklist: CalendarCheck,
   vendors: Store,
+  seating: Armchair,
   assistant: MessageCircleHeart,
+  settings: Settings2,
 } as const;
 
 /** Thin line icon for each planning tool. */

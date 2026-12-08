@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Jasmine Ever After · Plan Your Dream Wedding",
-    "description": "A premium wedding planning platform: budget, guests, checklist, vendors and an AI wedding assistant, beautifully organised in one place."
+    "description": "A premium wedding planning platform: budget, guests, checklist, vendors, seating and an AI wedding assistant, thoughtfully organised in one place."
   },
   "brand": "Jasmine Ever After",
   "nav": {
@@ -11,30 +11,100 @@
     "inspiration": "Inspiration",
     "pricing": "Pricing",
     "login": "Log in",
-    "getStarted": "Get Started",
+    "getStarted": "Start Planning",
     "menu": "Open menu",
     "close": "Close menu",
     "language": "Language",
-    "allFeatures": "All features"
+    "allFeatures": "All features",
+    "main": "Main"
   },
   "features": {
-    "dashboard": { "title": "Wedding Dashboard", "short": "Dashboard", "line": "Your countdown, progress and next steps at a glance.", "points": ["Countdown to your day", "Overall planning progress", "Upcoming tasks and important dates"] },
-    "budget": { "title": "Budget Planner", "short": "Budget Planner", "line": "Plan, track and pay every ringgit with confidence.", "points": ["Estimated and actual costs by category", "Deposits, payments and balances", "Remaining budget, always up to date"] },
-    "guests": { "title": "Guest List", "short": "Guest List", "line": "Invitations, RSVPs and dietary needs in one list.", "points": ["Group guests by family, friends or work", "Track invited, pending, confirmed and declined", "Search and filter in seconds"] },
-    "checklist": { "title": "Wedding Checklist", "short": "Checklist", "line": "A timeline of tasks, dated from your wedding day.", "points": ["Suggested milestones from your date", "Priorities, due dates and notes", "Add, edit and tick off anything"] },
-    "vendors": { "title": "Vendor Management", "short": "Vendors", "line": "Quotes, contacts and payments for every vendor.", "points": ["Every vendor's contact in one place", "Quoted and agreed prices side by side", "Payment status for each booking"] },
-    "assistant": { "title": "AI Wedding Assistant", "short": "AI Assistant", "line": "Thoughtful answers to your planning questions.", "points": ["Planning, budget and guest questions", "Traditions and timelines", "Answers in English or 中文"] }
+    "dashboard": {
+      "title": "Wedding Dashboard",
+      "short": "Dashboard",
+      "line": "Your countdown, progress and next steps at a glance.",
+      "points": [
+        "Countdown to your day",
+        "Overall planning progress",
+        "Upcoming tasks and important dates"
+      ]
+    },
+    "budget": {
+      "title": "Budget Planner",
+      "short": "Budget",
+      "line": "Plan, track and pay every ringgit with confidence.",
+      "points": [
+        "Estimated and actual costs by category",
+        "What has been paid so far",
+        "Remaining budget, always up to date"
+      ]
+    },
+    "guests": {
+      "title": "Guest Management",
+      "short": "Guests",
+      "line": "Invitations, RSVPs and dietary needs in one list.",
+      "points": [
+        "Group guests by family, friends or work",
+        "Track who is attending",
+        "Dietary requirements at a glance"
+      ]
+    },
+    "checklist": {
+      "title": "Checklist & Timeline",
+      "short": "Checklist",
+      "line": "Every task, dated and in order, from today to your day.",
+      "points": [
+        "A suggested timeline from your date",
+        "Deadlines grouped month by month",
+        "Add, edit and tick off anything"
+      ]
+    },
+    "vendors": {
+      "title": "Vendor Management",
+      "short": "Vendors",
+      "line": "Contacts, quotes and payments for every vendor.",
+      "points": [
+        "Every vendor's contact in one place",
+        "Quoted and agreed prices side by side",
+        "Payment status and notes"
+      ]
+    },
+    "seating": {
+      "title": "Seating Arrangement",
+      "short": "Seating",
+      "line": "Tables and guests, arranged with ease.",
+      "points": [
+        "Create tables and set the seats",
+        "Seat guests who are attending",
+        "See who still needs a place"
+      ]
+    },
+    "assistant": {
+      "title": "AI Wedding Assistant",
+      "short": "AI Assistant",
+      "line": "Thoughtful answers to your planning questions.",
+      "points": [
+        "Planning, budget and guest questions",
+        "Traditions and timelines",
+        "Answers in English or 中文"
+      ]
+    }
   },
   "hero": {
     "title": "Plan Your Dream Wedding",
-    "subtitle": "Everything you need to plan your special day, beautifully organised in one place.",
+    "subtitle": "Everything you need to create a beautiful celebration, thoughtfully organised in one place.",
     "primary": "Start Planning",
     "secondary": "Explore Features",
-    "alt": "A bride and groom embracing beneath her veil in a golden field"
+    "alt": "A bride in a full white gown holding white roses beside sunlit arched windows"
+  },
+  "index": {
+    "title": "Seven tools. One calm place.",
+    "line": "Everything a wedding asks of you, gently in order.",
+    "open": "Discover"
   },
   "glance": {
     "title": "Your Wedding at a Glance",
-    "line": "Everything that matters, the moment you sign in.",
+    "line": "A private journal that keeps everything in view.",
     "sample": "Sample wedding",
     "couple": "Mei & Adam",
     "daysToGo": "days to go",
@@ -47,34 +117,85 @@
     "spent": "Spent",
     "remaining": "Remaining",
     "tasks": [
-      { "title": "Book the venue", "done": true },
-      { "title": "Choose the photographer", "done": true },
-      { "title": "Cake tasting", "done": false, "when": "Sat, 14 Dec" },
-      { "title": "Send invitations", "done": false, "when": "Fri, 3 Jan" }
+      {
+        "title": "Book the venue",
+        "done": true
+      },
+      {
+        "title": "Choose the photographer",
+        "done": true
+      },
+      {
+        "title": "Cake tasting",
+        "done": false,
+        "when": "Sat, 19 Dec"
+      },
+      {
+        "title": "Send invitations",
+        "done": false,
+        "when": "Fri, 9 Apr"
+      }
     ],
     "importantDates": [
-      { "title": "Engagement dinner", "when": "21 Dec" },
-      { "title": "Venue balance due", "when": "15 Feb" },
-      { "title": "Final dress fitting", "when": "29 May" }
+      {
+        "title": "Engagement dinner",
+        "when": "20 Dec"
+      },
+      {
+        "title": "Venue balance due",
+        "when": "15 Feb"
+      },
+      {
+        "title": "Final dress fitting",
+        "when": "29 May"
+      }
     ],
-    "alt": "A long reception table dressed with flowers and candles"
+    "alt": "A smiling bride and groom in white, standing together by a bright window"
   },
   "how": {
     "title": "How It Works",
     "steps": [
-      { "title": "Tell Us About Your Wedding", "line": "Your date, your budget, your vision.", "alt": "Hands with wedding rings resting on a peach rose bouquet" },
-      { "title": "Organise Your Wedding Plan", "line": "Tasks, guests and vendors fall into place.", "alt": "A ceremony aisle lined with roses and garden chairs" },
-      { "title": "Enjoy Your Journey to Your Big Day", "line": "Less stress, more moments worth keeping.", "alt": "Newlyweds kissing as guests throw confetti" }
+      {
+        "title": "Tell Us About Your Wedding",
+        "line": "Your date, your budget, your vision.",
+        "alt": "An engagement ring in an open box among soft white flowers"
+      },
+      {
+        "title": "Organise Your Wedding Plan",
+        "line": "Tasks, guests and vendors fall into place.",
+        "alt": "Handwritten wedding stationery with blush flowers on white paper"
+      },
+      {
+        "title": "Enjoy Your Journey",
+        "line": "Less stress, more moments worth keeping.",
+        "alt": "A groom twirling his bride beneath willow trees by a lake"
+      }
     ]
   },
   "inspiration": {
     "title": "Wedding Inspiration",
     "line": "Four moods to begin your story.",
     "styles": {
-      "classic": { "title": "Classic Elegance", "alt": "A bride holding a soft blush bouquet beside the groom" },
-      "minimal": { "title": "Modern Minimalist", "alt": "A bright, minimal loft with sheer white curtains" },
-      "garden": { "title": "Garden Romance", "alt": "A ceremony arch draped in fabric and flowers outdoors" },
-      "luxury": { "title": "Luxury Glamour", "alt": "A grand ballroom set with round tables and chandeliers" }
+      "classic": {
+        "title": "Classic Elegance",
+        "line": "Timeless lace, white roses, soft light.",
+        "alt": "A bride in a lace gown holding a white bouquet beneath greenery"
+      },
+      "minimal": {
+        "title": "Modern Minimalist",
+        "line": "Clean lines and quiet, airy spaces.",
+        "alt": "A ceremony space with flowing white drapes and gold chairs"
+      },
+      "garden": {
+        "title": "Garden Romance",
+        "line": "Blooms, open sky and golden afternoons.",
+        "alt": "A garden arch woven with blush and white roses"
+      },
+      "luxury": {
+        "title": "Luxury Glamour",
+        "line": "Grand florals and mirrored aisles.",
+        "alt": "A mirrored aisle framed by tall white floral arches"
+      }
     }
   },
   "vendors": {
@@ -90,21 +211,39 @@
       "florists": "Florists",
       "planners": "Wedding Planners",
       "boutiques": "Bridal Boutiques"
+    },
+    "alts": {
+      "venues": "A seaside ceremony with a round floral arch and white-draped chairs",
+      "photographers": "A camera screen framing a bride and groom",
+      "videographers": "A videographer filming with a camera gimbal",
+      "makeup": "A bride with soft makeup holding white roses",
+      "florists": "A bride holding a bouquet of blush peonies",
+      "planners": "A long reception table dressed with white flowers",
+      "boutiques": "A white wedding gown hanging by a bright window"
     }
   },
   "assistant": {
     "title": "Your AI Wedding Assistant",
-    "line": "Ask anything about planning, budgets, guests or traditions.",
+    "line": "Ask anything about planning, budgets, guests or traditions, in English or 中文.",
     "cta": "Ask Your Wedding Assistant",
     "demo": "Demo preview",
     "try": "Try a question",
     "name": "Wedding Assistant",
     "questions": [
-      { "q": "When should we send invitations?", "a": "Most couples send invitations six to eight weeks before the wedding, with save-the-dates four to six months ahead. Would you like a simple timeline for the rest of your stationery?" },
-      { "q": "How do we start our budget?", "a": "Begin with your total, then give the largest share to venue and catering, which are usually the biggest costs. Keep about 10% aside for surprises. What total are you working with?" },
-      { "q": "Can you recommend a florist?", "a": "I can't recommend specific vendors yet. I can help you prepare questions for florists and compare their quotes in your Vendors list." }
+      {
+        "q": "When should we send invitations?",
+        "a": "Most couples send invitations six to eight weeks before the wedding, with save-the-dates four to six months ahead. Would you like a simple timeline for the rest of your stationery?"
+      },
+      {
+        "q": "How do we start our budget?",
+        "a": "Begin with your total, then give the largest share to venue and catering, which are usually the biggest costs. Keep about 10% aside for surprises. What total are you working with?"
+      },
+      {
+        "q": "Can you recommend a florist?",
+        "a": "I can't recommend specific vendors yet. I can help you prepare questions for florists and compare their quotes in your Vendors list."
+      }
     ],
-    "alt": "Two gold wedding bands on ivory linen"
+    "alt": "A white floral centrepiece with candles on a reception table"
   },
   "pricing": {
     "title": "One Payment. Forever Yours.",
@@ -113,7 +252,7 @@
     "priceSoon": "Launch price announced soon",
     "once": "one-time payment",
     "includes": [
-      "Every planning tool",
+      "All seven planning tools",
       "Your wedding data kept private",
       "English and 中文",
       "AI Wedding Assistant with a fair monthly limit"
@@ -122,9 +261,9 @@
     "cta": "Start Planning"
   },
   "closing": {
-    "title": "Your forever begins here",
+    "title": "Your Forever Begins Here",
     "cta": "Start Planning",
-    "alt": "A bride and groom walking hand in hand across hills at dusk"
+    "alt": "A garden ceremony aisle lined with white flowers beneath a wide summer sky"
   },
   "footer": {
     "tagline": "Weddings, beautifully organised.",
@@ -136,33 +275,345 @@
     "faq": "FAQ",
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
-    "photos": "Photography: Unsplash (placeholder images)",
+    "photos": "Photography: Pexels (placeholder images)",
     "rights": "© 2026 Jasmine Ever After"
   },
   "pages": {
-    "features": { "title": "Features", "line": "Six tools, one calm place." },
+    "features": {
+      "title": "Features",
+      "line": "Seven tools, one calm place.",
+      "open": "Open {name}"
+    },
     "about": {
       "title": "About Us",
       "body": [
         "Jasmine Ever After is a wedding planning platform created for couples in Malaysia who want planning to feel as beautiful as the day itself.",
-        "Budget, guests, checklist, vendors and a helpful assistant, all in one elegant place, in English and 中文."
+        "Budget, guests, checklist, vendors, seating and a helpful assistant, all in one elegant place, in English and 中文."
       ]
     },
     "faq": {
       "title": "Frequently Asked Questions",
       "items": [
-        { "q": "What does lifetime access mean?", "a": "You pay once and keep access to the platform. There are no monthly or yearly fees." },
-        { "q": "Is the AI assistant unlimited?", "a": "No. It has a fair monthly usage limit, because it relies on third-party AI services." },
-        { "q": "Which languages are supported?", "a": "English and Simplified Chinese, across the whole platform. Switch at any time." },
-        { "q": "Is our wedding information private?", "a": "Yes. Only you can see your wedding plan." },
-        { "q": "Can we use it on our phones?", "a": "Yes. It works beautifully on iPhone, iPad and desktop." },
-        { "q": "Which currency is used?", "a": "Malaysian ringgit (RM) by default." }
+        {
+          "q": "What does lifetime access mean?",
+          "a": "You pay once and keep access to the platform. There are no monthly or yearly fees."
+        },
+        {
+          "q": "Is the AI assistant unlimited?",
+          "a": "No. It has a fair monthly usage limit, because it relies on third-party AI services."
+        },
+        {
+          "q": "Which languages are supported?",
+          "a": "English and Simplified Chinese, across the whole platform. Switching language never changes your wedding data."
+        },
+        {
+          "q": "Where is our plan saved today?",
+          "a": "Until accounts open, your plan is saved privately in your own browser on this device. You can download a copy at any time from Settings."
+        },
+        {
+          "q": "Can we use it on our phones?",
+          "a": "Yes. It works beautifully on iPhone, iPad and desktop."
+        },
+        {
+          "q": "Which currency is used?",
+          "a": "Malaysian ringgit (RM) by default."
+        }
       ]
     },
-    "contact": { "title": "Contact", "body": "Our contact details will be published here before launch." },
-    "privacy": { "title": "Privacy Policy", "body": "Our privacy policy is being prepared and will be published before launch." },
-    "terms": { "title": "Terms & Conditions", "body": "Our terms and conditions are being prepared and will be published before launch." },
-    "accounts": { "title": "Accounts open soon", "body": "Sign-up and log-in are almost ready. Please check back soon.", "back": "Back to home" },
-    "notFound": { "title": "Page not found", "back": "Back to home" }
+    "contact": {
+      "title": "Contact",
+      "body": "Our contact details will be published here before launch."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "body": "Our privacy policy is being prepared and will be published before launch."
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "body": "Our terms and conditions are being prepared and will be published before launch."
+    },
+    "accounts": {
+      "title": "Accounts open soon",
+      "body": "Sign-up and log-in are almost ready. Meanwhile, you can begin your plan now: it is saved privately on this device.",
+      "plan": "Start planning on this device",
+      "back": "Back to home",
+      "alt": "Wedding rings resting on a bouquet of white roses"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "back": "Back to home"
+    }
+  },
+  "app": {
+    "nav": {
+      "label": "Planner",
+      "settings": "Settings",
+      "site": "Back to website",
+      "menu": "Open planner menu",
+      "close": "Close planner menu"
+    },
+    "storage": {
+      "note": "Saved privately on this device",
+      "detail": "Until accounts open, your plan lives in this browser only. Download a copy from Settings to keep it safe.",
+      "sample": "You are exploring a sample wedding. Changes are saved on this device.",
+      "startOwn": "Start my own plan",
+      "unavailable": "This browser is blocking storage, so changes can't be saved. Private browsing is the usual cause."
+    },
+    "common": {
+      "add": "Add",
+      "save": "Save",
+      "cancel": "Cancel",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirmDelete": "Delete “{name}”?",
+      "search": "Search",
+      "all": "All",
+      "notes": "Notes",
+      "name": "Name",
+      "date": "Date",
+      "amount": "Amount",
+      "optional": "optional",
+      "loading": "Opening your wedding journal…",
+      "viewAll": "View all",
+      "total": "Total",
+      "noResults": "Nothing matches your search.",
+      "required": "Please fill in this field."
+    },
+    "setup": {
+      "title": "Let's begin your wedding journal",
+      "line": "A few details now. You can change everything later.",
+      "partnerA": "Your name",
+      "partnerB": "Your partner's name",
+      "date": "Wedding date",
+      "venue": "Venue",
+      "budget": "Total budget",
+      "suggested": "Add a suggested checklist, timed from our wedding date",
+      "start": "Create our plan",
+      "or": "or",
+      "sample": "Explore with a sample wedding",
+      "alt": "A smiling bride and groom in white by a bright window"
+    },
+    "dashboard": {
+      "welcome": "Welcome back,",
+      "daysToGo": "days to go",
+      "dayToGo": "day to go",
+      "today": "Today is your wedding day",
+      "passed": "Married on",
+      "noDate": "Choose your wedding date",
+      "noDateLine": "Your countdown and timeline begin with it.",
+      "setDate": "Set the date",
+      "progress": "Planning progress",
+      "tasksDone": "{done} of {total} tasks done",
+      "noTasks": "Add your first task to see progress.",
+      "upcoming": "Next steps",
+      "noUpcoming": "Nothing is due. Enjoy the calm.",
+      "overdue": "Overdue",
+      "budget": "Budget",
+      "spent": "Spent",
+      "of": "of",
+      "remaining": "Remaining",
+      "over": "Over budget by {amount}",
+      "noBudget": "Set your total budget to see what remains.",
+      "guests": "Guests",
+      "attending": "attending",
+      "invitedOf": "{n} on the list",
+      "vendors": "Vendors",
+      "booked": "{n} booked",
+      "seating": "Seating",
+      "seated": "{n} of {total} seated",
+      "photoAdd": "Add your photo",
+      "photoChange": "Change photo",
+      "photoError": "That photo couldn't be used. Please try a JPEG or PNG image."
+    },
+    "budget": {
+      "line": "Every ringgit, planned and accounted for.",
+      "total": "Total budget",
+      "estimated": "Estimated",
+      "actual": "Actual",
+      "paid": "Paid",
+      "remaining": "Remaining",
+      "remainingHint": "Total budget minus actual costs",
+      "add": "Add expense",
+      "item": "Expense",
+      "category": "Category",
+      "empty": "No expenses yet. Add your first, such as the venue deposit.",
+      "editTotal": "Edit total budget",
+      "categories": {
+        "venue": "Venue",
+        "catering": "Catering",
+        "attire": "Attire",
+        "beauty": "Hair & makeup",
+        "photography": "Photography",
+        "videography": "Videography",
+        "flowers": "Flowers",
+        "decor": "Décor",
+        "entertainment": "Music & entertainment",
+        "stationery": "Stationery",
+        "rings": "Rings",
+        "cake": "Cake",
+        "transport": "Transport",
+        "gifts": "Gifts & favours",
+        "other": "Other"
+      }
+    },
+    "guests": {
+      "line": "Everyone you love, and whether they're coming.",
+      "add": "Add guest",
+      "group": "Group",
+      "rsvp": "RSVP",
+      "dietary": "Dietary needs",
+      "table": "Table",
+      "noTable": "Not seated",
+      "searchPlaceholder": "Search guests",
+      "empty": "Your guest list is empty. Add the first name.",
+      "summary": {
+        "total": "Guests",
+        "confirmed": "Attending",
+        "pending": "Awaiting reply",
+        "declined": "Declined"
+      },
+      "groups": {
+        "family": "Family",
+        "friends": "Friends",
+        "work": "Work",
+        "other": "Other"
+      },
+      "statuses": {
+        "notInvited": "Not invited yet",
+        "invited": "Awaiting reply",
+        "confirmed": "Attending",
+        "declined": "Declined"
+      },
+      "diets": {
+        "none": "No requirements",
+        "vegetarian": "Vegetarian",
+        "vegan": "Vegan",
+        "halal": "Halal",
+        "noBeef": "No beef",
+        "noPork": "No pork",
+        "allergy": "Allergy (see notes)"
+      }
+    },
+    "checklist": {
+      "line": "Your timeline, month by month.",
+      "add": "Add task",
+      "task": "Task",
+      "due": "Due date",
+      "noDate": "No date yet",
+      "overdue": "Overdue",
+      "filters": {
+        "open": "To do",
+        "done": "Done",
+        "all": "All"
+      },
+      "empty": "No tasks here yet.",
+      "addSuggested": "Add suggested tasks",
+      "markDone": "Mark “{name}” done",
+      "markOpen": "Mark “{name}” not done",
+      "templates": {
+        "setBudget": "Agree on your total budget",
+        "guestDraft": "Draft the guest list",
+        "bookVenue": "Book the venue",
+        "bookPhotographer": "Book the photographer",
+        "bookVideographer": "Book the videographer",
+        "chooseAttire": "Choose your wedding attire",
+        "bookMakeup": "Book hair and makeup",
+        "bookFlorist": "Book the florist",
+        "saveTheDates": "Send save-the-dates",
+        "chooseRings": "Choose your wedding rings",
+        "orderCake": "Order the wedding cake",
+        "sendInvitations": "Send invitations",
+        "seatingPlan": "Finalise the seating plan",
+        "finalFitting": "Final dress fitting",
+        "confirmVendors": "Confirm times with every vendor"
+      }
+    },
+    "vendors": {
+      "line": "Your chosen vendors, quotes and payments.",
+      "add": "Add vendor",
+      "category": "Category",
+      "contact": "Contact person",
+      "phone": "Phone",
+      "email": "Email",
+      "quote": "Quoted",
+      "agreed": "Agreed price",
+      "payment": "Payment",
+      "empty": "No vendors yet. Add the first one you're talking to.",
+      "totals": {
+        "vendors": "Vendors",
+        "agreed": "Agreed total",
+        "paid": "Fully paid"
+      },
+      "statuses": {
+        "none": "Not paid",
+        "deposit": "Deposit paid",
+        "paid": "Paid in full"
+      },
+      "categories": {
+        "venue": "Venue",
+        "catering": "Catering",
+        "photography": "Photographer",
+        "videography": "Videographer",
+        "makeup": "Makeup artist",
+        "florist": "Florist",
+        "decor": "Décor",
+        "attire": "Bridal boutique",
+        "entertainment": "Music & entertainment",
+        "cake": "Cake",
+        "stationery": "Stationery",
+        "planner": "Wedding planner",
+        "transport": "Transport",
+        "other": "Other"
+      }
+    },
+    "seating": {
+      "line": "Tables for everyone attending.",
+      "addTable": "Add table",
+      "tableName": "Table name",
+      "seats": "Seats",
+      "defaultName": "Table {n}",
+      "seated": "{n} of {total} seats",
+      "assign": "Seat a guest",
+      "choose": "Choose a guest",
+      "remove": "Remove {name} from this table",
+      "full": "This table is full.",
+      "unseated": "Still to be seated",
+      "allSeated": "Everyone attending has a seat.",
+      "empty": "No tables yet. Add your first table.",
+      "noGuests": "Add guests and mark who is attending to seat them.",
+      "deleteHint": "Guests at this table become unseated."
+    },
+    "assistant": {
+      "line": "Ask in English or 中文. I reply in the language you write in.",
+      "badge": "Demo mode",
+      "demoNote": "Answers come from a small built-in planning guide until the AI service is connected.",
+      "placeholder": "Ask about invitations, budget, timeline…",
+      "send": "Send",
+      "you": "You",
+      "name": "Wedding Assistant",
+      "suggestions": [
+        "When should we send invitations?",
+        "How should we split our budget?",
+        "How many tables do we need?",
+        "Can you recommend a florist?"
+      ],
+      "intro": "Hello. I'm here to help with your planning questions: timelines, budgets, guests and traditions.",
+      "clear": "Clear conversation",
+      "typing": "Writing a reply…"
+    },
+    "settings": {
+      "line": "Your details, your photo and your data.",
+      "details": "Wedding details",
+      "saved": "Saved",
+      "data": "Your data",
+      "export": "Download a copy",
+      "exportHint": "A file with your whole plan, for safekeeping.",
+      "reset": "Delete this plan",
+      "resetHint": "Removes the plan from this device. This can't be undone.",
+      "resetConfirm": "Delete your whole plan from this device?",
+      "removePhoto": "Remove our photo",
+      "photo": "Our photo",
+      "photoHint": "Change it from the dashboard."
+    }
   }
 }

@@ -34,7 +34,9 @@ Marketing (public):
 Auth:
 - `/login`, `/signup`, `/forgot-password`, `/onboarding` (couple names, date, location, budget, currency)
 
-App (signed in, private):
+App (built Dec 2026 at `/[lang]/plan/*`; saved on the device until accounts and Supabase arrive,
+then the same screens move behind sign-in):
+- `/plan/seating` Seating Arrangement (added to V1 by the owner)
 - `/app` Wedding Dashboard (features 1 and 2: countdown, progress, milestones, budget summary, upcoming tasks, important dates, quick access)
 - `/app/budget` Budget Planner
 - `/app/guests` Guest Management
@@ -97,8 +99,13 @@ dated from the wedding date at onboarding; the couple can edit, complete or dele
 
 ## 7. Photography
 Licensed photography only, no cartoon or AI-looking images. Preferred: the owner's own or purchased
-photos. Interim: licensed stock (e.g. Unsplash licence) with credits recorded in `docs/PHOTO-CREDITS.md`,
+photos. Interim: licensed stock (currently Pexels placeholders) with credits recorded in `docs/PHOTO-CREDITS.md`,
 marked for replacement. Images served through next/image, sized per device.
+
+## 7b. Interim storage and assistant (redesign, Dec 2026)
+- `src/lib/plan/`: types, selectors (all dashboard figures), templates, sample wedding and a
+  `useSyncExternalStore` store over localStorage. Replacing the store with Supabase calls keeps every screen unchanged.
+- `src/lib/assistant/`: `AssistantProvider` interface; `demo.ts` is the only provider until AI Flow is configured.
 
 ## 8. Stages
 1. Inspect and propose architecture (this document).

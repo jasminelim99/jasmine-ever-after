@@ -1,43 +1,53 @@
 /**
  * Every photograph the site uses, in one place.
- * To use your own photography: put the file in /public/images/ and change `src` here.
- * Current files are licensed Unsplash stand-ins (Unsplash License: free for commercial use).
- * `unsplash` keeps the original image id so each source can be traced.
+ * To use your own photography: put the file in /public/images/ and change `src` (and size) here.
+ * Current files are licensed Pexels stand-ins (Pexels License: free for commercial use).
+ * `pexels` keeps the original photo id so each source can be traced: https://www.pexels.com/photo/<id>/
  */
 export type SiteImage = {
   src: string;
   width: number;
   height: number;
-  unsplash?: string;
+  pexels?: number;
   /** Focal point for cropping, as CSS object-position. */
   focus?: string;
 };
 
-const stock = (file: string, width: number, height: number, unsplash: string, focus?: string): SiteImage => ({
-  src: `/images/stock/${file}`,
+const photo = (file: string, width: number, height: number, pexels: number, focus?: string): SiteImage => ({
+  src: `/images/photos/${file}`,
   width,
   height,
-  unsplash,
+  pexels,
   focus,
 });
 
 export const images = {
-  hero: stock("hero-couple-veil.jpg", 2200, 3100, "photo-1546032996-6dfacbacbf3f", "50% 30%"),
-  glance: stock("reception-long-table.jpg", 2000, 1333, "photo-1519225421980-715cb0215aed", "50% 50%"),
-  howTell: stock("rings-bouquet-hands.jpg", 1400, 933, "photo-1465495976277-4387d4b0b4c6", "40% 50%"),
-  howOrganise: stock("ceremony-aisle.jpg", 1400, 934, "photo-1469371670807-013ccf25f16a", "60% 50%"),
-  howEnjoy: stock("confetti-celebration.jpg", 1400, 2100, "photo-1583939003579-730e3918a45a", "50% 35%"),
-  styleClassic: stock("style-classic.jpg", 1400, 935, "photo-1550005809-91ad75fb315f", "45% 50%"),
-  styleMinimal: stock("style-minimal.jpg", 1400, 2100, "photo-1513278974582-3e1b4a4fa21e", "50% 60%"),
-  styleGarden: stock("style-garden.jpg", 1400, 935, "photo-1529636798458-92182e662485", "35% 50%"),
-  styleLuxury: stock("style-luxury.jpg", 1400, 904, "photo-1519167758481-83f550bb49b3", "50% 50%"),
-  vendorVenues: stock("venue-lakeside.jpg", 1200, 798, "photo-1505944357431-27579db47558", "50% 50%"),
-  vendorPhotographers: stock("couple-beach.jpg", 1200, 1800, "photo-1537633552985-df8429e8048b", "50% 40%"),
-  vendorVideographers: stock("couple-walking-dusk.jpg", 2200, 1467, "photo-1532712938310-34cb3982ef74", "53% 70%"),
-  vendorMakeup: stock("bride-bouquet-detail.jpg", 1200, 1800, "photo-1525258946800-98cfd641d0de", "50% 30%"),
-  vendorFlorists: stock("bouquet.jpg", 1200, 800, "photo-1494955870715-979ca4f13bf0", "60% 50%"),
-  vendorPlanners: stock("ceremony-aisle.jpg", 1400, 934, "photo-1469371670807-013ccf25f16a", "40% 50%"),
-  vendorBoutiques: stock("bridal-gown.jpg", 1200, 1800, "photo-1594552072238-b8a33785b261", "50% 50%"),
-  assistant: stock("rings-ivory.jpg", 1600, 1067, "photo-1606800052052-a08af7148866", "50% 50%"),
-  closing: stock("couple-walking-dusk.jpg", 2200, 1467, "photo-1532712938310-34cb3982ef74", "53% 75%"),
+  hero: photo("bride-white-arches.jpg", 2600, 1733, 5729135, "46% 40%"),
+  couple: photo("couple-white-studio.jpg", 1600, 2400, 5729053, "50% 30%"),
+  howTell: photo("ring-box-cream.jpg", 1400, 1883, 16975985, "50% 45%"),
+  howOrganise: photo("stationery-flatlay.jpg", 1400, 1750, 11503480, "50% 50%"),
+  howEnjoy: photo("couple-dancing-lake.jpg", 1800, 1112, 9061879, "52% 40%"),
+  styleClassic: photo("bride-bouquet-greenery.jpg", 1400, 2099, 9197321, "50% 40%"),
+  styleMinimal: photo("ceremony-white-drapes.jpg", 1400, 2100, 11450795, "50% 50%"),
+  styleGarden: photo("garden-floral-arch.jpg", 1400, 2097, 5039336, "50% 45%"),
+  styleLuxury: photo("floral-arches-mirror-aisle.jpg", 1400, 1866, 38951530, "50% 50%"),
+  vendorVenues: photo("beach-floral-arch.jpg", 1600, 1067, 2788494, "50% 45%"),
+  vendorPhotographers: photo("camera-viewfinder.jpg", 1200, 1800, 17057198, "50% 50%"),
+  vendorVideographers: photo("videographer-gimbal.jpg", 1200, 1800, 14978585, "50% 40%"),
+  vendorMakeup: photo("bride-white-roses.jpg", 1400, 918, 863098, "62% 40%"),
+  vendorFlorists: photo("blush-peony-bouquet.jpg", 1200, 1800, 4969982, "50% 55%"),
+  vendorPlanners: photo("reception-long-table.jpg", 1600, 1068, 35985198, "45% 50%"),
+  vendorBoutiques: photo("gown-by-window.jpg", 1200, 1800, 4374417, "50% 45%"),
+  assistant: photo("white-centerpiece.jpg", 1600, 1068, 29040917, "50% 50%"),
+  closing: photo("garden-ceremony-chairs.jpg", 1600, 1065, 35985249, "50% 48%"),
+  cake: photo("white-rose-cake.jpg", 1400, 1022, 1702373, "50% 50%"),
+  tableNumber: photo("table-number-centerpiece.jpg", 1400, 935, 29040932, "40% 55%"),
+  rings: photo("rings-white-roses.jpg", 1400, 2100, 13662186, "50% 50%"),
+  indexDashboard: photo("couple-floral-wall.jpg", 1400, 2100, 6291011, "50% 35%"),
+  indexGuests: photo("couple-beach-walk.jpg", 2600, 1735, 10733485, "50% 55%"),
+  indexChecklist: photo("rings-gold-leaf.jpg", 1400, 2100, 10133743, "50% 40%"),
+  indexVendors: photo("gown-bouquet-meadow.jpg", 1400, 2098, 1721944, "50% 40%"),
+  indexAssistant: photo("garden-ceremony-sky.jpg", 1800, 1198, 35985252, "45% 60%"),
 } satisfies Record<string, SiteImage>;
+
+export type ImageKey = keyof typeof images;

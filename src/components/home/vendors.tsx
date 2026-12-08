@@ -5,28 +5,26 @@ import { images } from "@/lib/images";
 import { VendorStrip } from "./vendor-strip";
 
 export function Vendors({ locale, dict }: { locale: Locale; dict: Dictionary }) {
-  const c = dict.vendors.categories;
+  const v = dict.vendors;
   const items = [
-    { key: "venues", label: c.venues, image: images.vendorVenues },
-    { key: "photographers", label: c.photographers, image: images.vendorPhotographers },
-    { key: "videographers", label: c.videographers, image: images.vendorVideographers },
-    { key: "makeup", label: c.makeup, image: images.vendorMakeup },
-    { key: "florists", label: c.florists, image: images.vendorFlorists },
-    { key: "planners", label: c.planners, image: images.vendorPlanners },
-    { key: "boutiques", label: c.boutiques, image: images.vendorBoutiques },
-  ];
+    { key: "venues", image: images.vendorVenues },
+    { key: "photographers", image: images.vendorPhotographers },
+    { key: "videographers", image: images.vendorVideographers },
+    { key: "makeup", image: images.vendorMakeup },
+    { key: "florists", image: images.vendorFlorists },
+    { key: "planners", image: images.vendorPlanners },
+    { key: "boutiques", image: images.vendorBoutiques },
+  ] as const;
   return (
-    <section id="vendors" className="bg-charcoal text-ivory">
-      <div className="mx-auto max-w-[1320px] px-5 pt-24 pb-20 sm:px-8 lg:pt-32">
-        <VendorStrip
-          title={dict.vendors.title}
-          line={dict.vendors.line}
-          prev={dict.vendors.prev}
-          next={dict.vendors.next}
-          link={href(locale, "/features#vendors")}
-          items={items}
-        />
-      </div>
+    <section id="vendors" className="overflow-hidden bg-beige py-24 lg:py-36">
+      <VendorStrip
+        title={v.title}
+        line={v.line}
+        prev={v.prev}
+        next={v.next}
+        link={href(locale, "/features#vendors")}
+        items={items.map((i) => ({ key: i.key, label: v.categories[i.key], alt: v.alts[i.key], image: i.image }))}
+      />
     </section>
   );
 }

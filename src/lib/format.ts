@@ -38,3 +38,24 @@ export function percent(part: number, whole: number): number {
   if (whole <= 0) return 0;
   return Math.min(100, Math.max(0, Math.round((part / whole) * 100)));
 }
+
+/** "19 Dec" / "12月19日" */
+export function formatShortDate(date: Date, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale[locale], { day: "numeric", month: "short" }).format(date);
+}
+
+/** "Sat, 19 Dec 2026" / "2026年12月19日周六" */
+export function formatMediumDate(date: Date, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale[locale], { weekday: "short", day: "numeric", month: "short", year: "numeric" }).format(date);
+}
+
+/** "June 2027" / "2027年6月" */
+export function formatMonthYear(date: Date, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale[locale], { month: "long", year: "numeric" }).format(date);
+}
+
+/** The symbol shown before amount fields, e.g. "RM" for MYR. */
+export function currencySymbol(locale: Locale, currency: string = DEFAULT_CURRENCY): string {
+  const parts = new Intl.NumberFormat(intlLocale[locale], { style: "currency", currency, currencyDisplay: "narrowSymbol" }).formatToParts(0);
+  return parts.find((p) => p.type === "currency")?.value ?? currency;
+}

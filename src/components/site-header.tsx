@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type MouseEvent as ReactMouseEvent } from "react";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
 import { ChevronDown, Menu, X } from "lucide-react";
@@ -10,6 +10,11 @@ import { href } from "@/i18n/paths";
 import { Logo } from "./logo";
 import { LanguageSwitcher } from "./language-switcher";
 import { FeatureIcon } from "./feature-icon";
+
+const subscribeScroll = (cb: () => void) => {
+  window.addEventListener("scroll", cb, { passive: true });
+  return () => window.removeEventListener("scroll", cb);
+};
 
 type Labels = {
   brand: string;
@@ -77,16 +82,24 @@ export function SiteHeader({
     }
   };
   const isHome = pathname === `/${locale}`;
+  // Over the homepage photograph the bar is clear; it settles into ivory once you scroll.
+  const scrolled = useSyncExternalStore(subscribeScroll, () => window.scrollY > 24, () => false);
+  const clear = isHome && !scrolled && !open && !drop;
   const links = [
     { label: labels.vendors, to: href(locale, "/#vendors") },
     { label: labels.inspiration, to: href(locale, "/#inspiration") },
     { label: labels.pricing, to: href(locale, "/#pricing") },
   ];
-  const navLinkBase = "relative min-h-11 whitespace-nowrap items-center text-[15px] text-charcoal/85 transition-colors hover:text-charcoal";
+  const navLinkBase = "relative min-h-11 whitespace-nowrap items-center text-[15px] text-brown/85 transition-colors hover:text-brown";
   const navLink = `${navLinkBase} inline-flex`;
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/70 bg-ivory/90 backdrop-blur-md">
+    <header
+      className={clsx(
+        "sticky top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-500",
+        clear ? "border-transparent bg-transparent" : "border-line/70 bg-ivory/90 backdrop-blur-md",
+      )}
+    >
       <div className="mx-auto flex h-[76px] max-w-[1320px] items-center gap-6 px-5 sm:px-8">
         <Logo home={href(locale)} label={labels.brand} />
 
@@ -112,19 +125,19 @@ export function SiteHeader({
             <div
               id="features-menu"
               hidden={!drop}
-              className="absolute top-full left-1/2 mt-3 w-[560px] -translate-x-1/2 rounded-card border border-line bg-ivory p-3 shadow-soft"
+              className="absolute top-full left-1/2 mt-3 w-[600px] -translate-x-1/2 rounded-card border border-line bg-paper p-3 shadow-float"
             >
               <ul className="grid grid-cols-2 gap-1">
                 {features.map((f) => (
                   <li key={f.id}>
                     <Link
                       href={href(locale, `/features#${f.id}`)}
-                      className="flex gap-3 rounded-xl p-3 transition-colors hover:bg-cream"
+                      className="flex gap-3 rounded-xl p-3 transition-colors hover:bg-beige"
                     >
-                      <FeatureIcon id={f.id} className="mt-0.5 shrink-0 text-brown" size={22} />
+                      <FeatureIcon id={f.id} className="mt-0.5 shrink-0 text-muted" size={22} />
                       <span>
                         <span className="block text-[15px] font-medium">{f.title}</span>
-                        <span className="mt-0.5 block text-[13px] leading-snug text-brown">{f.line}</span>
+                        <span className="mt-0.5 block text-[13px] leading-snug text-muted">{f.line}</span>
                       </span>
                     </Link>
                   </li>
@@ -132,7 +145,7 @@ export function SiteHeader({
               </ul>
               <Link
                 href={href(locale, "/features")}
-                className="mt-1 flex min-h-11 items-center justify-center rounded-xl text-[14px] text-brown hover:bg-cream hover:text-charcoal"
+                className="mt-1 flex min-h-11 items-center justify-center rounded-xl text-[14px] text-muted hover:bg-beige hover:text-brown"
               >
                 {labels.allFeatures}
               </Link>
@@ -151,8 +164,8 @@ export function SiteHeader({
             {labels.login}
           </Link>
           <Link
-            href={href(locale, "/signup")}
-            className="hidden min-h-11 items-center rounded-full bg-brown px-6 text-[14px] font-medium text-ivory transition-colors hover:bg-charcoal sm:inline-flex"
+            href={href(locale, "/plan")}
+            className="hidden min-h-11 items-center rounded-full bg-brown px-6 text-[14px] font-medium text-ivory transition-colors duration-500 hover:bg-[#3e332c] sm:inline-flex"
           >
             {labels.getStarted}
           </Link>
@@ -178,12 +191,12 @@ export function SiteHeader({
           <Link href={href(locale)} className="border-b border-line py-4 font-serif text-[28px]">
             {labels.home}
           </Link>
-          <p className="pt-5 pb-2 text-[13px] text-brown">{labels.features}</p>
+          <p className="pt-5 pb-2 text-[13px] text-muted">{labels.features}</p>
           <ul className="grid grid-cols-2 gap-x-4 border-b border-line pb-4">
             {features.map((f) => (
               <li key={f.id}>
                 <Link href={href(locale, `/features#${f.id}`)} className="flex min-h-12 items-center gap-3 text-[16px]">
-                  <FeatureIcon id={f.id} size={20} className="shrink-0 text-brown" />
+                  <FeatureIcon id={f.id} size={20} className="shrink-0 text-muted" />
                   {f.title}
                 </Link>
               </li>
@@ -198,7 +211,7 @@ export function SiteHeader({
             <Link href={href(locale, "/login")} className="flex min-h-12 items-center justify-center rounded-full border border-brown/50">
               {labels.login}
             </Link>
-            <Link href={href(locale, "/signup")} className="flex min-h-12 items-center justify-center rounded-full bg-brown text-ivory">
+            <Link href={href(locale, "/plan")} className="flex min-h-12 items-center justify-center rounded-full bg-brown text-ivory">
               {labels.getStarted}
             </Link>
           </div>

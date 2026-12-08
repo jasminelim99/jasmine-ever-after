@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { Check } from "lucide-react";
+import clsx from "clsx";
+import { ArrowRight, Check } from "lucide-react";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
-import { featureIds, href } from "@/i18n/paths";
+import { featureIds, href, planPath } from "@/i18n/paths";
+import { featureArt } from "@/lib/feature-art";
 import { FeatureIcon } from "@/components/feature-icon";
 import { ButtonLink } from "@/components/ui/button-link";
+import { Photo } from "@/components/ui/photo";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
@@ -13,32 +16,44 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function FeaturesPage() {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   return (
-    <section className="mx-auto max-w-[1240px] px-5 pt-20 pb-28 sm:px-8 lg:pt-28">
-      <h1 className="rise text-display">{dict.pages.features.title}</h1>
-      <p className="rise rise-2 mt-5 text-[18px] text-brown">{dict.pages.features.line}</p>
-      <div className="mt-16 grid gap-x-12 md:grid-cols-2">
-        {featureIds.map((id) => {
+    <>
+      <section className="mx-auto max-w-[1320px] px-5 pt-20 pb-10 sm:px-8 lg:pt-28">
+        <h1 className="rise text-display">{dict.pages.features.title}</h1>
+        <p className="rise rise-2 mt-5 max-w-md text-[18px] text-muted">{dict.pages.features.line}</p>
+      </section>
+      <div className="mx-auto max-w-[1320px] px-5 pb-28 sm:px-8">
+        {featureIds.map((id, i) => {
           const f = dict.features[id];
           return (
-            <article key={id} id={id} className="reveal scroll-mt-28 border-t border-line py-10">
-              <FeatureIcon id={id} size={34} className="text-brown" />
-              <h2 className="mt-5 text-[34px] leading-tight">{f.title}</h2>
-              <p className="mt-2 text-[17px] text-brown">{f.line}</p>
-              <ul className="mt-5 space-y-2">
-                {f.points.map((p) => (
-                  <li key={p} className="flex gap-3 text-[16px]">
-                    <Check size={18} strokeWidth={1.5} className="mt-1 shrink-0 text-taupe" aria-hidden="true" />
-                    {p}
-                  </li>
-                ))}
-              </ul>
+            <article
+              key={id}
+              id={id}
+              className="grid scroll-mt-28 items-center gap-10 border-t border-line py-14 md:grid-cols-2 md:gap-16 lg:py-20"
+            >
+              <div className={clsx("curtain zoom relative aspect-[5/4] overflow-hidden rounded-card bg-beige", i % 2 && "md:order-2")}>
+                <Photo image={featureArt[id]} alt="" sizes="(min-width: 768px) 50vw, 100vw" />
+              </div>
+              <div className="reveal">
+                <FeatureIcon id={id} size={30} className="text-muted" />
+                <h2 className="mt-5 text-h2">{f.title}</h2>
+                <p className="mt-4 text-[18px] text-muted">{f.line}</p>
+                <ul className="mt-7 space-y-3">
+                  {f.points.map((p) => (
+                    <li key={p} className="flex gap-3 text-[16px]">
+                      <Check size={18} strokeWidth={1.5} className="mt-0.5 shrink-0 text-muted" aria-hidden="true" />
+                      {p}
+                    </li>
+                  ))}
+                </ul>
+                <ButtonLink href={href(locale, planPath[id])} variant="outline" className="group mt-9">
+                  {dict.pages.features.open.replace("{name}", f.title)}
+                  <ArrowRight size={16} strokeWidth={1.5} aria-hidden="true" className="transition-transform duration-500 group-hover:translate-x-1" />
+                </ButtonLink>
+              </div>
             </article>
           );
         })}
       </div>
-      <div className="mt-10 text-center">
-        <ButtonLink href={href(locale, "/signup")}>{dict.hero.primary}</ButtonLink>
-      </div>
-    </section>
+    </>
   );
 }

@@ -18,8 +18,10 @@ Read these before any work:
 - The owner communicates in English and Chinese (mixed); explain in plain, non-technical language.
 
 ## Brand (Modern Minimalist Luxury + editorial wedding photography)
-- Colours: Warm Ivory #F8F5F0, Soft Cream #F3EEE7, Champagne Beige #E8DDD1, Soft Taupe #A89585,
-  Warm Brown #766457, Charcoal #292522. Ivory/cream dominate; taupe/brown for buttons, icons, borders.
+- Colours (redesign, Dec 2026): Warm Ivory #F7F3EC, Light Beige #EFE8DF, Soft Champagne #E9DED0,
+  Soft Taupe #D8C9B8, Elegant Brown #51443B, white/paper #FFFDF9. Everything stays bright: brown only for
+  type, buttons and selected contrast; no dark section backgrounds. Tokens live in `src/app/globals.css` (`@theme`).
+- Photos: bright natural light, ivory/white/blush, no dark or yellow images, no AI faces, never repeat a photo.
 - Avoid: emerald green as dominant, bright pink, neon, saturated colours, heavy gradients,
   excessive florals, cartoon illustrations, cluttered or generic SaaS dashboards, AI-looking images.
 - Type: elegant serif for headings (Cormorant Garamond / Playfair Display / DM Serif Display),
@@ -38,11 +40,12 @@ Read these before any work:
 - The app (dashboard and tools) stays practical: concise labels, clear charts, easy navigation.
 
 ## Version 1.0 scope
-Seven app features: Wedding Dashboard; Countdown & Progress; Budget Planner; Guest Management;
-Wedding Checklist; Vendor Management (private organiser, not a marketplace); AI Wedding Assistant
+Seven features (redesign brief, Dec 2026): Wedding Dashboard (with countdown and progress); Budget Planner;
+Guest Management; Checklist & Timeline; Vendor Management (private organiser, not a marketplace);
+Seating Arrangement (added back to V1 by the owner); AI Wedding Assistant
 (Q&A over an approved knowledge base via the owner's external "AI Flow" backend; not an autonomous agent).
 
-NOT in v1 (possible v2): Seating Arrangement, Wedding Website Builder, Digital Invitations,
+NOT in v1 (possible v2): Wedding Website Builder, Digital Invitations,
 Wedding Photo Storage, Advanced Wedding Day Schedule.
 
 ## Commercial model
@@ -58,5 +61,13 @@ not yet chosen: keep checkout configurable.
     user-facing text in components. `src/proxy.ts` redirects bare paths using the `jea_locale` cookie or browser language.
     The dashboard, forms, notifications and AI assistant must use the same dictionaries; the assistant replies in the user's locale.
   - Currency: MYR (RM) default via `src/lib/format.ts` (`formatMoney` takes any ISO currency for later markets).
-  - Photos: one manifest, `src/lib/images.ts`; files in `public/images/stock/`; credits in `docs/PHOTO-CREDITS.md`.
+  - Photos: one manifest, `src/lib/images.ts`; files in `public/images/photos/` (Pexels placeholders); credits in `docs/PHOTO-CREDITS.md`.
   - Still placeholders: lifetime price, contact email, social links, Privacy/Terms text, login/signup (Stage 3).
+- Full redesign (brief "Complete Website Redesign", Dec 2026): done on `claude/v1-build`, awaiting owner review.
+  - Planner at `/[lang]/plan/*`: dashboard plus the six feature screens, all working. Until Supabase exists the plan is
+    one JSON document in this browser's localStorage (`jea:plan:v1`, `src/lib/plan/store.ts`), labelled honestly in the UI;
+    a clearly marked sample wedding can be explored. Language is display-only: switching never changes stored data
+    (template tasks and default table names are stored as ids/blank and translated at render).
+  - Every figure on the dashboard is computed from plan data (`src/lib/plan/selectors.ts`); never show invented statistics.
+  - AI assistant: `src/lib/assistant/` provider interface; only the demo provider exists (built-in bilingual guide,
+    replies in the language the question is written in). Swap in the AI Flow provider once its endpoint and key are given.

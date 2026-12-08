@@ -6,34 +6,36 @@ import { pricing } from "@/lib/pricing";
 import { formatMoney } from "@/lib/format";
 import { ButtonLink } from "@/components/ui/button-link";
 
+/** One statement, one offer. */
 export function Pricing({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const p = dict.pricing;
-  const price = pricing.lifetime.amount;
+  const price = pricing.lifetime.amount === null ? null : formatMoney(pricing.lifetime.amount, locale, pricing.lifetime.currency);
   return (
-    <section id="pricing" className="bg-cream">
-      <div className="mx-auto grid max-w-[1320px] items-center gap-12 px-5 py-24 sm:px-8 lg:grid-cols-2 lg:py-32">
-        <div className="reveal">
-          <h2 className="text-display max-w-[11ch]">{p.title}</h2>
-          <p className="mt-6 max-w-[26rem] text-[17px] text-brown">{p.line}</p>
+    <section id="pricing" className="mx-auto max-w-[1320px] px-5 py-24 text-center sm:px-8 lg:py-36">
+      <h2 className="reveal mx-auto max-w-4xl text-display">{p.title}</h2>
+      <p className="reveal mx-auto mt-6 max-w-md text-[17px] text-muted">{p.line}</p>
+
+      <div className="reveal mx-auto mt-16 grid max-w-5xl overflow-hidden rounded-card border border-line bg-paper text-left shadow-paper md:grid-cols-[1fr_1.15fr]">
+        <div className="flex flex-col justify-between gap-10 bg-beige/60 p-8 sm:p-12">
+          <div>
+            <p className="text-[14px] text-muted">{p.plan}</p>
+            <p className="mt-4 font-serif text-[40px] leading-[1.05] sm:text-[46px]">{price ?? p.priceSoon}</p>
+            {price && <p className="mt-2 text-[14px] text-muted">{p.once}</p>}
+          </div>
+          <ButtonLink href={href(locale, "/plan")} className="w-full sm:w-auto sm:self-start">
+            {p.cta}
+          </ButtonLink>
         </div>
-        <div className="reveal rounded-[1.75rem] border border-line bg-ivory p-8 shadow-soft sm:p-12">
-          <p className="text-[14px] font-semibold text-brown">{p.plan}</p>
-          <p className="mt-4 font-serif text-[clamp(2.2rem,4vw,3.2rem)] leading-none">
-            {price === null ? p.priceSoon : formatMoney(price, locale, pricing.lifetime.currency)}
-          </p>
-          {price !== null && <p className="mt-2 text-[14px] text-brown">{p.once}</p>}
-          <ul className="mt-8 space-y-3">
+        <div className="p-8 sm:p-12">
+          <ul className="space-y-5">
             {p.includes.map((item) => (
-              <li key={item} className="flex gap-3 text-[16px]">
-                <Check size={18} strokeWidth={1.5} className="mt-1 shrink-0 text-brown" aria-hidden="true" />
+              <li key={item} className="flex gap-4 text-[16px]">
+                <Check size={18} strokeWidth={1.5} className="mt-0.5 shrink-0 text-muted" aria-hidden="true" />
                 {item}
               </li>
             ))}
           </ul>
-          <p className="mt-8 border-t border-line pt-5 text-[13px] leading-relaxed text-brown">{p.aiNote}</p>
-          <ButtonLink href={href(locale, "/signup")} className="mt-8 w-full">
-            {p.cta}
-          </ButtonLink>
+          <p className="mt-10 border-t border-line pt-6 text-[13px] leading-relaxed text-muted">{p.aiNote}</p>
         </div>
       </div>
     </section>

@@ -1,28 +1,40 @@
 # Photo credits
 
-All photographs are **temporary stand-ins** from Unsplash, used under the
-[Unsplash License](https://unsplash.com/license): free for commercial use, no permission needed.
-Attribution is not required, but photographer names will be added here once confirmed.
+All photographs are **placeholder images** from [Pexels](https://www.pexels.com), used under the
+[Pexels License](https://www.pexels.com/license/): free for commercial use, no attribution required.
+They will be replaced with licensed or original wedding photography before launch.
 
-To replace a photo with your own: add the file under `public/images/` and change its `src` in `src/lib/images.ts`.
+Rules for photos (redesign brief): bright natural light, ivory, white and blush; no dark or yellow images;
+no AI-generated faces; no photo used twice on the site.
 
-| Slot | File | Unsplash image |
+To replace a photo: put the new file in `public/images/photos/` and change its slot in `src/lib/images.ts`
+(width, height and optional focus point). Nothing else needs to change.
+
+| Slot | File | Pexels photo |
 |---|---|---|
-| `hero` | `public/images/stock/hero-couple-veil.jpg` | `photo-1546032996-6dfacbacbf3f` (https://images.unsplash.com/photo-1546032996-6dfacbacbf3f) |
-| `glance` | `public/images/stock/reception-long-table.jpg` | `photo-1519225421980-715cb0215aed` (https://images.unsplash.com/photo-1519225421980-715cb0215aed) |
-| `howTell` | `public/images/stock/rings-bouquet-hands.jpg` | `photo-1465495976277-4387d4b0b4c6` (https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6) |
-| `howOrganise` | `public/images/stock/ceremony-aisle.jpg` | `photo-1469371670807-013ccf25f16a` (https://images.unsplash.com/photo-1469371670807-013ccf25f16a) |
-| `howEnjoy` | `public/images/stock/confetti-celebration.jpg` | `photo-1583939003579-730e3918a45a` (https://images.unsplash.com/photo-1583939003579-730e3918a45a) |
-| `styleClassic` | `public/images/stock/style-classic.jpg` | `photo-1550005809-91ad75fb315f` (https://images.unsplash.com/photo-1550005809-91ad75fb315f) |
-| `styleMinimal` | `public/images/stock/style-minimal.jpg` | `photo-1513278974582-3e1b4a4fa21e` (https://images.unsplash.com/photo-1513278974582-3e1b4a4fa21e) |
-| `styleGarden` | `public/images/stock/style-garden.jpg` | `photo-1529636798458-92182e662485` (https://images.unsplash.com/photo-1529636798458-92182e662485) |
-| `styleLuxury` | `public/images/stock/style-luxury.jpg` | `photo-1519167758481-83f550bb49b3` (https://images.unsplash.com/photo-1519167758481-83f550bb49b3) |
-| `vendorVenues` | `public/images/stock/venue-lakeside.jpg` | `photo-1505944357431-27579db47558` (https://images.unsplash.com/photo-1505944357431-27579db47558) |
-| `vendorPhotographers` | `public/images/stock/couple-beach.jpg` | `photo-1537633552985-df8429e8048b` (https://images.unsplash.com/photo-1537633552985-df8429e8048b) |
-| `vendorVideographers` | `public/images/stock/couple-walking-dusk.jpg` | `photo-1532712938310-34cb3982ef74` (https://images.unsplash.com/photo-1532712938310-34cb3982ef74) |
-| `vendorMakeup` | `public/images/stock/bride-bouquet-detail.jpg` | `photo-1525258946800-98cfd641d0de` (https://images.unsplash.com/photo-1525258946800-98cfd641d0de) |
-| `vendorFlorists` | `public/images/stock/bouquet.jpg` | `photo-1494955870715-979ca4f13bf0` (https://images.unsplash.com/photo-1494955870715-979ca4f13bf0) |
-| `vendorPlanners` | `public/images/stock/ceremony-aisle.jpg` | `photo-1469371670807-013ccf25f16a` (https://images.unsplash.com/photo-1469371670807-013ccf25f16a) |
-| `vendorBoutiques` | `public/images/stock/bridal-gown.jpg` | `photo-1594552072238-b8a33785b261` (https://images.unsplash.com/photo-1594552072238-b8a33785b261) |
-| `assistant` | `public/images/stock/rings-ivory.jpg` | `photo-1606800052052-a08af7148866` (https://images.unsplash.com/photo-1606800052052-a08af7148866) |
-| `closing` | `public/images/stock/couple-walking-dusk.jpg` | `photo-1532712938310-34cb3982ef74` (https://images.unsplash.com/photo-1532712938310-34cb3982ef74) |
+| `hero` | `public/images/photos/bride-white-arches.jpg.jpg` | [5729135](https://www.pexels.com/photo/5729135/) |
+| `couple` | `public/images/photos/couple-white-studio.jpg.jpg` | [5729053](https://www.pexels.com/photo/5729053/) |
+| `howTell` | `public/images/photos/ring-box-cream.jpg.jpg` | [16975985](https://www.pexels.com/photo/16975985/) |
+| `howOrganise` | `public/images/photos/stationery-flatlay.jpg.jpg` | [11503480](https://www.pexels.com/photo/11503480/) |
+| `howEnjoy` | `public/images/photos/couple-dancing-lake.jpg.jpg` | [9061879](https://www.pexels.com/photo/9061879/) |
+| `styleClassic` | `public/images/photos/bride-bouquet-greenery.jpg.jpg` | [9197321](https://www.pexels.com/photo/9197321/) |
+| `styleMinimal` | `public/images/photos/ceremony-white-drapes.jpg.jpg` | [11450795](https://www.pexels.com/photo/11450795/) |
+| `styleGarden` | `public/images/photos/garden-floral-arch.jpg.jpg` | [5039336](https://www.pexels.com/photo/5039336/) |
+| `styleLuxury` | `public/images/photos/floral-arches-mirror-aisle.jpg.jpg` | [38951530](https://www.pexels.com/photo/38951530/) |
+| `vendorVenues` | `public/images/photos/beach-floral-arch.jpg.jpg` | [2788494](https://www.pexels.com/photo/2788494/) |
+| `vendorPhotographers` | `public/images/photos/camera-viewfinder.jpg.jpg` | [17057198](https://www.pexels.com/photo/17057198/) |
+| `vendorVideographers` | `public/images/photos/videographer-gimbal.jpg.jpg` | [14978585](https://www.pexels.com/photo/14978585/) |
+| `vendorMakeup` | `public/images/photos/bride-white-roses.jpg.jpg` | [863098](https://www.pexels.com/photo/863098/) |
+| `vendorFlorists` | `public/images/photos/blush-peony-bouquet.jpg.jpg` | [4969982](https://www.pexels.com/photo/4969982/) |
+| `vendorPlanners` | `public/images/photos/reception-long-table.jpg.jpg` | [35985198](https://www.pexels.com/photo/35985198/) |
+| `vendorBoutiques` | `public/images/photos/gown-by-window.jpg.jpg` | [4374417](https://www.pexels.com/photo/4374417/) |
+| `assistant` | `public/images/photos/white-centerpiece.jpg.jpg` | [29040917](https://www.pexels.com/photo/29040917/) |
+| `closing` | `public/images/photos/garden-ceremony-chairs.jpg.jpg` | [35985249](https://www.pexels.com/photo/35985249/) |
+| `cake` | `public/images/photos/white-rose-cake.jpg.jpg` | [1702373](https://www.pexels.com/photo/1702373/) |
+| `tableNumber` | `public/images/photos/table-number-centerpiece.jpg.jpg` | [29040932](https://www.pexels.com/photo/29040932/) |
+| `rings` | `public/images/photos/rings-white-roses.jpg.jpg` | [13662186](https://www.pexels.com/photo/13662186/) |
+| `indexDashboard` | `public/images/photos/couple-floral-wall.jpg.jpg` | [6291011](https://www.pexels.com/photo/6291011/) |
+| `indexGuests` | `public/images/photos/couple-beach-walk.jpg.jpg` | [10733485](https://www.pexels.com/photo/10733485/) |
+| `indexChecklist` | `public/images/photos/rings-gold-leaf.jpg.jpg` | [10133743](https://www.pexels.com/photo/10133743/) |
+| `indexVendors` | `public/images/photos/gown-bouquet-meadow.jpg.jpg` | [1721944](https://www.pexels.com/photo/1721944/) |
+| `indexAssistant` | `public/images/photos/garden-ceremony-sky.jpg.jpg` | [35985252](https://www.pexels.com/photo/35985252/) |

@@ -8,7 +8,7 @@ export default async function FaqPage() {
       <div className="divide-y divide-line border-y border-line">
         {dict.pages.faq.items.map((item, i) => (
           <details key={item.q} open={i === 0} className="group py-2">
-            <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 font-serif text-[22px] text-charcoal">
+            <summary className="flex min-h-12 cursor-pointer list-none items-center justify-between gap-4 font-serif text-[22px] text-brown">
               {item.q}
               <span aria-hidden="true" className="text-taupe transition-transform group-open:rotate-45">+</span>
             </summary>
