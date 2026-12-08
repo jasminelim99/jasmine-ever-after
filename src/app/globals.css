@@ -17,6 +17,8 @@
   --color-paper: #fffdf9;
   --color-cream: #fbf8f3;
   --color-champagne-soft: #f3ebe0;
+  /* Champagne gold: the dashboard's mid tone, for accents, fills and active states (not small text). */
+  --color-gold: #b49f8b;
   --color-blush: #e8cfc6;
 
   --font-serif: var(--font-cormorant), var(--font-noto-serif-sc), "Songti SC", Georgia, serif;

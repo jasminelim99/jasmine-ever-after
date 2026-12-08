@@ -13,7 +13,7 @@ export default async function AssessmentPage() {
   const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   const a = dict.assessment;
   return (
-    <section className="relative overflow-hidden bg-[linear-gradient(180deg,var(--color-ivory)_0%,var(--color-cream)_55%,var(--color-ivory)_100%)]">
+    <section className="relative overflow-hidden bg-[radial-gradient(ellipse_at_top,var(--color-champagne-soft)_0%,transparent_60%),linear-gradient(180deg,var(--color-cream)_0%,var(--color-ivory)_70%,var(--color-champagne-soft)_100%)]">
       <div className="mx-auto max-w-[920px] px-5 pt-14 pb-24 sm:px-8 sm:pt-20 lg:pb-32">
         <div className="mb-10 text-center sm:mb-14">
           <p className="rise eyebrow eyebrow-center">{dict.eyebrows.assessment}</p>

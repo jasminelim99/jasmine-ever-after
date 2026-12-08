@@ -5,7 +5,7 @@ import { Check } from "lucide-react";
 import type { ComponentProps, ReactNode } from "react";
 
 export const control =
-  "w-full min-h-13 rounded-soft border bg-paper px-4 text-[16px] text-brown placeholder:text-muted/60 transition-[border-color,box-shadow] duration-300 focus:border-brown/60 focus:shadow-[0_0_0_4px_rgb(216_201_184/0.35)] focus:outline-none disabled:bg-cream disabled:text-muted";
+  "w-full min-h-13 rounded-soft border bg-paper px-4 text-[16px] text-brown placeholder:text-muted/60 transition-[border-color,box-shadow] duration-300 focus:border-gold focus:shadow-[0_0_0_4px_rgb(180_159_139/0.22)] focus:outline-none disabled:bg-cream disabled:text-muted";
 
 /** Label, the control, then a hint or the error underneath. */
 export function Question({
@@ -110,8 +110,8 @@ export function ChoiceCard({
         "group relative flex cursor-pointer items-center gap-3 rounded-soft border text-[15px] leading-snug transition-[background-color,border-color,box-shadow] duration-300 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-brown/50",
         compact ? "min-h-12 px-4 py-2.5" : "min-h-15 px-4 py-3.5",
         checked
-          ? "border-brown/70 bg-champagne-soft shadow-[0_10px_24px_-18px_rgb(81_68_59/0.55)]"
-          : "border-line bg-paper hover:border-taupe hover:bg-cream",
+          ? "border-gold bg-[linear-gradient(135deg,var(--color-champagne-soft),var(--color-champagne))] shadow-[0_12px_26px_-18px_rgb(81_68_59/0.5)]"
+          : "border-line bg-paper hover:border-gold/60 hover:bg-champagne-soft/60",
       )}
     >
       <input type={type} className="sr-only" name={name} value={value} checked={checked} onChange={onChange} />
@@ -120,7 +120,7 @@ export function ChoiceCard({
         className={clsx(
           "flex size-5 shrink-0 items-center justify-center border transition-colors duration-300",
           type === "radio" ? "rounded-full" : "rounded-[6px]",
-          checked ? "border-brown bg-brown text-ivory" : "border-taupe bg-paper",
+          checked ? "border-brown bg-brown text-ivory" : "border-gold/70 bg-paper",
         )}
       >
         {checked && (type === "radio" ? <span className="size-1.5 rounded-full bg-ivory" /> : <Check size={13} strokeWidth={2.2} />)}

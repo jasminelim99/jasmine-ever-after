@@ -178,9 +178,15 @@ export function Assessment({
             const current = n === index;
             return (
               <li key={name} aria-current={current ? "step" : undefined}>
-                <span className={clsx("block h-[3px] rounded-full transition-colors duration-500", done || current ? "bg-brown" : "bg-taupe/60", current && "bg-brown/80")} />
+                <span className="block h-[3px] overflow-hidden rounded-full bg-champagne">
+                  <span className={clsx("block h-full rounded-full bg-[linear-gradient(90deg,var(--color-gold),var(--color-brown))] transition-[width] duration-700", done || current ? "w-full" : "w-0")} />
+                </span>
                 <span className={clsx("mt-2.5 hidden items-center gap-1.5 text-[13px] sm:flex", current ? "text-brown" : "text-muted")}>
-                  {done && <Check size={13} strokeWidth={2} aria-hidden="true" />}
+                  {done && (
+                    <span aria-hidden="true" className="flex size-4 items-center justify-center rounded-full bg-gold text-paper">
+                      <Check size={10} strokeWidth={2.6} />
+                    </span>
+                  )}
                   {name}
                 </span>
               </li>
@@ -196,9 +202,10 @@ export function Assessment({
           if (step === "review") submit();
           else next();
         }}
-        className="rounded-card border border-line bg-paper p-6 shadow-paper sm:p-10 lg:p-12"
+        className="overflow-hidden rounded-card border border-line bg-paper p-6 shadow-paper sm:p-10 lg:p-12"
       >
-        <header className="border-b border-line pb-7">
+        <header className="-mx-6 -mt-6 border-b border-line bg-[linear-gradient(135deg,var(--color-champagne-soft)_0%,var(--color-cream)_55%,var(--color-paper)_100%)] px-6 pt-7 pb-7 sm:-mx-10 sm:-mt-10 sm:px-10 sm:pt-10 lg:-mx-12 lg:-mt-12 lg:px-12 lg:pt-12">
+          {step !== "review" && <p aria-hidden="true" className="mb-3 font-serif text-[30px] leading-none text-gold lining-nums">{String(step).padStart(2, "0")}</p>}
           <h2 ref={heading} tabIndex={-1} className="text-[clamp(1.9rem,3.6vw,2.6rem)] leading-[1.08] focus:outline-none">
             {a.steps[stepKey].title}
           </h2>
@@ -445,7 +452,7 @@ function Problem({ a, kind, waHref }: { a: A; kind: "not_configured" | "error" |
   const line =
     kind === "not_configured" ? (waHref ? r.notConfiguredLine : r.notConfiguredNoWa) : kind === "rate_limited" ? r.rateLimited : kind === "offline" ? r.offline : r.errorLine;
   return (
-    <div role="alert" className="mt-8 rounded-soft border border-taupe bg-cream p-5 sm:p-6">
+    <div role="alert" className="mt-8 rounded-soft border border-gold/40 bg-[linear-gradient(135deg,var(--color-champagne-soft),var(--color-cream))] p-5 sm:p-6">
       <p className="font-serif text-[22px] leading-snug">{title}</p>
       <p className="mt-2 text-[15px] text-muted">{line}</p>
       {waHref && (
@@ -500,14 +507,14 @@ function Saved({
   };
   return (
     <div className="rounded-card border border-line bg-paper px-6 py-12 text-center shadow-paper sm:px-12 sm:py-16">
-      <span aria-hidden="true" className="mx-auto flex size-16 items-center justify-center rounded-full bg-champagne-soft text-brown">
+      <span aria-hidden="true" className="mx-auto flex size-16 items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--color-champagne),var(--color-champagne-soft))] text-brown ring-1 ring-gold/40">
         <CalendarHeart size={26} strokeWidth={1.3} />
       </span>
       <h2 ref={headingRef} tabIndex={-1} className="mx-auto mt-7 max-w-xl text-[clamp(2rem,4vw,2.9rem)] leading-[1.08] focus:outline-none">
         {r.savedTitle}
       </h2>
       <p className="mx-auto mt-4 max-w-md text-[16px] leading-relaxed text-muted">{r.savedLine}</p>
-      <p className="mx-auto mt-6 inline-flex items-center gap-3 rounded-full border border-line bg-cream px-5 py-2 text-[14px]">
+      <p className="mx-auto mt-6 inline-flex items-center gap-3 rounded-full border border-gold/40 bg-champagne-soft px-5 py-2 text-[14px]">
         <span className="text-muted">{r.reference}</span>
         <span className="font-medium tracking-[0.06em] lining-nums">{reference}</span>
       </p>
