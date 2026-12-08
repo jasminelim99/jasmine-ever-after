@@ -27,6 +27,16 @@ Read these before any work:
 - Large editorial wedding photography, minimalist line icons, rounded cards, subtle shadows,
   generous whitespace, subtle animation. Responsive on iPhone, iPad and desktop.
 
+## Visual impact rule (brief section 11, very important)
+- Less text, more wow: short elegant headlines; descriptions of one or two short sentences; no long
+  paragraphs; never repeat information across sections.
+- Photography-led storytelling: full-width image sections, editorial compositions, varied section
+  layouts (no two sections alike), few cards and boxes, few icons.
+- Above the fold only: hero image, powerful headline, one clear call to action, the brand.
+- Subtle image hovers, smooth scrolling, refined reveal animations; tasteful, never busy.
+- Every section must earn its place; simplify or remove it otherwise.
+- The app (dashboard and tools) stays practical: concise labels, clear charts, easy navigation.
+
 ## Version 1.0 scope
 Seven app features: Wedding Dashboard; Countdown & Progress; Budget Planner; Guest Management;
 Wedding Checklist; Vendor Management (private organiser, not a marketplace); AI Wedding Assistant

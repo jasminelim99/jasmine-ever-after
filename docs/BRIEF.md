@@ -741,3 +741,95 @@ All pages must feel like they belong to one premium brand.
 First establish the visual design system and homepage direction. Then apply the same design language consistently to the customer dashboard and all seven core features.
 
 Final design goal: Jasmine Ever After should feel like a premium, modern and elegant wedding planning experience — beautiful enough to inspire couples, yet practical enough to help them organise their entire wedding.
+
+---
+
+## 11. Visual Impact — Less Text, More Wow (added by the owner, 8 December 2026)
+
+This is a very important design requirement.
+
+I do NOT want a website filled with long paragraphs, excessive descriptions, unnecessary explanations or too many text sections.
+
+I want the website to create a strong visual impression immediately when visitors land on it.
+
+The first impression should feel:
+
+* Wow.
+* Premium.
+* Elegant.
+* Romantic.
+* Sophisticated.
+* Visually memorable.
+
+Design Principles
+
+1. Less Text, Stronger Headlines
+
+* Use short, elegant headlines.
+* Keep descriptions to one or two short sentences.
+* Avoid long paragraphs.
+* Avoid repeating the same information across sections.
+* Use concise and persuasive copywriting.
+
+2. More Visual Storytelling
+
+* Use large, high-quality wedding photography.
+* Create beautiful full-width visual sections.
+* Use elegant image compositions.
+* Use refined editorial layouts.
+* Let photography communicate the emotion and atmosphere.
+
+3. Strong Visual Hierarchy
+
+* Make the hero section visually striking.
+* Use large elegant typography.
+* Create clear contrasts between headings, images and content.
+* Make important features immediately recognisable.
+* Avoid making every section look identical.
+
+4. Premium Layout
+
+* Use generous whitespace.
+* Avoid excessive cards and boxes.
+* Avoid overcrowded layouts.
+* Avoid too many icons competing for attention.
+* Keep the overall interface clean and sophisticated.
+
+5. Interactive Visual Elements
+
+* Use subtle image hover effects.
+* Use smooth scrolling transitions.
+* Add refined reveal animations.
+* Use elegant image galleries and visual previews where appropriate.
+* Keep animations smooth and tasteful.
+
+6. Homepage Experience
+
+The homepage should feel like a luxury wedding editorial.
+
+When visitors first open the website, they should immediately see:
+
+* A beautiful hero image.
+* A powerful headline.
+* A clear call-to-action.
+* A premium visual identity.
+
+Do not put too much information above the fold.
+
+Every section should have a clear purpose. If a section does not add visual value or help the user understand the product, simplify or remove it.
+
+7. Functional Pages
+
+The customer dashboard and planning tools must remain practical and easy to use.
+
+Do not sacrifice usability for aesthetics.
+
+Use concise labels, clear data visualisations, intuitive navigation and well-organised information.
+
+Final Creative Direction
+
+Think of a luxury wedding editorial combined with a beautifully designed digital wedding planning experience.
+
+The website should make visitors feel something before they start reading.
+
+Make it visually impressive, emotionally engaging and effortlessly elegant. Less text. More beauty. More impact.
