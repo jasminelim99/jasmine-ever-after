@@ -2,6 +2,8 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Manrope, Noto_Sans_SC, Noto_Serif_SC } from "next/font/google";
 import { htmlLang, locales } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
+import { images } from "@/lib/images";
+import { siteUrl } from "@/lib/site-url";
 import "../globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -30,11 +32,20 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata(): Promise<Metadata> {
-  const dict = await getDictionary();
+  const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
   return {
+    metadataBase: new URL(siteUrl()),
     title: dict.meta.title,
     description: dict.meta.description,
     alternates: { languages: { en: "/en", "zh-Hans": "/zh" } },
+    openGraph: {
+      type: "website",
+      siteName: dict.brand,
+      title: dict.meta.title,
+      description: dict.meta.description,
+      locale: locale === "zh" ? "zh_CN" : "en_MY",
+      images: [{ url: images.reception.src, width: images.reception.width, height: images.reception.height }],
+    },
   };
 }
 
