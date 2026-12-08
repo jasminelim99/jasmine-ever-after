@@ -3,10 +3,8 @@ import clsx from "clsx";
 import { ArrowRight, Check } from "lucide-react";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { featureIds, href, planPath } from "@/i18n/paths";
-import { featureArt } from "@/lib/feature-art";
 import { FeatureIcon } from "@/components/feature-icon";
 import { ButtonLink } from "@/components/ui/button-link";
-import { Photo } from "@/components/ui/photo";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
@@ -30,12 +28,20 @@ export default async function FeaturesPage() {
               id={id}
               className="grid scroll-mt-28 items-center gap-10 border-t border-line py-14 md:grid-cols-2 md:gap-16 lg:py-20"
             >
-              <div className={clsx("curtain zoom relative aspect-[5/4] overflow-hidden rounded-card bg-beige", i % 2 && "md:order-2")}>
-                <Photo image={featureArt[id]} alt="" sizes="(min-width: 768px) 50vw, 100vw" />
+              <div
+                aria-hidden="true"
+                className={clsx(
+                  "reveal flex aspect-[5/4] flex-col justify-between rounded-card p-8 sm:p-12",
+                  i % 2 ? "bg-champagne/60 md:order-2" : "bg-beige",
+                )}
+              >
+                <FeatureIcon id={id} size={34} className="text-brown/70" />
+                <span className="font-serif text-[clamp(7rem,14vw,12rem)] leading-[0.8] font-light text-brown/85 lining-nums">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
               </div>
               <div className="reveal">
-                <FeatureIcon id={id} size={30} className="text-muted" />
-                <h2 className="mt-5 text-h2">{f.title}</h2>
+                <h2 className="text-h2">{f.title}</h2>
                 <p className="mt-4 text-[18px] text-muted">{f.line}</p>
                 <ul className="mt-7 space-y-3">
                   {f.points.map((p) => (

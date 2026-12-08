@@ -21,7 +21,7 @@ Read these before any work:
 - Colours (redesign, Dec 2026): Warm Ivory #F7F3EC, Light Beige #EFE8DF, Soft Champagne #E9DED0,
   Soft Taupe #D8C9B8, Elegant Brown #51443B, white/paper #FFFDF9. Everything stays bright: brown only for
   type, buttons and selected contrast; no dark section backgrounds. Tokens live in `src/app/globals.css` (`@theme`).
-- Photos: bright natural light, ivory/white/blush, no dark or yellow images, no AI faces, never repeat a photo.
+- Photos: the owner's four brand images are the visual foundation (bright daylight, ivory/champagne/beige, no dark overlays, no distortion). Do not source other photos.
 - Avoid: emerald green as dominant, bright pink, neon, saturated colours, heavy gradients,
   excessive florals, cartoon illustrations, cluttered or generic SaaS dashboards, AI-looking images.
 - Type: elegant serif for headings (Cormorant Garamond / Playfair Display / DM Serif Display),
@@ -61,7 +61,7 @@ not yet chosen: keep checkout configurable.
     user-facing text in components. `src/proxy.ts` redirects bare paths using the `jea_locale` cookie or browser language.
     The dashboard, forms, notifications and AI assistant must use the same dictionaries; the assistant replies in the user's locale.
   - Currency: MYR (RM) default via `src/lib/format.ts` (`formatMoney` takes any ISO currency for later markets).
-  - Photos: one manifest, `src/lib/images.ts`; files in `public/images/photos/` (Pexels placeholders); credits in `docs/PHOTO-CREDITS.md`.
+  - Photos: only the four owner-supplied brand images in `public/images/brand/`, listed in `src/lib/images.ts` and `docs/PHOTO-CREDITS.md`. Never add stock photos; use typography for sections without an image.
   - Still placeholders: lifetime price, contact email, social links, Privacy/Terms text, login/signup (Stage 3).
 - Full redesign (brief "Complete Website Redesign", Dec 2026): done on `claude/v1-build`, awaiting owner review.
   - Planner at `/[lang]/plan/*`: dashboard plus the six feature screens, all working. Until Supabase exists the plan is

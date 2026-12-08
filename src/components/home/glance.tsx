@@ -4,7 +4,7 @@ import { images } from "@/lib/images";
 import { Photo } from "@/components/ui/photo";
 import { JournalPage } from "./journal-page";
 
-/** An open wedding journal: the couple on the left page, their plan on the right. */
+/** An open wedding journal: their reception on the left page, their plan on the right. */
 export function Glance({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const g = dict.glance;
   return (
@@ -17,10 +17,10 @@ export function Glance({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
         <div className="reveal relative mt-14 grid overflow-hidden rounded-[10px] bg-paper shadow-float lg:mt-20 lg:grid-cols-[0.92fr_1fr]">
           <div className="relative min-h-[420px] sm:min-h-[520px]">
-            <Photo image={images.couple} alt={g.alt} sizes="(min-width: 1024px) 45vw, 100vw" />
-            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 bg-[linear-gradient(0deg,rgb(81_68_59/0.55),transparent)]" />
-            <div className="absolute inset-x-0 bottom-0 p-7 sm:p-10">
-              <p className="font-serif text-[44px] leading-none text-ivory sm:text-[56px]">{g.couple}</p>
+            <Photo image={images.reception} alt={g.alt} sizes="(min-width: 1024px) 45vw, 100vw" />
+            {/* A paper name card resting on the table: no tint over the photograph */}
+            <div className="absolute bottom-6 left-6 rounded-soft bg-paper/92 px-6 py-4 shadow-paper sm:bottom-9 sm:left-9 sm:px-8 sm:py-5">
+              <p className="font-serif text-[34px] leading-none sm:text-[44px]">{g.couple}</p>
             </div>
           </div>
           {/* The spine of the book */}

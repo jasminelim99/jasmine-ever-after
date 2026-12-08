@@ -1,30 +1,39 @@
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { href } from "@/i18n/paths";
-import { images } from "@/lib/images";
-import { VendorStrip } from "./vendor-strip";
 
+const keys = ["venues", "photographers", "videographers", "makeup", "florists", "planners", "boutiques"] as const;
+
+/** Vendor categories as a typographic register on soft beige. */
 export function Vendors({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const v = dict.vendors;
-  const items = [
-    { key: "venues", image: images.vendorVenues },
-    { key: "photographers", image: images.vendorPhotographers },
-    { key: "videographers", image: images.vendorVideographers },
-    { key: "makeup", image: images.vendorMakeup },
-    { key: "florists", image: images.vendorFlorists },
-    { key: "planners", image: images.vendorPlanners },
-    { key: "boutiques", image: images.vendorBoutiques },
-  ] as const;
+  const to = href(locale, "/features#vendors");
   return (
-    <section id="vendors" className="overflow-hidden bg-beige py-24 lg:py-36">
-      <VendorStrip
-        title={v.title}
-        line={v.line}
-        prev={v.prev}
-        next={v.next}
-        link={href(locale, "/features#vendors")}
-        items={items.map((i) => ({ key: i.key, label: v.categories[i.key], alt: v.alts[i.key], image: i.image }))}
-      />
+    <section id="vendors" className="bg-beige py-24 lg:py-36">
+      <div className="mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
+        <div className="lg:col-span-4">
+          <h2 className="reveal text-h2">{v.title}</h2>
+          <p className="reveal mt-5 max-w-sm text-[17px] text-muted">{v.line}</p>
+          <Link href={href(locale, "/plan/vendors")} className="reveal ink-link mt-10 inline-flex items-center gap-2 text-[15px]">
+            {v.cta}
+            <ArrowUpRight size={17} strokeWidth={1.25} aria-hidden="true" />
+          </Link>
+        </div>
+        <ul className="grid border-t border-brown/15 sm:grid-cols-2 lg:col-span-8">
+          {keys.map((k, i) => (
+            <li key={k} className="border-b border-brown/15 sm:odd:border-r sm:odd:pr-8 sm:even:pl-8 sm:[&:last-child:nth-child(odd)]:border-r-0">
+              <Link href={to} className="group flex items-baseline gap-5 py-7">
+                <span className="w-8 shrink-0 text-[12px] tracking-[0.2em] text-muted lining-nums">{String(i + 1).padStart(2, "0")}</span>
+                <span className="flex-1 font-serif text-[28px] leading-tight transition-transform duration-500 group-hover:translate-x-1 sm:text-[34px]">
+                  {v.categories[k]}
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
     </section>
   );
 }

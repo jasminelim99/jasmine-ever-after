@@ -4,11 +4,11 @@ import Link from "next/link";
 import { useState } from "react";
 import clsx from "clsx";
 import { ArrowUpRight } from "lucide-react";
-import type { SiteImage } from "@/lib/images";
 import { FeatureIcon } from "@/components/feature-icon";
-import { Photo } from "@/components/ui/photo";
 
-type Item = { id: string; title: string; line: string; to: string; image: SiteImage };
+type Item = { id: string; title: string; line: string; to: string };
+
+const two = (n: number) => String(n).padStart(2, "0");
 
 export function FeatureIndexList({ title, line, items }: { title: string; line: string; items: Item[] }) {
   const [active, setActive] = useState(0);
@@ -18,18 +18,21 @@ export function FeatureIndexList({ title, line, items }: { title: string; line: 
         <div className="lg:sticky lg:top-28">
           <h2 className="reveal text-h2">{title}</h2>
           <p className="reveal mt-5 max-w-sm text-[17px] text-muted">{line}</p>
-          {/* Desktop: one large frame whose photograph follows the line you're on */}
-          <div className="relative mt-10 hidden aspect-[4/5] overflow-hidden rounded-card bg-beige lg:block">
+          {/* Desktop: a quiet champagne page whose numeral and icon follow the line you're on */}
+          <div aria-hidden="true" className="relative mt-12 hidden aspect-[5/4] overflow-hidden rounded-card bg-champagne/60 lg:block">
             {items.map((it, i) => (
               <div
                 key={it.id}
-                aria-hidden="true"
                 className={clsx(
-                  "absolute inset-0 transition-[opacity,transform] duration-[1100ms] ease-[var(--ease-lux)]",
-                  i === active ? "opacity-100" : "scale-[1.04] opacity-0",
+                  "absolute inset-0 flex flex-col justify-between p-10 transition-[opacity,transform] duration-[900ms] ease-[var(--ease-lux)]",
+                  i === active ? "opacity-100" : "translate-y-3 opacity-0",
                 )}
               >
-                <Photo image={it.image} alt="" sizes="40vw" />
+                <FeatureIcon id={it.id} size={34} className="text-brown/70" />
+                <div>
+                  <span className="block font-serif text-[clamp(8rem,13vw,12rem)] leading-[0.8] font-light text-brown/85 lining-nums">{two(i + 1)}</span>
+                  <span className="mt-6 block font-serif text-[26px] italic text-muted">{it.title}</span>
+                </div>
               </div>
             ))}
           </div>
@@ -43,19 +46,16 @@ export function FeatureIndexList({ title, line, items }: { title: string; line: 
               href={it.to}
               onMouseEnter={() => setActive(i)}
               onFocus={() => setActive(i)}
-              className="group flex items-center gap-5 py-6 sm:gap-7 sm:py-8"
+              className="group flex items-center gap-5 py-6 sm:gap-8 sm:py-8"
             >
-              <span className="relative size-[72px] shrink-0 overflow-hidden rounded-soft bg-beige sm:size-20 lg:hidden">
-                <Photo image={it.image} alt="" sizes="80px" />
-              </span>
-              <FeatureIcon
-                id={it.id}
-                size={26}
+              <span
                 className={clsx(
-                  "hidden shrink-0 transition-colors duration-500 lg:block",
+                  "w-12 shrink-0 font-serif text-[30px] leading-none font-light lining-nums transition-colors duration-500 sm:w-16 sm:text-[40px]",
                   i === active ? "text-brown" : "text-taupe",
                 )}
-              />
+              >
+                {two(i + 1)}
+              </span>
               <span className="min-w-0 flex-1">
                 <span
                   className={clsx(

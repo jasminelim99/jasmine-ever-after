@@ -99,7 +99,7 @@ dated from the wedding date at onboarding; the couple can edit, complete or dele
 
 ## 7. Photography
 Licensed photography only, no cartoon or AI-looking images. Preferred: the owner's own or purchased
-photos. Interim: licensed stock (currently Pexels placeholders) with credits recorded in `docs/PHOTO-CREDITS.md`,
+photos. Current: four owner-supplied brand images (see `docs/PHOTO-CREDITS.md`); no stock photography with credits recorded in `docs/PHOTO-CREDITS.md`,
 marked for replacement. Images served through next/image, sized per device.
 
 ## 7b. Interim storage and assistant (redesign, Dec 2026)

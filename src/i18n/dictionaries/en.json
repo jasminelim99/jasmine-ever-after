@@ -95,7 +95,7 @@
     "subtitle": "Everything you need to create a beautiful celebration, thoughtfully organised in one place.",
     "primary": "Start Planning",
     "secondary": "Explore Features",
-    "alt": "A bride in a full white gown holding white roses beside sunlit arched windows"
+    "alt": "A bride and groom embracing beside a white floral arch in soft daylight"
   },
   "index": {
     "title": "Seven tools. One calm place.",
@@ -150,25 +150,22 @@
         "when": "29 May"
       }
     ],
-    "alt": "A smiling bride and groom in white, standing together by a bright window"
+    "alt": "A reception table with white and blush roses, crystal glasses and candles in bright daylight"
   },
   "how": {
     "title": "How It Works",
     "steps": [
       {
         "title": "Tell Us About Your Wedding",
-        "line": "Your date, your budget, your vision.",
-        "alt": "An engagement ring in an open box among soft white flowers"
+        "line": "Your date, your budget, your vision."
       },
       {
         "title": "Organise Your Wedding Plan",
-        "line": "Tasks, guests and vendors fall into place.",
-        "alt": "Handwritten wedding stationery with blush flowers on white paper"
+        "line": "Tasks, guests and vendors fall into place."
       },
       {
         "title": "Enjoy Your Journey",
-        "line": "Less stress, more moments worth keeping.",
-        "alt": "A groom twirling his bride beneath willow trees by a lake"
+        "line": "Less stress, more moments worth keeping."
       }
     ]
   },
@@ -179,30 +176,26 @@
       "classic": {
         "title": "Classic Elegance",
         "line": "Timeless lace, white roses, soft light.",
-        "alt": "A bride in a lace gown holding a white bouquet beneath greenery"
+        "alt": "A smiling bride in a lace gown and long veil holding white roses"
       },
       "minimal": {
         "title": "Modern Minimalist",
-        "line": "Clean lines and quiet, airy spaces.",
-        "alt": "A ceremony space with flowing white drapes and gold chairs"
+        "line": "Clean lines and quiet, airy spaces."
       },
       "garden": {
         "title": "Garden Romance",
         "line": "Blooms, open sky and golden afternoons.",
-        "alt": "A garden arch woven with blush and white roses"
+        "alt": "A garden ceremony aisle leading to a draped white floral arch on a terrace"
       },
       "luxury": {
         "title": "Luxury Glamour",
-        "line": "Grand florals and mirrored aisles.",
-        "alt": "A mirrored aisle framed by tall white floral arches"
+        "line": "Grand florals and mirrored aisles."
       }
     }
   },
   "vendors": {
     "title": "Find Your Wedding Vendors",
     "line": "Keep every vendor you choose in one private organiser.",
-    "prev": "Previous",
-    "next": "Next",
     "categories": {
       "venues": "Wedding Venues",
       "photographers": "Photographers",
@@ -212,15 +205,7 @@
       "planners": "Wedding Planners",
       "boutiques": "Bridal Boutiques"
     },
-    "alts": {
-      "venues": "A seaside ceremony with a round floral arch and white-draped chairs",
-      "photographers": "A camera screen framing a bride and groom",
-      "videographers": "A videographer filming with a camera gimbal",
-      "makeup": "A bride with soft makeup holding white roses",
-      "florists": "A bride holding a bouquet of blush peonies",
-      "planners": "A long reception table dressed with white flowers",
-      "boutiques": "A white wedding gown hanging by a bright window"
-    }
+    "cta": "Open your vendor organiser"
   },
   "assistant": {
     "title": "Your AI Wedding Assistant",
@@ -242,8 +227,7 @@
         "q": "Can you recommend a florist?",
         "a": "I can't recommend specific vendors yet. I can help you prepare questions for florists and compare their quotes in your Vendors list."
       }
-    ],
-    "alt": "A white floral centrepiece with candles on a reception table"
+    ]
   },
   "pricing": {
     "title": "One Payment. Forever Yours.",
@@ -263,7 +247,7 @@
   "closing": {
     "title": "Your Forever Begins Here",
     "cta": "Start Planning",
-    "alt": "A garden ceremony aisle lined with white flowers beneath a wide summer sky"
+    "alt": "A flower-lined aisle leading to a white floral arch"
   },
   "footer": {
     "tagline": "Weddings, beautifully organised.",
@@ -275,7 +259,7 @@
     "faq": "FAQ",
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
-    "photos": "Photography: Pexels (placeholder images)",
+    "photos": "Imagery © Jasmine Ever After",
     "rights": "© 2026 Jasmine Ever After"
   },
   "pages": {
@@ -337,7 +321,7 @@
       "body": "Sign-up and log-in are almost ready. Meanwhile, you can begin your plan now: it is saved privately on this device.",
       "plan": "Start planning on this device",
       "back": "Back to home",
-      "alt": "Wedding rings resting on a bouquet of white roses"
+      "alt": "A smiling bride in a lace gown and long veil holding white roses"
     },
     "notFound": {
       "title": "Page not found",
@@ -391,7 +375,7 @@
       "start": "Create our plan",
       "or": "or",
       "sample": "Explore with a sample wedding",
-      "alt": "A smiling bride and groom in white by a bright window"
+      "alt": "A bride and groom embracing beside a white floral arch in soft daylight"
     },
     "dashboard": {
       "welcome": "Welcome back,",

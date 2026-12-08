@@ -159,10 +159,18 @@ export function SiteHeader({
         </nav>
 
         <div className="ml-auto flex shrink-0 items-center gap-4 sm:gap-5">
-          <LanguageSwitcher locale={locale} label={labels.language} />
-          <Link href={href(locale, "/login")} className={clsx(navLinkBase, "hidden sm:inline-flex")}>
-            {labels.login}
-          </Link>
+          {/* Over the hero photograph these sit on a soft paper backing so they stay legible */}
+          <div
+            className={clsx(
+              "flex items-center gap-4 rounded-full transition-[background-color,padding] duration-500 sm:gap-5",
+              clear && "lg:bg-paper/85 lg:py-1 lg:pr-4 lg:pl-5 lg:backdrop-blur-md",
+            )}
+          >
+            <LanguageSwitcher locale={locale} label={labels.language} />
+            <Link href={href(locale, "/login")} className={clsx(navLinkBase, "hidden sm:inline-flex")}>
+              {labels.login}
+            </Link>
+          </div>
           <Link
             href={href(locale, "/plan")}
             className="hidden min-h-11 items-center rounded-full bg-brown px-6 text-[14px] font-medium text-ivory transition-colors duration-500 hover:bg-[#3e332c] sm:inline-flex"
@@ -171,7 +179,7 @@ export function SiteHeader({
           </Link>
           <button
             type="button"
-            className="-mr-2 inline-flex size-11 items-center justify-center lg:hidden"
+            className={clsx("-mr-2 inline-flex size-11 items-center justify-center rounded-full transition-colors lg:hidden")}
             aria-label={open ? labels.close : labels.menu}
             aria-expanded={open}
             aria-controls="mobile-menu"

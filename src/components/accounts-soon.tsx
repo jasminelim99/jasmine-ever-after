@@ -11,7 +11,7 @@ export async function AccountsSoon() {
   return (
     <section className="mx-auto grid max-w-[1320px] items-center gap-12 px-5 pt-12 pb-28 sm:px-8 md:grid-cols-2 lg:gap-20 lg:pt-20">
       <div className="unveil relative aspect-[4/5] overflow-hidden rounded-card bg-beige max-md:order-2">
-        <Photo image={images.rings} alt={a.alt} sizes="(min-width: 768px) 50vw, 100vw" eager />
+        <Photo image={images.bride} alt={a.alt} sizes="(min-width: 768px) 50vw, 100vw" eager />
       </div>
       <div>
         <h1 className="rise text-display">{a.title}</h1>

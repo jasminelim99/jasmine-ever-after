@@ -103,7 +103,7 @@ export function Dashboard() {
             // eslint-disable-next-line @next/next/no-img-element -- the couple's own photo lives in device storage as a data URL
             <img src={p.photo} alt={names} className="absolute inset-0 size-full object-cover" />
           ) : (
-            <Photo image={images.couple} alt="" sizes="(min-width: 1024px) 38vw, 100vw" eager />
+            <Photo image={images.reception} alt="" sizes="(min-width: 1024px) 38vw, 100vw" eager />
           )}
           <label className="absolute right-4 bottom-4 inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-full bg-paper/90 px-5 text-[14px] font-medium backdrop-blur transition-colors hover:bg-paper focus-within:outline-2 focus-within:outline-brown">
             <Camera size={16} strokeWidth={1.5} aria-hidden="true" />
