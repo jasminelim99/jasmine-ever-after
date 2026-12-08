@@ -81,3 +81,8 @@ not yet chosen: keep checkout configurable.
   - Every figure on the dashboard is computed from plan data (`src/lib/plan/selectors.ts`); never show invented statistics.
   - AI assistant: `src/lib/assistant/` provider interface; only the demo provider exists (built-in bilingual guide,
     replies in the language the question is written in). Swap in the AI Flow provider once its endpoint and key are given.
+- Wedding assessment and enquiries (Dec 2026): built, see `docs/BACKEND.md`.
+  - Homepage invite → `/[lang]/assessment` (4 steps + review) → `POST /api/enquiries` → Supabase.
+  - WhatsApp click-to-chat uses `NEXT_PUBLIC_WHATSAPP_NUMBER`. Never hard-code a number, and never say a message was sent: opening WhatsApp is not sending.
+  - Admin "Wedding Enquiries" lives at `/[lang]/admin/enquiries`, behind an interim password. It is separate from the couple's planner.
+  - Never show "Thank you" unless the record was actually stored. With no storage configured, say so honestly.

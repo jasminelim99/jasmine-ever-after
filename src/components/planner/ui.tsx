@@ -4,6 +4,7 @@ import clsx from "clsx";
 import { useEffect, useId, useRef, type ComponentProps, type ReactNode } from "react";
 import { X } from "lucide-react";
 import { buttonBase, buttonStyles } from "@/components/ui/button-link";
+import { selectChevron } from "@/components/ui/select-chevron";
 
 export function Button({
   variant = "solid",
@@ -109,8 +110,7 @@ export function TextArea({ className, ...props }: ComponentProps<"textarea">) {
   return <textarea rows={3} {...props} className={clsx(control, "py-3", className)} />;
 }
 
-export const selectChevron =
-  "appearance-none bg-[url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%2212%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%237b6b5e%22 stroke-width=%221.5%22><path d=%22m6 9 6 6 6-6%22/></svg>')] bg-[right_1rem_center] bg-no-repeat pr-10";
+export { selectChevron };
 
 export function Select({ className, children, ...props }: ComponentProps<"select">) {
   return (

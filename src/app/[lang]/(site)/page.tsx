@@ -4,6 +4,7 @@ import { FeatureIndex } from "@/components/home/feature-index";
 import { Glance } from "@/components/home/glance";
 import { HowItWorks } from "@/components/home/how-it-works";
 import { Inspiration } from "@/components/home/inspiration";
+import { AssessmentInvite } from "@/components/home/assessment-invite";
 import { Vendors } from "@/components/home/vendors";
 import { Assistant } from "@/components/home/assistant";
 import { Pricing } from "@/components/home/pricing";
@@ -18,6 +19,7 @@ export default async function HomePage() {
       <Glance locale={locale} dict={dict} />
       <HowItWorks dict={dict} />
       <Inspiration dict={dict} />
+      <AssessmentInvite locale={locale} dict={dict} />
       <Vendors locale={locale} dict={dict} />
       <Assistant locale={locale} dict={dict} />
       <Pricing locale={locale} dict={dict} />

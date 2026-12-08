@@ -7,7 +7,7 @@ import { Logo } from "./logo";
 export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const f = dict.footer;
   const cols = [
-    { title: f.company, links: [[f.about, "/about"], [f.contact, "/contact"]] },
+    { title: f.company, links: [[f.about, "/about"], [f.assessment, "/assessment"], [f.contact, "/contact"]] },
     { title: f.product, links: [[dict.nav.features, "/features"], [dict.nav.pricing, "/#pricing"], [f.faq, "/faq"]] },
     { title: f.legal, links: [[f.privacy, "/privacy"], [f.terms, "/terms"]] },
   ];

@@ -107,6 +107,9 @@ marked for replacement. Images served through next/image, sized per device.
   `useSyncExternalStore` store over localStorage. Replacing the store with Supabase calls keeps every screen unchanged.
 - `src/lib/assistant/`: `AssistantProvider` interface; `demo.ts` is the only provider until AI Flow is configured.
 
+## 7c. Wedding assessment and enquiries (Dec 2026)
+Covers the assessment form, `/api/enquiries`, the Supabase store, the admin Wedding Enquiries area and the SQL schema with RLS. See `docs/BACKEND.md`.
+
 ## 8. Stages
 1. Inspect and propose architecture (this document).
 2. Design system, navigation and homepage (no database needed).

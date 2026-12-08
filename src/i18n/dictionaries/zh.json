@@ -264,7 +264,8 @@
     "privacy": "隐私政策",
     "terms": "条款与细则",
     "photos": "图片 © Jasmine Ever After",
-    "rights": "© 2026 Jasmine Ever After"
+    "rights": "© 2026 Jasmine Ever After",
+    "assessment": "婚礼需求评估"
   },
   "pages": {
     "features": {
@@ -643,6 +644,314 @@
     "vendors": "供应商",
     "assistant": "专属婚礼助理",
     "pricing": "终身使用",
-    "closing": "由此开始"
+    "closing": "由此开始",
+    "assessment": "婚礼需求评估"
+  },
+  "assessment": {
+    "meta": {
+      "title": "婚礼需求评估 · Jasmine Ever After",
+      "description": "告诉我们您梦想中的婚礼——四个简单步骤，我们的团队会尽快与您联系。"
+    },
+    "invite": {
+      "title": "告诉我们您梦想中的婚礼",
+      "line": "简单分享您的婚礼计划，让我们更了解您的需求，帮助您顺利开始筹备。",
+      "cta": "开始婚礼需求评估",
+      "time": "四个简单步骤 · 约 3 分钟",
+      "steps": [
+        "关于你们",
+        "婚礼概况",
+        "所需服务",
+        "预算与进度"
+      ]
+    },
+    "title": "婚礼需求评估",
+    "line": "共四个步骤，标有 * 的为必填项。",
+    "stepOf": "第 {n} 步，共 {total} 步",
+    "reviewStep": "最后确认",
+    "stepNames": [
+      "关于你们",
+      "婚礼概况",
+      "所需服务",
+      "预算与进度"
+    ],
+    "steps": {
+      "about": {
+        "title": "关于你们两位",
+        "line": "让我们知道该称呼谁，以及如何联系您。"
+      },
+      "wedding": {
+        "title": "您的婚礼",
+        "line": "现阶段填写大概情况就好。"
+      },
+      "needs": {
+        "title": "我们能为您做什么",
+        "line": "可选择多项。"
+      },
+      "budget": {
+        "title": "预算与筹备进度",
+        "line": "帮助我们为您建议合适的协助方式。"
+      },
+      "review": {
+        "title": "确认您的资料",
+        "line": "提交前请确认所有内容无误。"
+      }
+    },
+    "required": "必填",
+    "optional": "选填",
+    "back": "上一步",
+    "next": "继续",
+    "toReview": "确认资料",
+    "submit": "提交评估",
+    "submitting": "提交中…",
+    "edit": "修改",
+    "selected": "已选 {n} 项",
+    "fields": {
+      "brideName": {
+        "label": "新娘全名",
+        "placeholder": "例如：陈美玲"
+      },
+      "groomName": {
+        "label": "新郎全名",
+        "placeholder": "例如：林伟杰"
+      },
+      "whatsapp": {
+        "label": "WhatsApp 号码",
+        "placeholder": "例如：012-345 6789",
+        "hint": "马来西亚号码可用 0 开头；其他国家请加 +。"
+      },
+      "email": {
+        "label": "电子邮箱",
+        "placeholder": "you@example.com"
+      },
+      "location": {
+        "label": "婚礼地点",
+        "placeholder": "例如：PJ、Cheras"
+      },
+      "weddingDate": {
+        "label": "理想婚期"
+      },
+      "dateUndecided": "还没确定日期",
+      "celebration": {
+        "label": "婚礼类型"
+      },
+      "celebrationOther": {
+        "label": "请告诉我们婚礼类型",
+        "placeholder": "例如：峇峇娘惹"
+      },
+      "guests": {
+        "label": "预计宾客人数",
+        "placeholder": "例如：100",
+        "suffix": "位宾客"
+      },
+      "venue": {
+        "label": "是否已选定场地？",
+        "placeholder": "例如：还没有，或场地名称"
+      },
+      "services": {
+        "label": "您需要哪些服务？",
+        "hint": "可多选。"
+      },
+      "styles": {
+        "label": "您喜欢哪些婚礼风格？",
+        "hint": "可多选。"
+      },
+      "budget": {
+        "label": "预计婚礼预算"
+      },
+      "planningStatus": {
+        "label": "目前的筹备进度"
+      },
+      "notes": {
+        "label": "其他需求",
+        "placeholder": "任何想让我们知道的事——想法、顾虑或必备元素。"
+      },
+      "consent": "我同意 Jasmine Ever After 保存以上资料，并通过 WhatsApp 或电子邮件就本次咨询与我联系。"
+    },
+    "options": {
+      "celebration": {
+        "chinese": "华人传统",
+        "malay": "马来",
+        "indian": "印度",
+        "western": "西式",
+        "fusion": "中西合璧 / 混合",
+        "other": "其他"
+      },
+      "services": {
+        "fullPlanning": "全程婚礼策划",
+        "concept": "婚礼概念与主题设计",
+        "venue": "场地挑选与协调",
+        "decoration": "婚礼布置与造型",
+        "dayCoordination": "婚礼当天统筹",
+        "timeline": "婚礼流程与时间表",
+        "budget": "预算规划",
+        "vendors": "供应商协调"
+      },
+      "styles": {
+        "modernElegant": "现代优雅",
+        "luxuryGlamorous": "奢华璀璨",
+        "romanticFloral": "浪漫花艺",
+        "minimalist": "极简",
+        "garden": "花园 / 户外婚礼",
+        "traditional": "传统",
+        "chineseModern": "新中式",
+        "rustic": "田园 / 波西米亚"
+      },
+      "budget": {
+        "under30": "RM3万以下",
+        "30to50": "RM3万 – RM5万",
+        "50to80": "RM5万 – RM8万",
+        "80to100": "RM8万 – RM10万",
+        "over100": "RM10万以上",
+        "notSure": "还不确定"
+      },
+      "planningStatus": {
+        "justStarted": "刚刚开始",
+        "venueConfirmed": "场地已确定",
+        "vendorsBooked": "已订部分供应商",
+        "needSupport": "需要策划协助"
+      }
+    },
+    "errors": {
+      "required": "请填写此项。",
+      "phone": "请输入有效的 WhatsApp 号码。",
+      "email": "请输入有效的电子邮箱。",
+      "date": "请选择有效的日期。",
+      "past": "请选择尚未过去的日期。",
+      "guests": "请输入 1 至 5,000 之间的数字。",
+      "tooLong": "内容有点太长了。",
+      "pickOne": "请至少选择一项。",
+      "consent": "请勾选此项，以便我们与您联系。",
+      "summary": "有几项资料需要您留意。"
+    },
+    "privacy": "您的资料仅用于回复您的咨询。",
+    "privacyLink": "隐私政策",
+    "result": {
+      "savedTitle": "感谢您分享婚礼计划！",
+      "savedLine": "我们已收到您的婚礼资料。我们的团队会仔细了解您的需求，并尽快与您联系。",
+      "reference": "您的参考编号",
+      "whatsappCta": "通过 WhatsApp 发送我的婚礼资料",
+      "whatsappNote": "这会打开 WhatsApp 并填好您的资料。只有在 WhatsApp 中点击发送后，信息才会发出。",
+      "whatsappMissing": "本网站的 WhatsApp 联系方式尚未设置——我们的团队会通过您留下的号码联系您。",
+      "planner": "开始我的婚礼规划",
+      "plannerNote": "已为您填好名字、日期与场地。规划资料保存在这台设备上。",
+      "home": "返回首页",
+      "notConfiguredTitle": "暂时无法在线保存您的资料",
+      "notConfiguredLine": "在线提交功能尚未开启。您填写的内容仍在此页——请通过 WhatsApp 发送给我们，以免遗失。",
+      "notConfiguredNoWa": "在线提交功能尚未开启。您填写的内容仍在此页，请稍后再试。",
+      "errorTitle": "资料未能送出",
+      "errorLine": "我们这边出了点问题，资料没有被保存。请稍后再试。",
+      "rateLimited": "短时间内已从这里提交了多次评估，请几分钟后再试。",
+      "offline": "无法连接到服务器，请检查网络后再试。",
+      "retry": "再试一次"
+    },
+    "whatsapp": {
+      "greeting": "您好，Jasmine Ever After！我们想和您分享我们的婚礼计划。",
+      "sections": {
+        "about": "关于我们",
+        "wedding": "婚礼概况",
+        "needs": "所需服务",
+        "budget": "预算与进度"
+      },
+      "fields": {
+        "bride": "新娘",
+        "groom": "新郎",
+        "whatsapp": "WhatsApp",
+        "email": "电子邮箱",
+        "location": "地点",
+        "date": "理想婚期",
+        "celebration": "婚礼类型",
+        "guests": "预计宾客",
+        "venue": "场地",
+        "services": "服务",
+        "styles": "风格",
+        "budget": "预算",
+        "status": "筹备进度",
+        "notes": "其他需求",
+        "reference": "参考编号"
+      },
+      "undecided": "尚未确定",
+      "none": "—",
+      "colon": "："
+    }
+  },
+  "admin": {
+    "meta": "婚礼咨询 · 管理后台",
+    "badge": "管理",
+    "title": "婚礼咨询",
+    "line": "来自网站的需求评估，最新的在前。",
+    "logout": "退出登录",
+    "site": "查看网站",
+    "login": {
+      "title": "管理员登录",
+      "line": "此区域仅供 Jasmine Ever After 团队使用。",
+      "password": "密码",
+      "submit": "登录",
+      "wrong": "密码不正确。",
+      "limited": "尝试次数过多，请几分钟后再试。",
+      "notConfigured": "管理员访问尚未设置",
+      "notConfiguredLine": "请在服务器上设置以下项目，然后重启："
+    },
+    "storage": {
+      "notConfigured": "暂时无法保存咨询",
+      "notConfiguredLine": "请连接数据库以保存评估。服务器上缺少：",
+      "localFile": "本地测试存储——仅用于在这台电脑上试用流程，请勿用于真实客户资料。",
+      "error": "无法载入咨询，请稍后再试。"
+    },
+    "columns": {
+      "couple": "新人",
+      "bride": "新娘",
+      "groom": "新郎",
+      "whatsapp": "WhatsApp",
+      "date": "婚期",
+      "location": "地点",
+      "budget": "预算",
+      "guests": "宾客",
+      "submitted": "提交日期",
+      "status": "状态",
+      "reference": "参考编号"
+    },
+    "search": "按姓名或参考编号搜索",
+    "searchLabel": "搜索",
+    "status": "状态",
+    "statusAll": "全部状态",
+    "from": "婚期从",
+    "to": "婚期至",
+    "apply": "筛选",
+    "clear": "清除",
+    "count": "共 {n} 条咨询",
+    "countOne": "共 1 条咨询",
+    "empty": "还没有咨询。新的评估会显示在这里。",
+    "emptyFiltered": "没有符合筛选条件的咨询。",
+    "statuses": {
+      "new": "新咨询",
+      "contacted": "已联系",
+      "consultation": "已约咨询",
+      "proposal": "已发方案",
+      "confirmed": "已确认",
+      "closed": "已结束"
+    },
+    "detail": {
+      "back": "全部咨询",
+      "openWhatsapp": "打开 WhatsApp 聊天",
+      "whatsappNote": "在 WhatsApp 中与新人开始对话。",
+      "status": "状态",
+      "save": "更新状态",
+      "saved": "已保存",
+      "notes": "内部备注",
+      "notesLine": "仅团队可见。",
+      "notePlaceholder": "例如：周二已致电，将发送场地推荐",
+      "addNote": "添加备注",
+      "noNotes": "还没有备注。",
+      "assessment": "完整评估",
+      "submitted": "提交时间",
+      "language": "语言",
+      "languages": {
+        "en": "English",
+        "zh": "中文"
+      },
+      "notFound": "此咨询不存在或已被删除。"
+    },
+    "undecided": "未确定",
+    "none": "—"
   }
 }

@@ -264,7 +264,8 @@
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
     "photos": "Imagery © Jasmine Ever After",
-    "rights": "© 2026 Jasmine Ever After"
+    "rights": "© 2026 Jasmine Ever After",
+    "assessment": "Wedding Assessment"
   },
   "pages": {
     "features": {
@@ -643,6 +644,314 @@
     "vendors": "Vendors",
     "assistant": "Your concierge",
     "pricing": "Lifetime access",
-    "closing": "Begin"
+    "closing": "Begin",
+    "assessment": "Wedding assessment"
+  },
+  "assessment": {
+    "meta": {
+      "title": "Wedding Assessment · Jasmine Ever After",
+      "description": "Tell us about your dream wedding — four short steps, and our team will be in touch."
+    },
+    "invite": {
+      "title": "Tell Us About Your Dream Wedding",
+      "line": "Share a little about your wedding plans so we can better understand your needs and help you get started.",
+      "cta": "Start Your Wedding Assessment",
+      "time": "Four short steps · about 3 minutes",
+      "steps": [
+        "About you",
+        "Your wedding",
+        "What you need",
+        "Budget & planning"
+      ]
+    },
+    "title": "Your Wedding Assessment",
+    "line": "Four short steps. Fields marked * are required.",
+    "stepOf": "Step {n} of {total}",
+    "reviewStep": "Final review",
+    "stepNames": [
+      "About you",
+      "Your wedding",
+      "What you need",
+      "Budget & planning"
+    ],
+    "steps": {
+      "about": {
+        "title": "About the two of you",
+        "line": "So we know who we're speaking with, and where to reach you."
+      },
+      "wedding": {
+        "title": "Your wedding day",
+        "line": "Rough answers are perfectly fine at this stage."
+      },
+      "needs": {
+        "title": "How we can help",
+        "line": "Choose as many as you like."
+      },
+      "budget": {
+        "title": "Budget & planning",
+        "line": "This helps us suggest the right level of support."
+      },
+      "review": {
+        "title": "Review your details",
+        "line": "Check everything looks right before you send it."
+      }
+    },
+    "required": "required",
+    "optional": "optional",
+    "back": "Previous",
+    "next": "Continue",
+    "toReview": "Review my details",
+    "submit": "Submit my assessment",
+    "submitting": "Sending…",
+    "edit": "Edit",
+    "selected": "{n} selected",
+    "fields": {
+      "brideName": {
+        "label": "Bride's full name",
+        "placeholder": "e.g. Tan Mei Ling"
+      },
+      "groomName": {
+        "label": "Groom's full name",
+        "placeholder": "e.g. Lim Wei Jie"
+      },
+      "whatsapp": {
+        "label": "WhatsApp number",
+        "placeholder": "e.g. 012-345 6789",
+        "hint": "Malaysian numbers can start with 0; add + for other countries."
+      },
+      "email": {
+        "label": "Email address",
+        "placeholder": "you@example.com"
+      },
+      "location": {
+        "label": "Wedding location",
+        "placeholder": "e.g. PJ, Cheras"
+      },
+      "weddingDate": {
+        "label": "Preferred wedding date"
+      },
+      "dateUndecided": "We haven't chosen a date yet",
+      "celebration": {
+        "label": "Type of celebration"
+      },
+      "celebrationOther": {
+        "label": "Tell us the type of celebration",
+        "placeholder": "e.g. Peranakan"
+      },
+      "guests": {
+        "label": "Number of guests expected",
+        "placeholder": "e.g. 100",
+        "suffix": "guests"
+      },
+      "venue": {
+        "label": "Have you selected a venue?",
+        "placeholder": "e.g. Not yet, or the venue's name"
+      },
+      "services": {
+        "label": "Which services are you interested in?",
+        "hint": "Select all that apply."
+      },
+      "styles": {
+        "label": "Which wedding styles do you love?",
+        "hint": "Select all that apply."
+      },
+      "budget": {
+        "label": "Estimated wedding budget"
+      },
+      "planningStatus": {
+        "label": "Where are you in your planning?"
+      },
+      "notes": {
+        "label": "Additional requests",
+        "placeholder": "Anything else we should know — ideas, worries, must-haves."
+      },
+      "consent": "I agree that Jasmine Ever After may store these details and contact me on WhatsApp or email about my enquiry."
+    },
+    "options": {
+      "celebration": {
+        "chinese": "Chinese",
+        "malay": "Malay",
+        "indian": "Indian",
+        "western": "Western",
+        "fusion": "Fusion / mixed",
+        "other": "Something else"
+      },
+      "services": {
+        "fullPlanning": "Full Wedding Planning",
+        "concept": "Wedding Concept & Theme Design",
+        "venue": "Venue Selection & Coordination",
+        "decoration": "Wedding Decoration & Styling",
+        "dayCoordination": "Wedding Day Coordination",
+        "timeline": "Wedding Timeline & Schedule",
+        "budget": "Budget Planning",
+        "vendors": "Vendor Coordination"
+      },
+      "styles": {
+        "modernElegant": "Modern Elegant",
+        "luxuryGlamorous": "Luxury Glamorous",
+        "romanticFloral": "Romantic & Floral",
+        "minimalist": "Minimalist",
+        "garden": "Garden / Outdoor Wedding",
+        "traditional": "Traditional",
+        "chineseModern": "Chinese Modern",
+        "rustic": "Rustic / Bohemian"
+      },
+      "budget": {
+        "under30": "Below RM30K",
+        "30to50": "RM30K – RM50K",
+        "50to80": "RM50K – RM80K",
+        "80to100": "RM80K – RM100K",
+        "over100": "Above RM100K",
+        "notSure": "Not sure yet"
+      },
+      "planningStatus": {
+        "justStarted": "Just started",
+        "venueConfirmed": "Venue confirmed",
+        "vendorsBooked": "Some vendors booked",
+        "needSupport": "Need planning support"
+      }
+    },
+    "errors": {
+      "required": "Please fill this in.",
+      "phone": "Please enter a valid WhatsApp number.",
+      "email": "Please enter a valid email address.",
+      "date": "Please choose a valid date.",
+      "past": "Please choose a date that hasn't passed.",
+      "guests": "Please enter a number between 1 and 5,000.",
+      "tooLong": "This is a little too long.",
+      "pickOne": "Please choose at least one.",
+      "consent": "Please tick this box so we can contact you.",
+      "summary": "A few details need your attention."
+    },
+    "privacy": "Your details are used only to respond to your enquiry.",
+    "privacyLink": "Privacy Policy",
+    "result": {
+      "savedTitle": "Thank You for Sharing Your Wedding Plans!",
+      "savedLine": "We've received your wedding details. Our team will review your requirements and get in touch with you soon.",
+      "reference": "Your reference",
+      "whatsappCta": "Send My Wedding Details via WhatsApp",
+      "whatsappNote": "This opens WhatsApp with your details written out. Nothing is sent until you tap Send in WhatsApp.",
+      "whatsappMissing": "Our WhatsApp line isn't set up on this site yet — our team will contact you on the number you gave us.",
+      "planner": "Start my wedding planner",
+      "plannerNote": "Your names, date and venue are filled in for you. The planner is kept on this device.",
+      "home": "Back to home",
+      "notConfiguredTitle": "We couldn't save your details online",
+      "notConfiguredLine": "Online submissions aren't switched on yet. Your answers are still here — please send them to us on WhatsApp so nothing is lost.",
+      "notConfiguredNoWa": "Online submissions aren't switched on yet. Your answers are still on this page; please try again later.",
+      "errorTitle": "Your details weren't sent",
+      "errorLine": "Something went wrong on our side and nothing was saved. Please try again in a moment.",
+      "rateLimited": "Several assessments were sent from here in a short time. Please wait a few minutes and try again.",
+      "offline": "We couldn't reach the server. Check your connection and try again.",
+      "retry": "Try again"
+    },
+    "whatsapp": {
+      "greeting": "Hello Jasmine Ever After! We'd love to share our wedding plans with you.",
+      "sections": {
+        "about": "About us",
+        "wedding": "Wedding details",
+        "needs": "What we're looking for",
+        "budget": "Budget & planning"
+      },
+      "fields": {
+        "bride": "Bride",
+        "groom": "Groom",
+        "whatsapp": "WhatsApp",
+        "email": "Email",
+        "location": "Location",
+        "date": "Preferred date",
+        "celebration": "Celebration",
+        "guests": "Guests expected",
+        "venue": "Venue",
+        "services": "Services",
+        "styles": "Styles",
+        "budget": "Budget",
+        "status": "Planning status",
+        "notes": "Additional requests",
+        "reference": "Reference"
+      },
+      "undecided": "Not decided yet",
+      "none": "—",
+      "colon": ": "
+    }
+  },
+  "admin": {
+    "meta": "Wedding Enquiries · Admin",
+    "badge": "Admin",
+    "title": "Wedding Enquiries",
+    "line": "Assessments sent from the website, newest first.",
+    "logout": "Log out",
+    "site": "View website",
+    "login": {
+      "title": "Admin sign in",
+      "line": "This area is for the Jasmine Ever After team only.",
+      "password": "Password",
+      "submit": "Sign in",
+      "wrong": "That password isn't right.",
+      "limited": "Too many attempts. Please wait a few minutes.",
+      "notConfigured": "Admin access isn't set up yet",
+      "notConfiguredLine": "Set these on the server, then restart it:"
+    },
+    "storage": {
+      "notConfigured": "Enquiries can't be stored yet",
+      "notConfiguredLine": "Connect a database so assessments are saved. Missing on the server:",
+      "localFile": "Local test storage — for trying the flow on this computer only. Don't use it for real customer details.",
+      "error": "The enquiries couldn't be loaded. Please try again shortly."
+    },
+    "columns": {
+      "couple": "Couple",
+      "bride": "Bride",
+      "groom": "Groom",
+      "whatsapp": "WhatsApp",
+      "date": "Wedding date",
+      "location": "Location",
+      "budget": "Budget",
+      "guests": "Guests",
+      "submitted": "Submitted",
+      "status": "Status",
+      "reference": "Reference"
+    },
+    "search": "Search by name or reference",
+    "searchLabel": "Search",
+    "status": "Status",
+    "statusAll": "All statuses",
+    "from": "Wedding from",
+    "to": "Wedding to",
+    "apply": "Apply",
+    "clear": "Clear",
+    "count": "{n} enquiries",
+    "countOne": "1 enquiry",
+    "empty": "No enquiries yet. New assessments will appear here.",
+    "emptyFiltered": "No enquiries match these filters.",
+    "statuses": {
+      "new": "New",
+      "contacted": "Contacted",
+      "consultation": "Consultation Scheduled",
+      "proposal": "Proposal Sent",
+      "confirmed": "Confirmed",
+      "closed": "Closed"
+    },
+    "detail": {
+      "back": "All enquiries",
+      "openWhatsapp": "Open WhatsApp chat",
+      "whatsappNote": "Opens a chat with the couple in WhatsApp.",
+      "status": "Status",
+      "save": "Update status",
+      "saved": "Saved",
+      "notes": "Internal notes",
+      "notesLine": "Only your team sees these.",
+      "notePlaceholder": "e.g. Called on Tuesday, sending venue shortlist",
+      "addNote": "Add note",
+      "noNotes": "No notes yet.",
+      "assessment": "Full assessment",
+      "submitted": "Submitted",
+      "language": "Language",
+      "languages": {
+        "en": "English",
+        "zh": "中文"
+      },
+      "notFound": "This enquiry doesn't exist or was removed."
+    },
+    "undecided": "Not decided",
+    "none": "—"
   }
 }
