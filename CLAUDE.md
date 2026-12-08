@@ -71,7 +71,7 @@ not yet chosen: keep checkout configurable.
     user-facing text in components. `src/proxy.ts` redirects bare paths using the `jea_locale` cookie or browser language.
     The dashboard, forms, notifications and AI assistant must use the same dictionaries; the assistant replies in the user's locale.
   - Currency: MYR (RM) default via `src/lib/format.ts` (`formatMoney` takes any ISO currency for later markets).
-  - Photos: only the four owner-supplied brand images in `public/images/brand/`, listed in `src/lib/images.ts` and `docs/PHOTO-CREDITS.md`. Never add stock photos; use typography for sections without an image.
+  - Photos: only the owner-supplied brand images (four scenes plus three How It Works step photos) in `public/images/brand/`, listed in `src/lib/images.ts` and `docs/PHOTO-CREDITS.md`. Never add stock photos; use typography for sections without an image.
   - Still placeholders: lifetime price, contact email, social links, Privacy/Terms text, login/signup (Stage 3).
 - Full redesign (brief "Complete Website Redesign", Dec 2026): done on `claude/v1-build`, awaiting owner review.
   - Planner at `/[lang]/plan/*`: dashboard plus the six feature screens, all working. Until Supabase exists the plan is

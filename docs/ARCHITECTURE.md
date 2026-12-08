@@ -99,8 +99,8 @@ dated from the wedding date at onboarding; the couple can edit, complete or dele
 
 ## 7. Photography
 Licensed photography only, no cartoon or AI-looking images. Preferred: the owner's own or purchased
-photos. Current: four owner-supplied brand images (see `docs/PHOTO-CREDITS.md`); no stock photography with credits recorded in `docs/PHOTO-CREDITS.md`,
-marked for replacement. Images served through next/image, sized per device.
+photos. Current: seven owner-supplied brand images (four scenes, three How It Works step photos),
+listed in `docs/PHOTO-CREDITS.md`; no stock photography. Images served through next/image, sized per device.
 
 ## 7b. Interim storage and assistant (redesign, Dec 2026)
 - `src/lib/plan/`: types, selectors (all dashboard figures), templates, sample wedding and a

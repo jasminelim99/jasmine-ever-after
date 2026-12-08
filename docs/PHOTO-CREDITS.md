@@ -1,6 +1,6 @@
 # Photography
 
-The site uses **four brand images supplied by the owner** (custom-generated for Jasmine Ever After).
+The site uses **seven brand images supplied by the owner** (four scenes and three step photos) (custom-generated for Jasmine Ever After).
 No stock photography is used. Sections without a dedicated image are designed with typography,
 soft backgrounds and fine lines instead.
 
@@ -18,8 +18,16 @@ as portraits rather than stretching them full-width.
 To replace an image: overwrite the file (or add a new one and point `src` at it), then update its
 size and focal point in `src/lib/images.ts`.
 
-## Photo slots waiting for photography
+## How It Works step photos (supplied Dec 2026)
 
-`photoSlots` in `src/lib/images.ts` marks frames designed for photos the owner will supply later
-(How It Works: `rings`, `stationery`, `florals`). While a slot is `null`, `PhotoSlot` shows an
-art-directed champagne panel. Add the file to `public/images/brand/` and set the slot to show it.
+Cut from one supplied three-panel image (each about 715 × 720, square). `photoSlots` in
+`src/lib/images.ts` points at them; setting a slot back to `null` shows the designed champagne panel.
+
+| Slot | File | Step |
+|---|---|---|
+| `rings` | `public/images/brand/step-rings.jpg` | 1 · Tell Us About Your Wedding |
+| `stationery` | `public/images/brand/step-stationery.jpg` | 2 · Organise Your Wedding Plan |
+| `florals` | `public/images/brand/step-florals.jpg` | 3 · Enjoy Your Journey |
+
+These are smaller than the scene photos. They look sharp at the size the section shows them; for
+larger use, ask the owner for the full-resolution originals.

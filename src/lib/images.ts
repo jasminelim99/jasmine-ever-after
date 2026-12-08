@@ -1,6 +1,6 @@
 /**
- * Every photograph the site uses, in one place: the four Jasmine Ever After brand images
- * supplied by the owner. To change one, replace the file in /public/images/brand/ (or add a
+ * Every photograph the site uses, in one place: the Jasmine Ever After brand images
+ * supplied by the owner (four scenes plus three How It Works step photos). To change one, replace the file in /public/images/brand/ (or add a
  * new file and point `src` at it) and update its size and focal point here.
  * Sections without a dedicated photograph use typography instead of stock images.
  */
@@ -12,7 +12,7 @@ export type SiteImage = {
   focus?: string;
 };
 
-const brand = (file: string, focus: string): SiteImage => ({ src: `/images/brand/${file}`, width: 1122, height: 1402, focus });
+const brand = (file: string, focus: string, width = 1122, height = 1402): SiteImage => ({ src: `/images/brand/${file}`, width, height, focus });
 
 export const images = {
   /** Couple portrait: homepage hero, planner setup. */
@@ -35,9 +35,9 @@ export type ImageKey = keyof typeof images;
  */
 export const photoSlots: Record<"rings" | "stationery" | "florals", SiteImage | null> = {
   /** How It Works, step 1: engagement ring, ring box or invitation suite. */
-  rings: null,
+  rings: brand("step-rings.jpg", "46% 50%", 716, 720),
   /** How It Works, step 2: wedding stationery and planning details on linen. */
-  stationery: null,
+  stationery: brand("step-stationery.jpg", "50% 45%", 703, 720),
   /** How It Works, step 3: florals or a quiet moment on the day. */
-  florals: null,
+  florals: brand("step-florals.jpg", "50% 42%", 715, 720),
 };
