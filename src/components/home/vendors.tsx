@@ -1,10 +1,19 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Brush, Camera, ClipboardList, Flower2, Landmark, Ribbon, Video, type LucideIcon } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { href } from "@/i18n/paths";
 
 const keys = ["venues", "photographers", "videographers", "makeup", "florists", "planners", "boutiques"] as const;
+const icons: Record<(typeof keys)[number], LucideIcon> = {
+  venues: Landmark,
+  photographers: Camera,
+  videographers: Video,
+  makeup: Brush,
+  florists: Flower2,
+  planners: ClipboardList,
+  boutiques: Ribbon,
+};
 
 /** Vendor categories as a typographic register on soft beige. */
 export function Vendors({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -27,11 +36,20 @@ export function Vendors({ locale, dict }: { locale: Locale; dict: Dictionary }) 
         <ul className="grid border-t border-brown/15 sm:grid-cols-2 lg:col-span-8">
           {keys.map((k, i) => (
             <li key={k} className="border-b border-brown/15 sm:odd:border-r sm:odd:pr-8 sm:even:pl-8 sm:[&:last-child:nth-child(odd)]:border-r-0">
-              <Link href={to} className="group flex items-baseline gap-5 py-7">
-                <span className="w-8 shrink-0 text-[12px] tracking-[0.2em] text-muted lining-nums">{String(i + 1).padStart(2, "0")}</span>
-                <span className="flex-1 font-serif text-[28px] leading-tight transition-transform duration-500 group-hover:translate-x-1 sm:text-[34px]">
+              <Link href={to} className="group flex items-center gap-5 py-6">
+                <span
+                  aria-hidden="true"
+                  className="flex size-12 shrink-0 items-center justify-center rounded-full border border-paper bg-[radial-gradient(circle_at_30%_25%,var(--color-paper),var(--color-champagne-soft))] text-brown/75 shadow-[0_10px_24px_-16px_rgb(81_68_59/0.45)] transition-colors duration-500 group-hover:bg-brown group-hover:text-ivory"
+                >
+                  {(() => {
+                    const Icon = icons[k];
+                    return <Icon size={19} strokeWidth={1.4} />;
+                  })()}
+                </span>
+                <span className="flex-1 font-serif text-[26px] leading-tight transition-transform duration-500 group-hover:translate-x-1 sm:text-[30px]">
                   {v.categories[k]}
                 </span>
+                <span className="text-[12px] tracking-[0.2em] text-muted lining-nums">{String(i + 1).padStart(2, "0")}</span>
               </Link>
             </li>
           ))}

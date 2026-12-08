@@ -12,7 +12,7 @@
   --color-champagne: #e9ded0;
   --color-taupe: #d8c9b8;
   --color-brown: #51443b;
-  --color-muted: #7b6b5e;
+  --color-muted: #6c5d51;
   --color-line: #e4d9cb;
   --color-paper: #fffdf9;
   --color-cream: #fbf8f3;
@@ -108,8 +108,8 @@ html:lang(zh-Hans) body { line-height: 1.75; }
   display: inline-flex;
   align-items: center;
   gap: 0.9rem;
-  font-size: 11px;
-  letter-spacing: 0.26em;
+  font-size: 12px;
+  letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--color-muted);
 }
@@ -125,7 +125,7 @@ html:lang(zh-Hans) body { line-height: 1.75; }
   height: 1px;
   background: var(--color-taupe);
 }
-:lang(zh-Hans) .eyebrow { letter-spacing: 0.2em; font-size: 12px; }
+:lang(zh-Hans) .eyebrow { letter-spacing: 0.18em; font-size: 13px; }
 }
 
 /* Page-load sequence for the hero: the one orchestrated moment. */

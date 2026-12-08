@@ -9,6 +9,8 @@ import { featureIds, href, planPath } from "@/i18n/paths";
 import { parseISODate } from "@/lib/plan/dates";
 import { savePlan, usePlanState } from "@/lib/plan/store";
 import { formatDate } from "@/lib/format";
+import { images } from "@/lib/images";
+import { Photo } from "@/components/ui/photo";
 import { FeatureIcon } from "@/components/feature-icon";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { usePlanner } from "./context";
@@ -54,15 +56,25 @@ export function PlannerShell({ children }: { children: ReactNode }) {
   }
 
   return (
-    <div className="min-h-screen lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:bg-[linear-gradient(to_right,var(--color-paper)_280px,transparent_280px)]">
-      <aside className="sticky top-0 hidden h-screen flex-col border-r border-line bg-paper px-6 py-7 lg:flex">
+    <div className="min-h-screen lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:bg-[linear-gradient(to_right,var(--color-champagne-soft)_280px,transparent_280px)]">
+      <aside className="sticky top-0 hidden h-screen flex-col border-r border-line/70 bg-[linear-gradient(180deg,var(--color-paper)_0%,var(--color-cream)_45%,var(--color-champagne-soft)_100%)] px-6 py-7 lg:flex">
         <Link href={href(locale)} className="inline-flex items-center gap-3">
           <Rings className="text-brown" />
           <span className="font-serif text-[21px] whitespace-nowrap">{t.brand}</span>
         </Link>
-        <div className="mt-10 border-b border-line pb-6">
-          <p className="font-serif text-[26px] leading-tight">{names || " "}</p>
-          <p className="mt-1 text-[13px] text-muted">{date ? formatDate(date, locale) : " "}</p>
+        <div className="mt-9 flex items-center gap-4 border-b border-line pb-6">
+          <span className="relative size-14 shrink-0 overflow-hidden rounded-full border-2 border-paper bg-beige shadow-[0_10px_24px_-14px_rgb(81_68_59/0.5)]">
+            {plan?.profile.photo ? (
+              // eslint-disable-next-line @next/next/no-img-element -- the couple's own photo is a data URL in device storage
+              <img src={plan.profile.photo} alt="" className="absolute inset-0 size-full object-cover" />
+            ) : (
+              <Photo image={images.reception} alt="" sizes="56px" />
+            )}
+          </span>
+          <div className="min-w-0">
+            <p className="truncate font-serif text-[24px] leading-tight">{names || " "}</p>
+            <p className="mt-0.5 text-[13px] text-muted">{date ? formatDate(date, locale) : " "}</p>
+          </div>
         </div>
         <nav aria-label={t.app.nav.label} className="mt-5 flex-1 overflow-y-auto">
           <ul className="space-y-1">
@@ -75,7 +87,7 @@ export function PlannerShell({ children }: { children: ReactNode }) {
                     aria-current={active ? "page" : undefined}
                     className={clsx(
                       "flex min-h-11 items-center gap-3.5 rounded-full px-4 text-[15px] transition-colors duration-300",
-                      active ? "bg-beige font-medium text-brown" : "text-muted hover:bg-beige/60 hover:text-brown",
+                      active ? "bg-paper font-medium text-brown shadow-[0_8px_20px_-14px_rgb(81_68_59/0.45)]" : "text-muted hover:bg-paper/70 hover:text-brown",
                     )}
                   >
                     <FeatureIcon id={it.id} size={19} />

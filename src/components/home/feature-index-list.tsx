@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import clsx from "clsx";
 import { ArrowUpRight } from "lucide-react";
 import { FeatureIcon } from "@/components/feature-icon";
 
-type Item = { id: string; title: string; line: string; to: string };
+type Item = { id: string; title: string; line: string; to: string; preview: ReactNode };
 
 const two = (n: number) => String(n).padStart(2, "0");
 
@@ -20,20 +20,23 @@ export function FeatureIndexList({ eyebrow, title, line, items }: { eyebrow: str
           <h2 className="reveal mt-5 text-h2">{title}</h2>
           <p className="reveal mt-5 max-w-sm text-[17px] text-muted">{line}</p>
           {/* Desktop: a quiet champagne page whose numeral and icon follow the line you're on */}
-          <div aria-hidden="true" className="relative mt-12 hidden aspect-[5/4] overflow-hidden rounded-card bg-champagne/60 lg:block">
+          <div aria-hidden="true" className="relative mt-12 hidden aspect-[6/5] overflow-hidden rounded-card bg-[radial-gradient(120%_90%_at_50%_0%,var(--color-champagne-soft),var(--color-champagne))] lg:block">
             {items.map((it, i) => (
               <div
                 key={it.id}
                 className={clsx(
-                  "absolute inset-0 flex flex-col justify-between p-10 transition-[opacity,transform] duration-[900ms] ease-[var(--ease-lux)]",
+                  "absolute inset-0 flex flex-col justify-between gap-6 p-9 transition-[opacity,transform] duration-[900ms] ease-[var(--ease-lux)]",
                   i === active ? "opacity-100" : "translate-y-3 opacity-0",
                 )}
               >
-                <FeatureIcon id={it.id} size={34} className="text-brown/70" />
-                <div>
-                  <span className="block font-serif text-[clamp(8rem,13vw,12rem)] leading-[0.8] font-light text-brown/85 lining-nums">{two(i + 1)}</span>
-                  <span className="mt-6 block font-serif text-[26px] italic text-muted">{it.title}</span>
+                <div className="flex items-center justify-between">
+                  <span className="flex items-center gap-3 font-serif text-[22px] italic text-muted">
+                    <FeatureIcon id={it.id} size={22} className="text-brown/70" />
+                    {it.title}
+                  </span>
+                  <span className="font-serif text-[40px] leading-none font-light text-brown/70 lining-nums">{two(i + 1)}</span>
                 </div>
+                <div className="rounded-[1.25rem] border border-line/70 bg-paper p-6 shadow-[0_24px_48px_-32px_rgb(81_68_59/0.35)]">{it.preview}</div>
               </div>
             ))}
           </div>

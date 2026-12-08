@@ -47,7 +47,7 @@ function Panel({ eyebrow, title, action, children, className }: { eyebrow?: stri
     <section className={clsx("rounded-[1.5rem] border border-line/70 bg-paper p-6 shadow-[0_1px_2px_rgb(81_68_59/0.04),0_24px_48px_-36px_rgb(81_68_59/0.32)] sm:p-8", className)}>
       <div className="flex items-start justify-between gap-4">
         <div>
-          {eyebrow && <p className="text-[11px] tracking-[0.22em] text-muted uppercase">{eyebrow}</p>}
+          {eyebrow && <p className="text-[12px] tracking-[0.22em] text-muted uppercase">{eyebrow}</p>}
           <h2 className={clsx("text-[28px] leading-tight sm:text-[32px]", eyebrow && "mt-2")}>{title}</h2>
         </div>
         {action}
@@ -74,7 +74,7 @@ function Legend({ items }: { items: { color: string; label: string; value: React
   return (
     <ul className="space-y-2.5">
       {items.map((it) => (
-        <li key={it.label} className="flex items-center gap-3 text-[14px]">
+        <li key={it.label} className="flex items-center gap-3 text-[15px]">
           <span
             aria-hidden="true"
             className="size-2.5 shrink-0 rounded-full"
@@ -170,7 +170,7 @@ export function Dashboard() {
         <div className="relative flex flex-col p-6 sm:p-10 lg:p-12">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_0%_0%,rgb(233_222_208/0.55),transparent_60%)]" />
           <div className="relative">
-            <p className="text-[11px] tracking-[0.24em] text-muted uppercase">{d.eyebrow}</p>
+            <p className="text-[12px] tracking-[0.24em] text-muted uppercase">{d.eyebrow}</p>
             <p className="mt-6 text-[15px] text-muted">{d.welcome}</p>
             <h1 className="mt-1 text-[clamp(2.8rem,5.6vw,5.2rem)] leading-[0.98]">{names}</h1>
             <p className="mt-4 text-[15px]">
@@ -192,7 +192,7 @@ export function Dashboard() {
                 </div>
                 {trip && (
                   <div className="mt-9">
-                    <div className="flex justify-between text-[11px] tracking-[0.16em] text-muted uppercase">
+                    <div className="flex justify-between text-[12px] tracking-[0.16em] text-muted uppercase">
                       <span>{d.journeyStart}</span>
                       <span>{fill(d.journeyPct, { n: trip.percent })}</span>
                       <span>{d.journeyDay}</span>
@@ -296,7 +296,7 @@ export function Dashboard() {
           </div>
           {next[0] && (
             <div className="mt-7 rounded-[1rem] bg-beige/70 px-5 py-4">
-              <p className="text-[11px] tracking-[0.2em] text-muted uppercase">{d.upNext}</p>
+              <p className="text-[12px] tracking-[0.2em] text-muted uppercase">{d.upNext}</p>
               <p className="mt-1.5 font-serif text-[20px] leading-snug">{taskTitle(next[0])}</p>
               {parseISODate(next[0].due) && (
                 <p className={clsx("mt-1 text-[13px] lining-nums", next[0].overdue ? warn : "text-muted")}>
@@ -310,7 +310,7 @@ export function Dashboard() {
         <Panel eyebrow={d.budget} title={budget.total ? money(budget.actual) : d.budget} action={<More to={link("/plan/budget")} label={t.features.budget.title} />}>
           {budget.total ? (
             <>
-              <p className="mt-1 text-[14px] text-muted lining-nums">
+              <p className="mt-1 text-[15px] text-muted lining-nums">
                 {d.spent} {d.of} {money(budget.total)}
               </p>
               <div className="mt-6 flex h-2.5 overflow-hidden rounded-full bg-champagne" role="img" aria-label={`${d.spent} ${money(budget.actual)} ${d.of} ${money(budget.total)}`}>
@@ -332,13 +332,13 @@ export function Dashboard() {
               </div>
               {topCats.length > 0 && (
                 <div className="mt-6 border-t border-line pt-5">
-                  <p className="text-[11px] tracking-[0.2em] text-muted uppercase">{d.topCategories}</p>
+                  <p className="text-[12px] tracking-[0.2em] text-muted uppercase">{d.topCategories}</p>
                   <div className="mt-3 flex h-1.5 overflow-hidden rounded-full" aria-hidden="true">
                     {[...topCats, ...(restCats ? [{ category: "other", amount: restCats }] : [])].map((x, i) => (
                       <div key={x.category + i} style={{ flexGrow: x.amount, background: tones[i] ?? tones[3] }} />
                     ))}
                   </div>
-                  <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[13px] text-muted">
+                  <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[14px] text-muted">
                     {topCats.map((x, i) => (
                       <li key={x.category} className="flex items-center gap-1.5">
                         <span aria-hidden="true" className="size-2 rounded-full" style={{ background: tones[i] }} />
@@ -509,7 +509,7 @@ export function Dashboard() {
                       {m.wedding && <Gem size={18} strokeWidth={1.5} className="m-auto text-ivory" aria-hidden="true" />}
                     </div>
                     <span className={clsx("mt-3 text-[13px]", m.wedding ? "font-medium" : "text-muted", i === 0 && "text-brown")}>{formatMonthShort(m.date, locale)}</span>
-                    <span className="h-4 text-[11px] text-muted lining-nums">{showYear ? m.date.getFullYear() : ""}</span>
+                    <span className="h-4 text-[12px] text-muted lining-nums">{showYear ? m.date.getFullYear() : ""}</span>
                   </li>
                 );
               })}

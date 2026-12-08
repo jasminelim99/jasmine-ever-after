@@ -2,6 +2,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { featureIds, href } from "@/i18n/paths";
 import { FeatureIndexList } from "./feature-index-list";
+import { FeaturePreview } from "./feature-preview";
 
 /** The seven planning tools as an editorial index: a large numeral follows the line you're on. */
 export function FeatureIndex({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -10,6 +11,7 @@ export function FeatureIndex({ locale, dict }: { locale: Locale; dict: Dictionar
     title: dict.features[id].title,
     line: dict.features[id].line,
     to: href(locale, `/features#${id}`),
+    preview: <FeaturePreview id={id} dict={dict} locale={locale} />,
   }));
   return (
     <section id="features" className="bg-paper">
