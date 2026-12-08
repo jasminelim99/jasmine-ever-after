@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getDictionary, getLocale } from "@/i18n/dictionaries";
+import { getDictionary } from "@/i18n/dictionaries";
 import { business } from "@/lib/business";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -10,7 +10,7 @@ export async function generateMetadata(): Promise<Metadata> {
 type Section = { title: string; body: string[]; list?: string[]; review?: string };
 
 export default async function PrivacyPage() {
-  const [locale, dict] = await Promise.all([getLocale(), getDictionary()]);
+  const dict = await getDictionary();
   const p = dict.pages.privacy;
   const sections = p.sections as Section[];
   return (
@@ -70,7 +70,7 @@ export default async function PrivacyPage() {
               WhatsApp <a href={business.telHref} className="ink-link">{business.phone}</a>
             </li>
             <li className="text-muted">
-              <address className="not-italic">{business.address[locale]}</address>
+              <address className="not-italic">{business.address}</address>
             </li>
           </ul>
         </section>

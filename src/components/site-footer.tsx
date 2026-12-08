@@ -32,7 +32,7 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
                 </a>
               </li>
               <li className="pt-1 leading-relaxed text-muted">
-                <address className="not-italic">{business.address[locale]}</address>
+                <address className="not-italic">{business.address}</address>
               </li>
             </ul>
           </div>

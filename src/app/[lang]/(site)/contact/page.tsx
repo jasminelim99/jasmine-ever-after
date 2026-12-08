@@ -63,7 +63,7 @@ export default async function ContactPage() {
               <MapPin size={19} strokeWidth={1.4} />
             </span>
             <h2 className={label}>{c.address}</h2>
-            <address className="mt-2 text-[18px] leading-snug not-italic">{business.address[locale]}</address>
+            <address className="mt-2 text-[18px] leading-snug not-italic">{business.address}</address>
             <p className="mt-4 text-[14px] leading-relaxed text-muted">{c.visitNote}</p>
             <span className="flex-1" />
             <p className="mt-6 rounded-soft bg-champagne-soft px-4 py-3 text-[14px] leading-relaxed text-brown">{c.storeNote}</p>

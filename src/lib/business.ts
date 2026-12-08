@@ -1,5 +1,4 @@
 import { formatPhone, normalisePhone } from "@/lib/enquiry/phone";
-import type { Locale } from "@/i18n/config";
 
 /**
  * Jasmine Ever After's confirmed business details: the one place to change them.
@@ -10,10 +9,8 @@ const details = {
   /** As the owner writes it; also used for the click-to-chat link. */
   phone: "018-204 4589",
   email: "shopcjasmine@gmail.com",
-  address: {
-    en: "Old Klang Road, Kuala Lumpur, Malaysia",
-    zh: "马来西亚吉隆坡旧巴生路（Old Klang Road）",
-  } satisfies Record<Locale, string>,
+  /** Shown in English on every page, in both languages. */
+  address: "Old Klang Road, Kuala Lumpur, Malaysia",
 };
 
 const whatsapp = normalisePhone(details.phone);
