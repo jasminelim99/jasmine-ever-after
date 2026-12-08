@@ -10,13 +10,14 @@ type Item = { id: string; title: string; line: string; to: string };
 
 const two = (n: number) => String(n).padStart(2, "0");
 
-export function FeatureIndexList({ title, line, items }: { title: string; line: string; items: Item[] }) {
+export function FeatureIndexList({ eyebrow, title, line, items }: { eyebrow: string; title: string; line: string; items: Item[] }) {
   const [active, setActive] = useState(0);
   return (
     <div className="grid gap-12 lg:grid-cols-12 lg:gap-16">
       <div className="lg:col-span-5">
         <div className="lg:sticky lg:top-28">
-          <h2 className="reveal text-h2">{title}</h2>
+          <p className="reveal eyebrow">{eyebrow}</p>
+          <h2 className="reveal mt-5 text-h2">{title}</h2>
           <p className="reveal mt-5 max-w-sm text-[17px] text-muted">{line}</p>
           {/* Desktop: a quiet champagne page whose numeral and icon follow the line you're on */}
           <div aria-hidden="true" className="relative mt-12 hidden aspect-[5/4] overflow-hidden rounded-card bg-champagne/60 lg:block">

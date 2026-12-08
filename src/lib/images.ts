@@ -26,3 +26,18 @@ export const images = {
 } satisfies Record<string, SiteImage>;
 
 export type ImageKey = keyof typeof images;
+
+/**
+ * Places designed for photography the owner will supply later. While a slot is `null` the site
+ * shows an art-directed champagne panel instead (see `PhotoSlot`), so nothing looks unfinished.
+ * To fill one: add the file to /public/images/brand/ and set the slot, e.g.
+ *   rings: brand("rings-stationery.jpg", "50% 50%"),
+ */
+export const photoSlots: Record<"rings" | "stationery" | "florals", SiteImage | null> = {
+  /** How It Works, step 1: engagement ring, ring box or invitation suite. */
+  rings: null,
+  /** How It Works, step 2: wedding stationery and planning details on linen. */
+  stationery: null,
+  /** How It Works, step 3: florals or a quiet moment on the day. */
+  florals: null,
+};

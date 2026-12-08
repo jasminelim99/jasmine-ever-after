@@ -11,8 +11,10 @@ export function Pricing({ locale, dict }: { locale: Locale; dict: Dictionary }) 
   const p = dict.pricing;
   const price = pricing.lifetime.amount === null ? null : formatMoney(pricing.lifetime.amount, locale, pricing.lifetime.currency);
   return (
-    <section id="pricing" className="mx-auto max-w-[1320px] px-5 py-24 text-center sm:px-8 lg:py-36">
-      <h2 className="reveal mx-auto max-w-4xl text-display">{p.title}</h2>
+    <section id="pricing" className="bg-paper">
+      <div className="mx-auto max-w-[1320px] px-5 py-24 text-center sm:px-8 lg:py-36">
+      <p className="reveal eyebrow eyebrow-center">{dict.eyebrows.pricing}</p>
+      <h2 className="reveal mx-auto mt-5 max-w-4xl text-display">{p.title}</h2>
       <p className="reveal mx-auto mt-6 max-w-md text-[17px] text-muted">{p.line}</p>
 
       <div className="reveal mx-auto mt-16 grid max-w-5xl overflow-hidden rounded-card border border-line bg-paper text-left shadow-paper md:grid-cols-[1fr_1.15fr]">
@@ -37,6 +39,7 @@ export function Pricing({ locale, dict }: { locale: Locale; dict: Dictionary }) 
           </ul>
           <p className="mt-10 border-t border-line pt-6 text-[13px] leading-relaxed text-muted">{p.aiNote}</p>
         </div>
+      </div>
       </div>
     </section>
   );

@@ -29,6 +29,16 @@ Read these before any work:
 - Large editorial wedding photography, minimalist line icons, rounded cards, subtle shadows,
   generous whitespace, subtle animation. Responsive on iPhone, iPad and desktop.
 
+## Visual system (premium upgrade, Dec 2026)
+- Section rhythm on the homepage alternates ivory, cream-white (`paper`), soft champagne (`champagne-soft`),
+  beige and an ivory-to-champagne closing; never several identical beige sections in a row.
+- Each homepage section opens with an `.eyebrow` label (small caps with a taupe rule; `eyebrows` in the dictionaries).
+- Mobile hero: framed photo (about a third of the screen), headline, one sentence and Start Planning all in the first screen.
+- Chinese gets taller line heights (unlayered rules in `globals.css`) and headline parts that never split
+  mid-phrase (`hero.titleParts`).
+- Dashboard is a "wedding concierge": cover card with countdown and journey line, progress / budget / guests
+  cards, next steps, key milestones, month-by-month timeline. Every figure comes from `src/lib/plan/selectors.ts`.
+
 ## Visual impact rule (brief section 11, very important)
 - Less text, more wow: short elegant headlines; descriptions of one or two short sentences; no long
   paragraphs; never repeat information across sections.

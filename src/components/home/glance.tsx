@@ -8,10 +8,13 @@ import { JournalPage } from "./journal-page";
 export function Glance({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const g = dict.glance;
   return (
-    <section className="bg-beige py-24 lg:py-36">
+    <section className="bg-champagne-soft py-24 lg:py-36">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-          <h2 className="reveal max-w-xl text-h2">{g.title}</h2>
+          <div className="reveal">
+          <p className="eyebrow">{dict.eyebrows.glance}</p>
+          <h2 className="mt-5 max-w-xl text-h2">{g.title}</h2>
+        </div>
           <p className="reveal max-w-xs text-[17px] text-muted">{g.line}</p>
         </div>
 

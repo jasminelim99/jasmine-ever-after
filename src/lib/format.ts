@@ -59,3 +59,8 @@ export function currencySymbol(locale: Locale, currency: string = DEFAULT_CURREN
   const parts = new Intl.NumberFormat(intlLocale[locale], { style: "currency", currency, currencyDisplay: "narrowSymbol" }).formatToParts(0);
   return parts.find((p) => p.type === "currency")?.value ?? currency;
 }
+
+/** "Jun" / "6月" */
+export function formatMonthShort(date: Date, locale: Locale): string {
+  return new Intl.DateTimeFormat(intlLocale[locale], { month: "short" }).format(date);
+}

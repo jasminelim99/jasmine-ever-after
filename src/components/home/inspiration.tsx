@@ -7,9 +7,13 @@ export function Inspiration({ dict }: { dict: Dictionary }) {
   const s = dict.inspiration.styles;
   const moods = [s.classic, s.minimal, s.garden, s.luxury];
   return (
-    <section id="inspiration" className="mx-auto max-w-[1320px] px-5 py-24 sm:px-8 lg:py-36">
+    <section id="inspiration" className="bg-paper">
+      <div className="mx-auto max-w-[1320px] px-5 py-24 sm:px-8 lg:py-36">
       <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-        <h2 className="reveal text-h2">{dict.inspiration.title}</h2>
+        <div className="reveal">
+          <p className="eyebrow">{dict.eyebrows.inspiration}</p>
+          <h2 className="mt-5 text-h2">{dict.inspiration.title}</h2>
+        </div>
         <p className="reveal max-w-xs text-[17px] text-muted">{dict.inspiration.line}</p>
       </div>
 
@@ -36,6 +40,7 @@ export function Inspiration({ dict }: { dict: Dictionary }) {
             </li>
           ))}
         </ol>
+      </div>
       </div>
     </section>
   );

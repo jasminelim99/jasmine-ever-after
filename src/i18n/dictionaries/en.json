@@ -95,7 +95,11 @@
     "subtitle": "Everything you need to create a beautiful celebration, thoughtfully organised in one place.",
     "primary": "Start Planning",
     "secondary": "Explore Features",
-    "alt": "A bride and groom embracing beside a white floral arch in soft daylight"
+    "alt": "A bride and groom embracing beside a white floral arch in soft daylight",
+    "titleParts": [
+      "Plan Your",
+      "Dream Wedding"
+    ]
   },
   "index": {
     "title": "Seven tools. One calm place.",
@@ -407,7 +411,38 @@
       "seated": "{n} of {total} seated",
       "photoAdd": "Add your photo",
       "photoChange": "Change photo",
-      "photoError": "That photo couldn't be used. Please try a JPEG or PNG image."
+      "photoError": "That photo couldn't be used. Please try a JPEG or PNG image.",
+      "eyebrow": "Your wedding journal",
+      "journey": "Your journey",
+      "journeyStart": "Plan begun",
+      "journeyToday": "Today",
+      "journeyDay": "Wedding day",
+      "journeyPct": "{n}% of the way",
+      "monthsWeeks": "About {m} months and {w} weeks",
+      "weeksDays": "{w} weeks and {d} days",
+      "open": "To do",
+      "done": "Done",
+      "overdueLabel": "Overdue",
+      "paid": "Paid",
+      "spentNotPaid": "Spent, not yet paid",
+      "unspent": "Still available",
+      "topCategories": "Where it goes",
+      "setBudget": "Set your budget",
+      "guestsTitle": "Guests & seating",
+      "noGuests": "No guests yet.",
+      "addGuests": "Add guests",
+      "seatingLine": "Seated at tables",
+      "milestones": "Key milestones",
+      "noMilestones": "Add the suggested checklist to see your milestones.",
+      "weddingDay": "Your wedding day",
+      "timeline": "Wedding timeline",
+      "timelineLine": "Your tasks, month by month, until the day.",
+      "timelineEmpty": "Set your wedding date to see your timeline.",
+      "tasksCount": "{n} tasks",
+      "noTasksMonth": "Free month",
+      "openChecklist": "Open the checklist",
+      "monthsOnly": "About {m} months",
+      "upNext": "Up next"
     },
     "budget": {
       "line": "Every ringgit, planned and accounted for.",
@@ -599,5 +634,15 @@
       "photo": "Our photo",
       "photoHint": "Change it from the dashboard."
     }
+  },
+  "eyebrows": {
+    "features": "The tools",
+    "glance": "At a glance",
+    "how": "The process",
+    "inspiration": "Inspiration",
+    "vendors": "Vendors",
+    "assistant": "Your concierge",
+    "pricing": "Lifetime access",
+    "closing": "Begin"
   }
 }

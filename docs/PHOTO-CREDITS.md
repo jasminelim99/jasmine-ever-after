@@ -17,3 +17,9 @@ as portraits rather than stretching them full-width.
 
 To replace an image: overwrite the file (or add a new one and point `src` at it), then update its
 size and focal point in `src/lib/images.ts`.
+
+## Photo slots waiting for photography
+
+`photoSlots` in `src/lib/images.ts` marks frames designed for photos the owner will supply later
+(How It Works: `rings`, `stationery`, `florals`). While a slot is `null`, `PhotoSlot` shows an
+art-directed champagne panel. Add the file to `public/images/brand/` and set the slot to show it.

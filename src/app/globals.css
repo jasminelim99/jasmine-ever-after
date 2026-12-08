@@ -15,6 +15,8 @@
   --color-muted: #7b6b5e;
   --color-line: #e4d9cb;
   --color-paper: #fffdf9;
+  --color-cream: #fbf8f3;
+  --color-champagne-soft: #f3ebe0;
   --color-blush: #e8cfc6;
 
   --font-serif: var(--font-cormorant), var(--font-noto-serif-sc), "Songti SC", Georgia, serif;
@@ -90,6 +92,40 @@ body {
     font: inherit;
     color: inherit;
   }
+}
+
+/*
+  Simplified Chinese needs more air than Cormorant's tight Latin setting: taller lines for
+  headings and body. Unlayered so it wins over the size utilities' built-in line heights.
+*/
+html:lang(zh-Hans) body { line-height: 1.75; }
+:lang(zh-Hans) :is(h1, h2, h3) { line-height: 1.24; }
+:lang(zh-Hans) .text-mega { line-height: 1.12; letter-spacing: 0.03em; }
+
+@layer components {
+/* Small uppercase section label with a short taupe rule: the editorial running head. */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+.eyebrow::before {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background: var(--color-taupe);
+}
+.eyebrow-center::after {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background: var(--color-taupe);
+}
+:lang(zh-Hans) .eyebrow { letter-spacing: 0.2em; font-size: 12px; }
 }
 
 /* Page-load sequence for the hero: the one orchestrated moment. */

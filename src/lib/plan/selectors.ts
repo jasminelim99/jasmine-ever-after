@@ -71,3 +71,62 @@ export function vendorTotals(plan: Plan) {
     agreed: plan.vendors.reduce((s, v) => s + (v.agreed ?? 0), 0),
   };
 }
+
+/** How far along the planning journey is: from the day the plan was created to the wedding. */
+export function journey(plan: Plan, today: Date): { start: Date; end: Date; percent: number } | null {
+  const end = parseISODate(plan.profile.date);
+  const created = new Date(plan.createdAt);
+  if (!end || Number.isNaN(created.getTime())) return null;
+  const start = new Date(created.getFullYear(), created.getMonth(), created.getDate());
+  const total = dayDiff(start, end);
+  if (total <= 0) return null;
+  const percent = Math.round(Math.min(1, Math.max(0, dayDiff(start, today) / total)) * 100);
+  return { start, end, percent };
+}
+
+export type TimelineMonth = { key: string; date: Date; total: number; done: number; overdue: number; wedding: boolean };
+
+/**
+ * Tasks grouped by month, from this month to the wedding month (at most 24 months).
+ * Unfinished tasks from earlier months are counted as overdue in the current month.
+ */
+export function monthlyTimeline(plan: Plan, today: Date): TimelineMonth[] {
+  const wedding = parseISODate(plan.profile.date);
+  if (!wedding || dayDiff(today, wedding) < 0) return [];
+  const first = new Date(today.getFullYear(), today.getMonth(), 1);
+  const span = Math.min(24, (wedding.getFullYear() - first.getFullYear()) * 12 + wedding.getMonth() - first.getMonth());
+  const months: TimelineMonth[] = Array.from({ length: span + 1 }, (_, i) => {
+    const date = new Date(first.getFullYear(), first.getMonth() + i, 1);
+    return { key: `${date.getFullYear()}-${date.getMonth()}`, date, total: 0, done: 0, overdue: 0, wedding: i === span };
+  });
+  for (const t of plan.tasks) {
+    const due = parseISODate(t.due);
+    if (!due) continue;
+    const idx = (due.getFullYear() - first.getFullYear()) * 12 + due.getMonth() - first.getMonth();
+    if (idx < 0) {
+      if (!t.done) months[0].overdue++;
+      continue;
+    }
+    const m = months[idx];
+    if (!m) continue;
+    m.total++;
+    if (t.done) m.done++;
+    else if (dayDiff(today, due) < 0) m.overdue++;
+  }
+  return months;
+}
+
+/** The checklist's landmark tasks, in date order, when the couple has them. */
+export const milestoneTemplates = ["bookVenue", "bookPhotographer", "saveTheDates", "sendInvitations", "finalFitting"];
+export function milestones(plan: Plan): Task[] {
+  return plan.tasks
+    .filter((t) => t.template && milestoneTemplates.includes(t.template))
+    .sort((a, b) => (a.due ?? "9999").localeCompare(b.due ?? "9999"));
+}
+
+/** Spending by category (actual where known, otherwise the estimate), largest first. */
+export function budgetByCategory(plan: Plan): { category: string; amount: number }[] {
+  const m = new Map<string, number>();
+  for (const i of plan.budget) m.set(i.category, (m.get(i.category) ?? 0) + (i.actual ?? i.estimated ?? 0));
+  return [...m].map(([category, amount]) => ({ category, amount })).filter((x) => x.amount > 0).sort((a, b) => b.amount - a.amount);
+}

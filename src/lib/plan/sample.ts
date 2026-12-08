@@ -56,7 +56,8 @@ export function samplePlan(today: Date): Plan {
       { name: "Blush & Bloom", category: "florist", contact: "Amanda", phone: "", email: "", quote: 4800, agreed: null, payment: "none", note: "Peonies if in season" },
     ].map((v) => ({ id: uid(), ...v })) as Plan["vendors"],
     tables,
-    createdAt: now,
+    // The sample couple began planning a few months ago, so the journey line has somewhere to start.
+    createdAt: new Date(today.getFullYear(), today.getMonth() - 4, today.getDate()).toISOString(),
     updatedAt: now,
   };
 }
