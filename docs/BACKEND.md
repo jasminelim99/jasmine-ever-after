@@ -56,3 +56,37 @@ Run `supabase/migrations/0001_enquiries_and_accounts.sql` once in the Supabase S
   - Per-account separation can only be tested once Supabase exists.
 - **Admin access is interim.** It uses one shared password with a signed, httpOnly, 8-hour cookie. Replace it with Supabase Auth plus `profiles.role = 'admin'` when accounts arrive.
 - **The rate limit is per server instance and in memory.** Use a shared store (e.g. Upstash) if spam appears.
+
+# AI Wedding Assistant and its knowledge base
+
+## How answers are produced
+1. **One question per request.** The chat (planner `/plan/assistant` and the homepage sample) sends each question to `POST /api/assistant`. The knowledge base never ships to the browser; only the single answer does.
+2. **Retrieval from the approved Q&A Index.** `src/lib/assistant/kb/respond.ts` looks only at enabled questions in enabled categories (`match.ts` explains the matching).
+   - When a question clearly matches, the reply is that entry's approved answer, word for word.
+   - When nothing clearly matches, the reply is the owner's hand-off: the team will confirm, plus a link to the enquiry form. The assistant never stretches an unrelated answer to fit.
+   - Tests cover all 36 questions in three languages, everyday wording, and off-topic questions such as florists, refunds, discounts and weather.
+3. **Language.** The reply follows the customer's language: English, 中文 or Bahasa Malaysia. The Malay answer is optional per entry; when it is missing, the assistant answers in English rather than translating on the fly.
+4. **Enquiry form.** Entries marked "Offer the enquiry form" show a link to `/[lang]/assessment` under the answer. The fallback always shows it.
+5. **No AI model yet.** `src/lib/assistant/instructions.ts` holds the owner's assistant instructions, server-only, for when an AI model (AI Flow) is connected. Even then, the model should only phrase answers from the retrieved approved entries.
+
+## Where the Q&A Index lives
+| Setup | Source | Editable in admin |
+|---|---|---|
+| Supabase configured | `qa_categories` and `qa_entries` (`supabase/migrations/0002_assistant_knowledge_base.sql`, which also seeds V1.0) | Yes |
+| `ENQUIRY_STORE=local-file` (development only) | `.data/knowledge.json` (starts as a copy of V1.0) | Yes |
+| Neither | `src/lib/assistant/kb/seed-v1.json`, server-side | No: the admin page says so |
+
+## Admin: `/[lang]/admin/knowledge`
+- Search questions, answers and keywords, and filter by category.
+- Switch any question or category on or off.
+- Add and edit questions: English and 中文 are required, Bahasa Malaysia is optional. Each question also has:
+  - alternative phrasings and keywords
+  - its order and category
+  - the enquiry-link option
+- Add and edit categories.
+- **Try the assistant:** ask as a customer would, and the page shows which entry answered, or that the question isn't covered.
+
+## Content to review
+- The English Q&A is the owner's V1.0, unchanged.
+- The 简体中文 and Bahasa Malaysia translations and the alternative phrasings were written for this build. Please review them in the admin area.
+- The FAQ page and the pricing note now use the same wording as answer H3 about fair usage limits.

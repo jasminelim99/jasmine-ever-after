@@ -12,7 +12,7 @@ import { parseISODate } from "@/lib/plan/dates";
 import { Notice, StatusPill, adminControl } from "@/components/admin/ui";
 import { selectChevron } from "@/components/ui/select-chevron";
 import { buttonBase, buttonStyles } from "@/components/ui/button-link";
-import { LocalFileBanner, LogoutButton, NoStorage, adminStore } from "./guard";
+import { LocalFileBanner, LogoutButton, NoStorage, Tabs, adminStore } from "./guard";
 
 type Props = PageProps<"/[lang]/admin/enquiries">;
 
@@ -53,6 +53,7 @@ async function Enquiries({ searchParams }: { searchParams: Props["searchParams"]
 
   return (
     <>
+      <Tabs locale={locale} dict={dict} active="enquiries" />
       <div className="flex flex-wrap items-end justify-between gap-5">
         <div>
           <h1 className="text-[clamp(2.4rem,4.6vw,3.6rem)] leading-[1.02]">{t.title}</h1>

@@ -79,8 +79,9 @@ not yet chosen: keep checkout configurable.
     a clearly marked sample wedding can be explored. Language is display-only: switching never changes stored data
     (template tasks and default table names are stored as ids/blank and translated at render).
   - Every figure on the dashboard is computed from plan data (`src/lib/plan/selectors.ts`); never show invented statistics.
-  - AI assistant: `src/lib/assistant/` provider interface; only the demo provider exists (built-in bilingual guide,
-    replies in the language the question is written in). Swap in the AI Flow provider once its endpoint and key are given.
+  - AI assistant: answers only from the approved Q&A Index (`src/lib/assistant/kb/`, served by `/api/assistant`,
+    edited at `/[lang]/admin/knowledge`). Never hard-code answers in the frontend or dictionaries; never invent prices,
+    packages, policies or availability. Unknown questions get the hand-off to the team plus the enquiry form. See `docs/BACKEND.md`.
 - Wedding assessment and enquiries (Dec 2026): built, see `docs/BACKEND.md`.
   - Homepage invite → `/[lang]/assessment` (4 steps + review) → `POST /api/enquiries` → Supabase.
   - WhatsApp click-to-chat uses `NEXT_PUBLIC_WHATSAPP_NUMBER`. Never hard-code a number, and never say a message was sent: opening WhatsApp is not sending.

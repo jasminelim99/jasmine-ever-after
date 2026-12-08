@@ -42,3 +42,24 @@ export function EnvList({ names }: { names: string[] }) {
 
 export const adminControl =
   "min-h-11 w-full rounded-soft border border-line bg-paper px-3.5 text-[15px] text-brown placeholder:text-muted/60 focus:border-brown/60 focus:outline-none focus-visible:outline-2 focus-visible:outline-brown/40";
+
+/** Switch between the team's two areas. */
+export function AdminTabs({ items }: { items: { label: string; href: string; active: boolean }[] }) {
+  return (
+    <nav aria-label="Admin" className="mb-8 flex gap-1 border-b border-line">
+      {items.map((t) => (
+        <a
+          key={t.href}
+          href={t.href}
+          aria-current={t.active ? "page" : undefined}
+          className={clsx(
+            "-mb-px inline-flex min-h-11 items-center border-b-2 px-4 text-[15px] transition-colors",
+            t.active ? "border-brown text-brown" : "border-transparent text-muted hover:text-brown",
+          )}
+        >
+          {t.label}
+        </a>
+      ))}
+    </nav>
+  );
+}

@@ -2,35 +2,24 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import clsx from "clsx";
-import { ArrowUp, RotateCcw } from "lucide-react";
-import { demoAssistant } from "@/lib/assistant/demo";
-import { detectLanguage } from "@/lib/assistant/language";
-import type { AssistantProvider, ChatMessage, PlanContext } from "@/lib/assistant/types";
-import { countdown, guestCounts } from "@/lib/plan/selectors";
+import Link from "next/link";
+import { ArrowRight, ArrowUp, RotateCcw } from "lucide-react";
+import { replyLanguage } from "@/lib/assistant/kb/match";
+import { knowledgeAssistant, type AssistantProvider, type ChatMessage } from "@/lib/assistant/types";
+import { href } from "@/i18n/paths";
 import { usePlanner } from "./context";
-import { usePlan, useToday } from "./hooks";
 import { Button, PageHeader } from "./ui";
 
-/** Swapped for the AI Flow provider once its endpoint and key are configured. */
-const provider: AssistantProvider = demoAssistant;
+/** Answers come from the approved Q&A Index on the server. */
+const provider: AssistantProvider = knowledgeAssistant;
 
 export function AssistantView() {
   const { locale, t } = usePlanner();
   const a = t.app.assistant;
-  const plan = usePlan();
-  const today = useToday();
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [draft, setDraft] = useState("");
   const [busy, setBusy] = useState(false);
   const end = useRef<HTMLDivElement>(null);
-
-  const cd = countdown(plan, today);
-  const context: PlanContext = {
-    attending: guestCounts(plan).confirmed,
-    totalBudget: plan.profile.totalBudget,
-    currency: plan.profile.currency,
-    daysToGo: cd.kind === "future" ? cd.days : null,
-  };
 
   useEffect(() => {
     end.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
@@ -39,13 +28,15 @@ export function AssistantView() {
   const ask = async (text: string) => {
     const q = text.trim();
     if (!q || busy) return;
-    const history: ChatMessage[] = [...messages, { role: "user", text: q, lang: detectLanguage(q, locale) }];
-    setMessages(history);
+    setMessages((m) => [...m, { role: "user", text: q, lang: replyLanguage(q, locale) }]);
     setDraft("");
     setBusy(true);
     try {
-      const reply = await provider.reply(history, context, locale);
+      const reply = await provider.reply(q, locale);
       setMessages((m) => [...m, reply]);
+    } catch (error) {
+      const text = error instanceof Error && error.message === "rate_limited" ? a.rateLimited : a.error;
+      setMessages((m) => [...m, { role: "assistant", text, lang: locale }]);
     } finally {
       setBusy(false);
     }
@@ -69,12 +60,10 @@ export function AssistantView() {
           ) : undefined
         }
       />
-      {provider.mode === "demo" && (
-        <p className="mt-6 mb-8 flex flex-wrap items-center gap-3 text-[14px] text-muted">
-          <span className="rounded-full border border-taupe px-3 py-1 text-[12px] tracking-wide text-brown">{a.badge}</span>
-          {a.demoNote}
-        </p>
-      )}
+      <p className="mt-6 mb-8 flex flex-wrap items-center gap-3 text-[14px] text-muted">
+        <span className="rounded-full border border-taupe px-3 py-1 text-[12px] tracking-wide text-brown">{a.badge}</span>
+        {a.demoNote}
+      </p>
 
       <div className="flex flex-1 flex-col rounded-card border border-line bg-paper">
         <div className="flex-1 space-y-5 p-5 sm:p-8" aria-live="polite">
@@ -82,7 +71,7 @@ export function AssistantView() {
             {a.intro}
           </Bubble>
           {messages.map((m, i) => (
-            <Bubble key={i} who={m.role === "user" ? a.you : a.name} mine={m.role === "user"} lang={m.lang}>
+            <Bubble key={i} who={m.role === "user" ? a.you : a.name} mine={m.role === "user"} lang={m.lang} enquiry={m.enquiry ? { label: m.enquiry, href: href(locale, "/assessment") } : undefined}>
               {m.text}
             </Bubble>
           ))}
@@ -146,12 +135,12 @@ export function AssistantView() {
   );
 }
 
-function Bubble({ who, mine, lang, children }: { who: string; mine?: boolean; lang: string; children: string }) {
+function Bubble({ who, mine, lang, enquiry, children }: { who: string; mine?: boolean; lang: string; enquiry?: { label: string; href: string }; children: string }) {
   return (
     <div className={clsx("flex flex-col", mine ? "items-end" : "items-start")}>
       <span className="mb-1.5 text-[12px] text-muted">{who}</span>
       <p
-        lang={lang === "zh" ? "zh-Hans" : "en"}
+        lang={lang === "zh" ? "zh-Hans" : lang}
         className={clsx(
           "max-w-[min(36rem,88%)] rounded-[1.1rem] px-5 py-3.5 text-[15px] leading-relaxed whitespace-pre-line",
           mine ? "rounded-br-sm bg-brown text-ivory" : "rounded-bl-sm bg-beige text-brown",
@@ -159,6 +148,12 @@ function Bubble({ who, mine, lang, children }: { who: string; mine?: boolean; la
       >
         {children}
       </p>
+      {enquiry && (
+        <Link href={enquiry.href} className="mt-2 inline-flex min-h-10 items-center gap-2 rounded-full border border-brown/40 bg-paper px-4 text-[14px] text-brown transition-colors hover:bg-brown hover:text-ivory">
+          {enquiry.label}
+          <ArrowRight size={15} strokeWidth={1.5} aria-hidden="true" />
+        </Link>
+      )}
     </div>
   );
 }

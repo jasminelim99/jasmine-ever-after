@@ -25,7 +25,7 @@ export function Assistant({ locale, dict }: { locale: Locale; dict: Dictionary }
           </div>
         </div>
         <div className="reveal lg:justify-self-end">
-          <AssistantDemo labels={a} />
+          <AssistantDemo labels={a} locale={locale} />
         </div>
       </div>
     </section>

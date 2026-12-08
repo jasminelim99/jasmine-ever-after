@@ -82,11 +82,11 @@
     "assistant": {
       "title": "AI Wedding Assistant",
       "short": "AI Assistant",
-      "line": "Thoughtful answers to your planning questions.",
+      "line": "Answers from Jasmine Ever After's approved Q&A.",
       "points": [
-        "Planning, budget and guest questions",
-        "Traditions and timelines",
-        "Answers in English or 中文"
+        "Services, budget, venue and guest questions",
+        "Answers only from our approved knowledge base",
+        "English, 中文 or Bahasa Malaysia"
       ]
     }
   },
@@ -213,25 +213,17 @@
   },
   "assistant": {
     "title": "Your AI Wedding Assistant",
-    "line": "Ask anything about planning, budgets, guests or traditions, in English or 中文.",
+    "line": "Ask about our services, budgets, venues, guests and planning, in English, 中文 or Bahasa Malaysia. Answers come from our approved Q&A.",
     "cta": "Ask Your Wedding Assistant",
-    "demo": "Demo preview",
+    "demo": "Approved answers",
     "try": "Try a question",
     "name": "Wedding Assistant",
     "questions": [
-      {
-        "q": "When should we send invitations?",
-        "a": "Most couples send invitations six to eight weeks before the wedding, with save-the-dates four to six months ahead. Would you like a simple timeline for the rest of your stationery?"
-      },
-      {
-        "q": "How do we start our budget?",
-        "a": "Begin with your total, then give the largest share to venue and catering, which are usually the biggest costs. Keep about 10% aside for surprises. What total are you working with?"
-      },
-      {
-        "q": "Can you recommend a florist?",
-        "a": "I can't recommend specific vendors yet. I can help you prepare questions for florists and compare their quotes in your Vendors list."
-      }
-    ]
+      "What services do you provide?",
+      "Do I need to pay every year?",
+      "Can I track my wedding expenses?"
+    ],
+    "error": "The assistant couldn't reply just now. Please try again in a moment."
   },
   "pricing": {
     "title": "One Payment. Forever Yours.",
@@ -245,7 +237,7 @@
       "English and 中文",
       "AI Wedding Assistant with a fair monthly limit"
     ],
-    "aiNote": "Lifetime access covers the platform. The AI assistant has a monthly usage limit because it relies on third-party AI services.",
+    "aiNote": "Lifetime access covers the platform. AI usage may be subject to fair usage limits because it relies on third-party AI services.",
     "cta": "Start Planning"
   },
   "closing": {
@@ -289,7 +281,7 @@
         },
         {
           "q": "Is the AI assistant unlimited?",
-          "a": "No. It has a fair monthly usage limit, because it relies on third-party AI services."
+          "a": "AI usage may be subject to fair usage limits because it relies on third-party AI services. Please refer to the latest platform terms for the applicable limits."
         },
         {
           "q": "Which languages are supported?",
@@ -604,22 +596,24 @@
       "deleteHint": "Guests at this table become unseated."
     },
     "assistant": {
-      "line": "Ask in English or 中文. I reply in the language you write in.",
-      "badge": "Demo mode",
-      "demoNote": "Answers come from a small built-in planning guide until the AI service is connected.",
-      "placeholder": "Ask about invitations, budget, timeline…",
+      "line": "Ask in English, 中文 or Bahasa Malaysia. I reply in the language you write in.",
+      "badge": "Approved answers",
+      "demoNote": "Answers come only from Jasmine Ever After's approved Q&A. If something isn't covered, our wedding planning team will confirm it with you.",
+      "placeholder": "Ask about services, budget, venues, guests…",
       "send": "Send",
       "you": "You",
       "name": "Wedding Assistant",
       "suggestions": [
-        "When should we send invitations?",
-        "How should we split our budget?",
-        "How many tables do we need?",
-        "Can you recommend a florist?"
+        "What services do you provide?",
+        "How much does a wedding cost?",
+        "Can I arrange seating for my guests?",
+        "Is this a monthly subscription?"
       ],
-      "intro": "Hello. I'm here to help with your planning questions: timelines, budgets, guests and traditions.",
+      "intro": "Hello! I'm the Jasmine Ever After Wedding Assistant. Ask me about our services, budgets, venues, guests and planning.",
       "clear": "Clear conversation",
-      "typing": "Writing a reply…"
+      "typing": "Writing a reply…",
+      "error": "Sorry, I couldn't reply just now. Please try again in a moment.",
+      "rateLimited": "You've asked a lot of questions in a short time. Please wait a few minutes and try again."
     },
     "settings": {
       "line": "Your details, your photo and your data.",
@@ -952,6 +946,79 @@
       "notFound": "This enquiry doesn't exist or was removed."
     },
     "undecided": "Not decided",
-    "none": "—"
+    "none": "—",
+    "tabs": {
+      "enquiries": "Enquiries",
+      "knowledge": "Knowledge base"
+    },
+    "kb": {
+      "title": "Assistant knowledge base",
+      "line": "The AI Wedding Assistant answers only from switched-on questions in switched-on categories.",
+      "readOnly": "Read-only until the database is connected",
+      "readOnlyLine": "You're seeing the approved Customer Q&A Index V1.0 shipped with the site, which the assistant uses now. Connect Supabase to add and edit questions.",
+      "newEntry": "Add question",
+      "newCategory": "Add category",
+      "editCategory": "Edit category",
+      "search": "Search questions, answers or keywords",
+      "searchLabel": "Search",
+      "allCategories": "All categories",
+      "filter": "Filter",
+      "clear": "Clear",
+      "on": "On",
+      "off": "Off",
+      "turnOn": "Turn on",
+      "turnOff": "Turn off",
+      "edit": "Edit",
+      "enquiryBadge": "Enquiry link",
+      "categoryOff": "Category off",
+      "count": "{n} questions",
+      "countOne": "1 question",
+      "empty": "No questions match.",
+      "noEntries": "No questions in this category yet.",
+      "test": {
+        "title": "Try the assistant",
+        "line": "Ask as a customer would, to check which answer it gives.",
+        "placeholder": "e.g. Do you have wedding packages?",
+        "ask": "Ask",
+        "matched": "Answered from",
+        "fallback": "Not covered: the assistant hands over to the team.",
+        "small": "Greeting or thanks: no answer needed."
+      },
+      "form": {
+        "titleNew": "New question",
+        "titleEdit": "Edit question",
+        "category": "Category",
+        "sort": "Order",
+        "enabled": "Switched on (the assistant may use this answer)",
+        "showEnquiry": "Offer the Wedding Planning Enquiry Form under this answer",
+        "question": "Question",
+        "answer": "Approved answer",
+        "en": "English",
+        "zh": "简体中文",
+        "ms": "Bahasa Malaysia",
+        "optional": "optional",
+        "keywords": "Other ways customers ask",
+        "keywordsHint": "One per line, in any language. Phrases of two or more words, or three or more Chinese characters, count strongly.",
+        "save": "Save",
+        "cancel": "Cancel",
+        "back": "Knowledge base",
+        "saved": "Saved",
+        "nameEn": "Name (English)",
+        "nameZh": "Name (简体中文)",
+        "nameMs": "Name (Bahasa Malaysia)",
+        "categoryEnabled": "Switched on (questions in this category may be used)",
+        "notFound": "This question doesn't exist.",
+        "catNotFound": "This category doesn't exist.",
+        "failed": "Couldn't save. Please try again.",
+        "readOnly": "Editing needs the database."
+      },
+      "errors": {
+        "required": "Please fill this in.",
+        "tooLong": "This is too long.",
+        "category": "Please choose a category.",
+        "tooMany": "Up to 40 phrases, each under 80 characters.",
+        "sort": "Use a whole number."
+      }
+    }
   }
 }

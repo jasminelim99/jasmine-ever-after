@@ -3,7 +3,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { isAdmin } from "@/lib/admin/session";
 import { getStore, storageConfig, type EnquiryStore } from "@/lib/enquiry/store";
-import { EnvList, Notice } from "@/components/admin/ui";
+import { AdminTabs, EnvList, Notice } from "@/components/admin/ui";
 import { buttonBase, buttonStyles } from "@/components/ui/button-link";
 import { logout } from "../actions";
 
@@ -35,5 +35,16 @@ export function LogoutButton({ locale, label }: { locale: Locale; label: string 
         {label}
       </button>
     </form>
+  );
+}
+
+export function Tabs({ locale, dict, active }: { locale: Locale; dict: Dictionary; active: "enquiries" | "knowledge" }) {
+  return (
+    <AdminTabs
+      items={[
+        { label: dict.admin.tabs.enquiries, href: `/${locale}/admin/enquiries`, active: active === "enquiries" },
+        { label: dict.admin.tabs.knowledge, href: `/${locale}/admin/knowledge`, active: active === "knowledge" },
+      ]}
+    />
   );
 }

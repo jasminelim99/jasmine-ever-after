@@ -1,0 +1,1054 @@
+{
+ "version": "1.0",
+ "categories": [
+  {
+   "id": "general",
+   "name": {
+    "en": "General Wedding Planning",
+    "zh": "婚礼筹备常见问题",
+    "ms": "Perancangan Perkahwinan Umum"
+   },
+   "sort": 1,
+   "enabled": true
+  },
+  {
+   "id": "services",
+   "name": {
+    "en": "Wedding Planning Services",
+    "zh": "婚礼策划服务",
+    "ms": "Perkhidmatan Perancangan Perkahwinan"
+   },
+   "sort": 2,
+   "enabled": true
+  },
+  {
+   "id": "budget",
+   "name": {
+    "en": "Wedding Budget",
+    "zh": "婚礼预算",
+    "ms": "Bajet Perkahwinan"
+   },
+   "sort": 3,
+   "enabled": true
+  },
+  {
+   "id": "venue",
+   "name": {
+    "en": "Wedding Venue",
+    "zh": "婚礼场地",
+    "ms": "Tempat Perkahwinan"
+   },
+   "sort": 4,
+   "enabled": true
+  },
+  {
+   "id": "guests",
+   "name": {
+    "en": "Wedding Guest Management",
+    "zh": "宾客管理",
+    "ms": "Pengurusan Tetamu"
+   },
+   "sort": 5,
+   "enabled": true
+  },
+  {
+   "id": "style",
+   "name": {
+    "en": "Wedding Style & Inspiration",
+    "zh": "婚礼风格与灵感",
+    "ms": "Gaya & Inspirasi Perkahwinan"
+   },
+   "sort": 6,
+   "enabled": true
+  },
+  {
+   "id": "timeline",
+   "name": {
+    "en": "Wedding Timeline & Checklist",
+    "zh": "婚礼时间表与清单",
+    "ms": "Jadual & Senarai Semak Perkahwinan"
+   },
+   "sort": 7,
+   "enabled": true
+  },
+  {
+   "id": "platform",
+   "name": {
+    "en": "Platform & Account",
+    "zh": "平台与账户",
+    "ms": "Platform & Akaun"
+   },
+   "sort": 8,
+   "enabled": true
+  }
+ ],
+ "entries": [
+  {
+   "id": "A1",
+   "categoryId": "general",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "What is Jasmine Ever After?",
+    "zh": "Jasmine Ever After 是什么？",
+    "ms": "Apakah Jasmine Ever After?"
+   },
+   "answer": {
+    "en": "Jasmine Ever After is a wedding planning platform designed to help couples organise their wedding journey in one place.",
+    "zh": "Jasmine Ever After 是一个婚礼规划平台，帮助新人把整个婚礼筹备过程集中在一处整理。",
+    "ms": "Jasmine Ever After ialah platform perancangan perkahwinan yang membantu pasangan menguruskan perjalanan perkahwinan mereka di satu tempat."
+   },
+   "keywords": [
+    "who are you",
+    "about jasmine ever after",
+    "what is this platform",
+    "你们是谁",
+    "这是什么平台",
+    "siapa anda"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "A2",
+   "categoryId": "general",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "How can your platform help me?",
+    "zh": "你们的平台能怎样帮助我？",
+    "ms": "Bagaimana platform anda boleh membantu saya?"
+   },
+   "answer": {
+    "en": "You can manage your wedding budget, guest list, checklist, vendors, seating arrangements and important wedding details in one place.",
+    "zh": "您可以在同一处管理婚礼预算、宾客名单、筹备清单、供应商、座位安排以及重要的婚礼细节。",
+    "ms": "Anda boleh menguruskan bajet, senarai tetamu, senarai semak, vendor, susunan tempat duduk dan butiran penting perkahwinan di satu tempat."
+   },
+   "keywords": [
+    "what can the platform do",
+    "features",
+    "platform features",
+    "平台有什么功能",
+    "功能",
+    "ciri platform"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "A3",
+   "categoryId": "general",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Do I need wedding planning experience?",
+    "zh": "我需要有婚礼筹备经验吗？",
+    "ms": "Adakah saya perlu pengalaman merancang perkahwinan?"
+   },
+   "answer": {
+    "en": "Not at all! Our platform is designed to guide you through the planning process step by step.",
+    "zh": "完全不需要！我们的平台会一步一步引导您完成筹备过程。",
+    "ms": "Tidak sama sekali! Platform kami direka untuk membimbing anda langkah demi langkah sepanjang proses perancangan."
+   },
+   "keywords": [
+    "no experience",
+    "first time planning",
+    "beginner",
+    "没有经验",
+    "第一次筹备",
+    "tiada pengalaman"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "A4",
+   "categoryId": "general",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "When should I start planning my wedding?",
+    "zh": "我应该什么时候开始筹备婚礼？",
+    "ms": "Bilakah saya patut mula merancang perkahwinan?"
+   },
+   "answer": {
+    "en": "It depends on your wedding date, venue and requirements. Starting earlier gives you more time to organise everything.",
+    "zh": "这取决于您的婚期、场地和需求。越早开始，您就有越充裕的时间安排一切。",
+    "ms": "Ia bergantung pada tarikh perkahwinan, tempat dan keperluan anda. Bermula lebih awal memberi anda lebih masa untuk mengatur segalanya."
+   },
+   "keywords": [
+    "how early to plan",
+    "how long before",
+    "when to start",
+    "什么时候开始",
+    "提前多久",
+    "bila nak mula"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "A5",
+   "categoryId": "general",
+   "sort": 5,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I plan my wedding myself?",
+    "zh": "我可以自己筹备婚礼吗？",
+    "ms": "Bolehkah saya merancang perkahwinan sendiri?"
+   },
+   "answer": {
+    "en": "Yes! Our platform helps you organise your own wedding planning tasks and keep everything structured.",
+    "zh": "可以！我们的平台能帮助您整理自己的筹备任务，让一切井井有条。",
+    "ms": "Boleh! Platform kami membantu anda menguruskan tugasan perancangan sendiri dan memastikan semuanya tersusun."
+   },
+   "keywords": [
+    "diy wedding",
+    "plan on my own",
+    "自己筹备",
+    "自己办婚礼",
+    "rancang sendiri"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "B1",
+   "categoryId": "services",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "What services do you provide?",
+    "zh": "你们提供哪些服务？",
+    "ms": "Apakah perkhidmatan yang anda sediakan?"
+   },
+   "answer": {
+    "en": "Our enquiry form covers Full Wedding Planning, Wedding Concept & Theme Design, Venue Selection & Coordination, Wedding Decoration & Styling, Wedding Day Coordination, Wedding Timeline & Schedule, Budget Planning and Vendor Coordination.",
+    "zh": "我们的咨询表涵盖：全程婚礼策划、婚礼概念与主题设计、场地挑选与协调、婚礼布置与造型、婚礼当天统筹、婚礼流程与时间表、预算规划，以及供应商协调。",
+    "ms": "Borang pertanyaan kami merangkumi Perancangan Perkahwinan Penuh, Reka Bentuk Konsep & Tema, Pemilihan & Penyelarasan Tempat, Hiasan & Penggayaan Perkahwinan, Penyelarasan Hari Perkahwinan, Jadual & Aturcara Perkahwinan, Perancangan Bajet dan Penyelarasan Vendor."
+   },
+   "keywords": [
+    "what do you offer",
+    "your services",
+    "services list",
+    "服务项目",
+    "提供什么服务",
+    "perkhidmatan anda"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "B2",
+   "categoryId": "services",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Do you provide full wedding planning?",
+    "zh": "你们提供全程婚礼策划吗？",
+    "ms": "Adakah anda menyediakan perancangan perkahwinan penuh?"
+   },
+   "answer": {
+    "en": "Full Wedding Planning is one of the services available for enquiry. Please submit your requirements so our team can understand your needs.",
+    "zh": "全程婚礼策划是可咨询的服务之一。请提交您的需求，让我们的团队了解您的情况。",
+    "ms": "Perancangan Perkahwinan Penuh adalah salah satu perkhidmatan yang boleh ditanya. Sila hantar keperluan anda supaya pasukan kami dapat memahami keperluan anda."
+   },
+   "keywords": [
+    "full planning",
+    "wedding planner",
+    "plan everything for us",
+    "全程策划",
+    "婚礼策划师",
+    "perancang perkahwinan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "B3",
+   "categoryId": "services",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can I only request wedding decoration?",
+    "zh": "我可以只要求婚礼布置吗？",
+    "ms": "Bolehkah saya minta hiasan perkahwinan sahaja?"
+   },
+   "answer": {
+    "en": "Wedding Decoration & Styling is listed as an available service for enquiry.",
+    "zh": "婚礼布置与造型是可咨询的服务之一。",
+    "ms": "Hiasan & Penggayaan Perkahwinan disenaraikan sebagai perkhidmatan yang boleh ditanya."
+   },
+   "keywords": [
+    "decoration only",
+    "just decoration",
+    "styling",
+    "decor",
+    "只要布置",
+    "婚礼布置",
+    "hiasan sahaja",
+    "dekorasi"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "B4",
+   "categoryId": "services",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Do you provide wedding day coordination?",
+    "zh": "你们提供婚礼当天统筹吗？",
+    "ms": "Adakah anda menyediakan penyelarasan hari perkahwinan?"
+   },
+   "answer": {
+    "en": "Yes, Wedding Day Coordination is one of the services you can enquire about.",
+    "zh": "是的，婚礼当天统筹是您可以咨询的服务之一。",
+    "ms": "Ya, Penyelarasan Hari Perkahwinan adalah salah satu perkhidmatan yang boleh anda tanya."
+   },
+   "keywords": [
+    "day of coordination",
+    "day-of coordinator",
+    "on the day",
+    "当天统筹",
+    "婚礼当天",
+    "hari perkahwinan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "B5",
+   "categoryId": "services",
+   "sort": 5,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can I select multiple services?",
+    "zh": "我可以选择多项服务吗？",
+    "ms": "Bolehkah saya memilih lebih daripada satu perkhidmatan?"
+   },
+   "answer": {
+    "en": "Yes. You can select multiple services in the Wedding Planning Enquiry Form.",
+    "zh": "可以。您可以在婚礼策划咨询表中选择多项服务。",
+    "ms": "Boleh. Anda boleh memilih beberapa perkhidmatan dalam Borang Pertanyaan Perancangan Perkahwinan."
+   },
+   "keywords": [
+    "more than one service",
+    "several services",
+    "多项服务",
+    "几项服务",
+    "banyak perkhidmatan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "C1",
+   "categoryId": "budget",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "How much does a wedding cost?",
+    "zh": "办一场婚礼要多少钱？",
+    "ms": "Berapakah kos sebuah perkahwinan?"
+   },
+   "answer": {
+    "en": "Wedding costs depend on your location, guest count, venue, wedding style and selected services.",
+    "zh": "婚礼费用取决于地点、宾客人数、场地、婚礼风格以及所选服务。",
+    "ms": "Kos perkahwinan bergantung pada lokasi, bilangan tetamu, tempat, gaya perkahwinan dan perkhidmatan yang dipilih."
+   },
+   "keywords": [
+    "wedding cost",
+    "how much",
+    "price",
+    "prices",
+    "pricing",
+    "cost of wedding",
+    "多少钱",
+    "价格",
+    "费用",
+    "harga",
+    "berapa kos"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "C2",
+   "categoryId": "budget",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can you help me plan my budget?",
+    "zh": "你们能帮我规划预算吗？",
+    "ms": "Bolehkah anda membantu saya merancang bajet?"
+   },
+   "answer": {
+    "en": "Our platform includes a Budget Planner to help you organise estimated expenses, actual spending and your remaining budget.",
+    "zh": "我们的平台设有预算规划工具，帮助您整理预计开支、实际花费以及剩余预算。",
+    "ms": "Platform kami mempunyai Perancang Bajet untuk membantu anda menyusun anggaran perbelanjaan, perbelanjaan sebenar dan baki bajet."
+   },
+   "keywords": [
+    "budget planner",
+    "plan my budget",
+    "budget split",
+    "规划预算",
+    "预算规划",
+    "rancang bajet"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "C3",
+   "categoryId": "budget",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "What if my budget is limited?",
+    "zh": "如果我的预算有限怎么办？",
+    "ms": "Bagaimana jika bajet saya terhad?"
+   },
+   "answer": {
+    "en": "You can share your estimated budget with our team so we can better understand your requirements.",
+    "zh": "您可以告诉我们的团队您的预计预算，让我们更了解您的需求。",
+    "ms": "Anda boleh berkongsi anggaran bajet anda dengan pasukan kami supaya kami lebih memahami keperluan anda."
+   },
+   "keywords": [
+    "small budget",
+    "low budget",
+    "tight budget",
+    "预算不多",
+    "预算少",
+    "bajet kecil"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "C4",
+   "categoryId": "budget",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I track my wedding expenses?",
+    "zh": "我可以记录婚礼开支吗？",
+    "ms": "Bolehkah saya menjejak perbelanjaan perkahwinan?"
+   },
+   "answer": {
+    "en": "Yes. The Budget Planner is designed to help you track your wedding expenses.",
+    "zh": "可以。预算规划工具就是为了帮助您记录婚礼开支而设计的。",
+    "ms": "Boleh. Perancang Bajet direka untuk membantu anda menjejak perbelanjaan perkahwinan."
+   },
+   "keywords": [
+    "track spending",
+    "expense tracking",
+    "记录开支",
+    "记账",
+    "jejak perbelanjaan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "C5",
+   "categoryId": "budget",
+   "sort": 5,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Do you have fixed wedding packages?",
+    "zh": "你们有固定的婚礼配套吗？",
+    "ms": "Adakah anda mempunyai pakej perkahwinan tetap?"
+   },
+   "answer": {
+    "en": "Please contact our team or submit an enquiry to confirm the latest available packages and pricing.",
+    "zh": "请联系我们的团队或提交咨询，以确认最新的配套与价格。",
+    "ms": "Sila hubungi pasukan kami atau hantar pertanyaan untuk mengesahkan pakej dan harga terkini."
+   },
+   "keywords": [
+    "wedding package",
+    "packages",
+    "package price",
+    "配套",
+    "套餐",
+    "pakej",
+    "harga pakej",
+    "package prices"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "D1",
+   "categoryId": "venue",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can you help me find a wedding venue?",
+    "zh": "你们能帮我找婚礼场地吗？",
+    "ms": "Bolehkah anda membantu saya mencari tempat perkahwinan?"
+   },
+   "answer": {
+    "en": "Venue Selection & Coordination is one of the services available for enquiry.",
+    "zh": "场地挑选与协调是可咨询的服务之一。",
+    "ms": "Pemilihan & Penyelarasan Tempat adalah salah satu perkhidmatan yang boleh ditanya."
+   },
+   "keywords": [
+    "find a venue",
+    "venue search",
+    "找场地",
+    "婚宴场地",
+    "cari tempat",
+    "dewan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "D2",
+   "categoryId": "venue",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "What if I haven’t selected my venue?",
+    "zh": "如果我还没选好场地怎么办？",
+    "ms": "Bagaimana jika saya belum memilih tempat?"
+   },
+   "answer": {
+    "en": "That’s okay! You can indicate that you have not selected a venue yet in your enquiry.",
+    "zh": "没关系！您可以在咨询中注明尚未选定场地。",
+    "ms": "Tidak mengapa! Anda boleh nyatakan dalam pertanyaan bahawa anda belum memilih tempat."
+   },
+   "keywords": [
+    "no venue yet",
+    "haven't chosen venue",
+    "还没有场地",
+    "没选场地",
+    "belum ada tempat"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "D3",
+   "categoryId": "venue",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can you recommend venues?",
+    "zh": "你们可以推荐场地吗？",
+    "ms": "Bolehkah anda mencadangkan tempat perkahwinan?"
+   },
+   "answer": {
+    "en": "Please share your preferred location, guest count and requirements so our team can review your needs.",
+    "zh": "请告诉我们您理想的地点、宾客人数和需求，让我们的团队了解您的情况。",
+    "ms": "Sila kongsikan lokasi pilihan, bilangan tetamu dan keperluan anda supaya pasukan kami dapat menilai keperluan anda."
+   },
+   "keywords": [
+    "venue recommendation",
+    "suggest a venue",
+    "推荐场地",
+    "推荐酒店",
+    "cadangkan tempat"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "D4",
+   "categoryId": "venue",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Do you cover weddings outside Kuala Lumpur?",
+    "zh": "你们承办吉隆坡以外的婚礼吗？",
+    "ms": "Adakah anda menguruskan perkahwinan di luar Kuala Lumpur?"
+   },
+   "answer": {
+    "en": "Please share your preferred wedding location in the enquiry form so our team can confirm service availability.",
+    "zh": "请在咨询表中填写您理想的婚礼地点，我们的团队会确认是否能提供服务。",
+    "ms": "Sila nyatakan lokasi perkahwinan pilihan anda dalam borang pertanyaan supaya pasukan kami dapat mengesahkan ketersediaan perkhidmatan."
+   },
+   "keywords": [
+    "outside kl",
+    "outstation",
+    "penang",
+    "johor",
+    "other states",
+    "service area",
+    "吉隆坡以外",
+    "外地婚礼",
+    "槟城",
+    "新山",
+    "luar kl",
+    "negeri lain"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "E1",
+   "categoryId": "guests",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I manage my guest list?",
+    "zh": "我可以管理宾客名单吗？",
+    "ms": "Bolehkah saya menguruskan senarai tetamu?"
+   },
+   "answer": {
+    "en": "Yes. The platform includes a Guest Management feature to help you organise your wedding guests.",
+    "zh": "可以。平台设有宾客管理功能，帮助您整理婚礼宾客。",
+    "ms": "Boleh. Platform ini mempunyai ciri Pengurusan Tetamu untuk membantu anda menyusun tetamu perkahwinan."
+   },
+   "keywords": [
+    "guest list",
+    "guests",
+    "宾客名单",
+    "来宾名单",
+    "senarai tetamu"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "E2",
+   "categoryId": "guests",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I track RSVPs?",
+    "zh": "我可以追踪宾客回复（RSVP）吗？",
+    "ms": "Bolehkah saya menjejak RSVP?"
+   },
+   "answer": {
+    "en": "The Guest Management section is designed to help you manage guest information and RSVP status.",
+    "zh": "宾客管理功能可以帮助您管理宾客资料和出席回复状态。",
+    "ms": "Bahagian Pengurusan Tetamu direka untuk membantu anda mengurus maklumat tetamu dan status RSVP."
+   },
+   "keywords": [
+    "rsvp",
+    "attendance",
+    "who is coming",
+    "出席回复",
+    "出席",
+    "kehadiran"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "E3",
+   "categoryId": "guests",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I arrange seating for my guests?",
+    "zh": "我可以为宾客安排座位吗？",
+    "ms": "Bolehkah saya mengatur tempat duduk tetamu?"
+   },
+   "answer": {
+    "en": "Yes. The platform includes a Seating Arrangement feature for organising guest table assignments.",
+    "zh": "可以。平台设有座位安排功能，帮助您分配宾客桌次。",
+    "ms": "Boleh. Platform ini mempunyai ciri Susunan Tempat Duduk untuk menyusun meja tetamu."
+   },
+   "keywords": [
+    "seating plan",
+    "table plan",
+    "tables",
+    "座位",
+    "排桌",
+    "桌次",
+    "susunan meja",
+    "tempat duduk"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "E4",
+   "categoryId": "guests",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I record dietary requirements?",
+    "zh": "我可以记录宾客的饮食要求吗？",
+    "ms": "Bolehkah saya merekod keperluan pemakanan?"
+   },
+   "answer": {
+    "en": "The guest management process can be used to organise important guest details. Please confirm the available fields in your dashboard.",
+    "zh": "宾客管理功能可用来整理宾客的重要资料。请在您的规划页面中确认可用的栏位。",
+    "ms": "Proses pengurusan tetamu boleh digunakan untuk menyusun butiran penting tetamu. Sila sahkan medan yang tersedia di papan pemuka anda."
+   },
+   "keywords": [
+    "dietary",
+    "vegetarian",
+    "halal",
+    "allergy",
+    "饮食",
+    "素食",
+    "清真",
+    "过敏",
+    "pemakanan",
+    "vegetarian"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "F1",
+   "categoryId": "style",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "What wedding styles can I choose?",
+    "zh": "我可以选择哪些婚礼风格？",
+    "ms": "Apakah gaya perkahwinan yang boleh saya pilih?"
+   },
+   "answer": {
+    "en": "Our inspiration section includes Classic Elegance, Modern Minimalist, Garden Romance and Luxury Glamour.",
+    "zh": "我们的灵感专区包括：经典优雅、现代极简、花园浪漫与奢华璀璨。",
+    "ms": "Bahagian inspirasi kami merangkumi Classic Elegance, Modern Minimalist, Garden Romance dan Luxury Glamour."
+   },
+   "keywords": [
+    "wedding styles",
+    "themes",
+    "wedding theme ideas",
+    "inspiration",
+    "婚礼风格",
+    "主题",
+    "灵感",
+    "gaya perkahwinan",
+    "tema"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "F2",
+   "categoryId": "style",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can I have a Chinese modern wedding?",
+    "zh": "我可以办新中式婚礼吗？",
+    "ms": "Bolehkah saya mengadakan perkahwinan Cina moden?"
+   },
+   "answer": {
+    "en": "Yes, you can indicate Chinese Modern as your preferred wedding style in the enquiry form.",
+    "zh": "可以，您可以在咨询表中选择「新中式」作为您喜欢的婚礼风格。",
+    "ms": "Boleh, anda boleh memilih Chinese Modern sebagai gaya perkahwinan pilihan dalam borang pertanyaan."
+   },
+   "keywords": [
+    "chinese modern",
+    "modern chinese",
+    "新中式",
+    "中式婚礼",
+    "cina moden"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "F3",
+   "categoryId": "style",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can I choose more than one wedding style?",
+    "zh": "我可以选择多于一种婚礼风格吗？",
+    "ms": "Bolehkah saya memilih lebih daripada satu gaya perkahwinan?"
+   },
+   "answer": {
+    "en": "Yes. You can select multiple styles in the enquiry form.",
+    "zh": "可以。您可以在咨询表中选择多种风格。",
+    "ms": "Boleh. Anda boleh memilih beberapa gaya dalam borang pertanyaan."
+   },
+   "keywords": [
+    "multiple styles",
+    "mix styles",
+    "多种风格",
+    "混合风格",
+    "beberapa gaya"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "F4",
+   "categoryId": "style",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Can you help me design my wedding theme?",
+    "zh": "你们能帮我设计婚礼主题吗？",
+    "ms": "Bolehkah anda membantu mereka tema perkahwinan saya?"
+   },
+   "answer": {
+    "en": "Wedding Concept & Theme Design is one of the services available for enquiry.",
+    "zh": "婚礼概念与主题设计是可咨询的服务之一。",
+    "ms": "Reka Bentuk Konsep & Tema Perkahwinan adalah salah satu perkhidmatan yang boleh ditanya."
+   },
+   "keywords": [
+    "theme design",
+    "wedding concept",
+    "主题设计",
+    "婚礼概念",
+    "reka tema",
+    "konsep perkahwinan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "G1",
+   "categoryId": "timeline",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Where should I start planning?",
+    "zh": "我应该从哪里开始筹备？",
+    "ms": "Dari mana saya patut mula merancang?"
+   },
+   "answer": {
+    "en": "Start by confirming your wedding date, estimated budget, wedding location and expected number of guests.",
+    "zh": "先确定婚期、预计预算、婚礼地点以及预计宾客人数。",
+    "ms": "Mulakan dengan mengesahkan tarikh perkahwinan, anggaran bajet, lokasi dan jangkaan bilangan tetamu."
+   },
+   "keywords": [
+    "first step",
+    "where to begin",
+    "how to start planning",
+    "第一步",
+    "从哪里开始",
+    "langkah pertama"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "G2",
+   "categoryId": "timeline",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": true,
+   "question": {
+    "en": "Do I need to book my venue early?",
+    "zh": "我需要提早预订场地吗？",
+    "ms": "Adakah saya perlu menempah tempat awal?"
+   },
+   "answer": {
+    "en": "Venue availability depends on your preferred date and location. It is helpful to plan and enquire early.",
+    "zh": "场地档期取决于您理想的日期和地点，提早规划和咨询会比较有帮助。",
+    "ms": "Ketersediaan tempat bergantung pada tarikh dan lokasi pilihan anda. Adalah baik untuk merancang dan bertanya awal."
+   },
+   "keywords": [
+    "book venue early",
+    "venue booking",
+    "提早订场地",
+    "订场地",
+    "tempah awal"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "G3",
+   "categoryId": "timeline",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I track my wedding tasks?",
+    "zh": "我可以追踪婚礼筹备任务吗？",
+    "ms": "Bolehkah saya menjejak tugasan perkahwinan?"
+   },
+   "answer": {
+    "en": "Yes. The Wedding Checklist & Timeline feature helps you organise tasks and monitor your planning progress.",
+    "zh": "可以。婚礼清单与时间表功能可以帮助您整理任务并掌握筹备进度。",
+    "ms": "Boleh. Ciri Senarai Semak & Jadual Perkahwinan membantu anda menyusun tugasan dan memantau kemajuan perancangan."
+   },
+   "keywords": [
+    "checklist",
+    "to do list",
+    "task list",
+    "清单",
+    "待办",
+    "任务",
+    "senarai semak",
+    "tugasan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "G4",
+   "categoryId": "timeline",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I keep track of important dates?",
+    "zh": "我可以记录重要日期吗？",
+    "ms": "Bolehkah saya menjejak tarikh-tarikh penting?"
+   },
+   "answer": {
+    "en": "Yes. You can use your dashboard to organise important wedding dates and upcoming tasks.",
+    "zh": "可以。您可以在规划首页整理重要的婚礼日期和即将到来的任务。",
+    "ms": "Boleh. Anda boleh menggunakan papan pemuka untuk menyusun tarikh penting dan tugasan akan datang."
+   },
+   "keywords": [
+    "important dates",
+    "deadlines",
+    "countdown",
+    "重要日期",
+    "截止日期",
+    "倒数",
+    "tarikh penting"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "H1",
+   "categoryId": "platform",
+   "sort": 1,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Is this a monthly subscription?",
+    "zh": "这是按月订阅的吗？",
+    "ms": "Adakah ini langganan bulanan?"
+   },
+   "answer": {
+    "en": "Jasmine Ever After is planned as a one-time payment platform with lifetime access to the purchased planning tools.",
+    "zh": "Jasmine Ever After 计划采用一次性付款，购买后可终身使用所购买的规划工具。",
+    "ms": "Jasmine Ever After dirancang sebagai platform bayaran sekali dengan akses seumur hidup kepada alat perancangan yang dibeli."
+   },
+   "keywords": [
+    "subscription",
+    "monthly fee",
+    "one-time payment",
+    "lifetime",
+    "订阅",
+    "月费",
+    "一次性付款",
+    "终身",
+    "langganan",
+    "bayaran bulanan",
+    "bayaran sekali"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "H2",
+   "categoryId": "platform",
+   "sort": 2,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Do I need to pay every year?",
+    "zh": "我需要每年付费吗？",
+    "ms": "Adakah saya perlu membayar setiap tahun?"
+   },
+   "answer": {
+    "en": "No annual membership fee is planned.",
+    "zh": "目前没有计划收取年费。",
+    "ms": "Tiada yuran keahlian tahunan dirancang."
+   },
+   "keywords": [
+    "annual fee",
+    "yearly fee",
+    "renewal",
+    "年费",
+    "每年付费",
+    "续费",
+    "yuran tahunan"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "H3",
+   "categoryId": "platform",
+   "sort": 3,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Is the AI Wedding Assistant unlimited?",
+    "zh": "AI 婚礼助理可以无限使用吗？",
+    "ms": "Adakah Pembantu Perkahwinan AI tanpa had?"
+   },
+   "answer": {
+    "en": "AI usage may be subject to fair usage limits because it relies on third-party AI services. Please refer to the latest platform terms for the applicable limits.",
+    "zh": "由于 AI 依赖第三方服务，使用上可能设有合理使用限制。具体限制请参考最新的平台条款。",
+    "ms": "Penggunaan AI mungkin tertakluk kepada had penggunaan wajar kerana ia bergantung pada perkhidmatan AI pihak ketiga. Sila rujuk terma platform terkini untuk had yang berkenaan."
+   },
+   "keywords": [
+    "ai limit",
+    "unlimited questions",
+    "how many questions",
+    "ai usage",
+    "无限",
+    "使用限制",
+    "had ai",
+    "tanpa had"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "H4",
+   "categoryId": "platform",
+   "sort": 4,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can I use the platform on my phone?",
+    "zh": "我可以用手机使用这个平台吗？",
+    "ms": "Bolehkah saya menggunakan platform ini di telefon?"
+   },
+   "answer": {
+    "en": "The platform is designed to support desktop, tablet and mobile devices.",
+    "zh": "平台支持电脑、平板和手机使用。",
+    "ms": "Platform ini direka untuk menyokong komputer, tablet dan telefon mudah alih."
+   },
+   "keywords": [
+    "mobile",
+    "phone",
+    "tablet",
+    "ipad",
+    "app",
+    "手机",
+    "平板",
+    "telefon",
+    "aplikasi"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "id": "H5",
+   "categoryId": "platform",
+   "sort": 5,
+   "enabled": true,
+   "showEnquiry": false,
+   "question": {
+    "en": "Can my partner access the same wedding dashboard?",
+    "zh": "我的另一半可以使用同一个婚礼规划页面吗？",
+    "ms": "Bolehkah pasangan saya mengakses papan pemuka perkahwinan yang sama?"
+   },
+   "answer": {
+    "en": "Please refer to the account-sharing feature available in your current plan.",
+    "zh": "请参考您目前方案中提供的账户共享功能。",
+    "ms": "Sila rujuk ciri perkongsian akaun yang tersedia dalam pelan semasa anda."
+   },
+   "keywords": [
+    "share account",
+    "partner access",
+    "fiance",
+    "另一半",
+    "共享账户",
+    "伴侣",
+    "pasangan",
+    "kongsi akaun"
+   ],
+   "updatedAt": "2026-12-08T00:00:00.000Z"
+  }
+ ]
+}

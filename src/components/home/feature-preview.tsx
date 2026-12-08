@@ -137,8 +137,9 @@ export function FeaturePreview({ id, dict, locale }: { id: string; dict: Diction
     case "assistant":
       return (
         <div className="space-y-3">
-          <p className="ml-auto w-fit max-w-[85%] rounded-[1rem] rounded-br-sm bg-brown px-4 py-2.5 text-[13px] text-ivory">{a.assistant.suggestions[0]}</p>
-          <p className="line-clamp-3 max-w-[92%] rounded-[1rem] rounded-bl-sm bg-beige px-4 py-3 text-[13px] leading-relaxed">{dict.assistant.questions[0].a}</p>
+          {/* A preview only: real answers are written from the approved Q&A when the couple asks. */}
+          <p className="line-clamp-3 max-w-[92%] rounded-[1rem] rounded-bl-sm bg-beige px-4 py-3 text-[13px] leading-relaxed">{a.assistant.intro}</p>
+          <p className="ml-auto w-fit max-w-[85%] rounded-[1rem] rounded-br-sm bg-brown px-4 py-2.5 text-[13px] text-ivory">{dict.assistant.questions[0]}</p>
         </div>
       );
     default:

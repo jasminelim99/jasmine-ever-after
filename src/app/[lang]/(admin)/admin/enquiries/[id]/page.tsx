@@ -14,7 +14,7 @@ import { Notice, StatusPill, adminControl } from "@/components/admin/ui";
 import { selectChevron } from "@/components/ui/select-chevron";
 import { buttonBase, buttonStyles } from "@/components/ui/button-link";
 import { addNote, updateStatus } from "../../actions";
-import { LocalFileBanner, NoStorage, adminStore } from "../guard";
+import { LocalFileBanner, NoStorage, Tabs, adminStore } from "../guard";
 
 type Props = PageProps<"/[lang]/admin/enquiries/[id]">;
 
@@ -70,6 +70,7 @@ async function Detail({ params, searchParams }: { params: Props["params"]; searc
 
   return (
     <>
+      <Tabs locale={locale} dict={dict} active="enquiries" />
       {back}
       <div className="mt-4"><LocalFileBanner dict={dict} kind={store.kind} /></div>
       <div className="flex flex-wrap items-end justify-between gap-5">
