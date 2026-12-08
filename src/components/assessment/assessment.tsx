@@ -4,7 +4,7 @@ import clsx from "clsx";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
-import { ArrowLeft, ArrowRight, CalendarHeart, Check, MessageCircle, PencilLine } from "lucide-react";
+import { ArrowLeft, ArrowRight, CalendarHeart, Check, Mail, MessageCircle, PencilLine } from "lucide-react";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { intlLocale, type Locale } from "@/i18n/config";
 import { buttonBase, buttonStyles } from "@/components/ui/button-link";
@@ -35,6 +35,7 @@ export function Assessment({
   privacyHref,
   plannerHref,
   homeHref,
+  contact,
 }: {
   a: A;
   locale: Locale;
@@ -43,6 +44,8 @@ export function Assessment({
   privacyHref: string;
   plannerHref: string;
   homeHref: string;
+  /** The business's own contact details, from the central business configuration. */
+  contact: { phone: string; email: string; whatsappHref: string; mailHref: string };
 }) {
   const [draft, setDraft] = useState<Draft>(emptyDraft);
   const [step, setStep] = useState<Step>(1);
@@ -165,9 +168,55 @@ export function Assessment({
   const sending = outcome.kind === "sending";
 
   return (
-    <div ref={top} className="scroll-mt-28">
-      {/* Progress */}
-      <div className="mb-8 sm:mb-10">
+    <div ref={top} className="scroll-mt-28 lg:grid lg:grid-cols-[264px_minmax(0,1fr)] lg:items-start lg:gap-8">
+      {/* Desktop and iPad landscape: a champagne step rail, like the planner's sidebar */}
+      <aside className="sticky top-28 hidden flex-col rounded-card border border-line/70 bg-[linear-gradient(180deg,var(--color-paper)_0%,var(--color-cream)_45%,var(--color-champagne-soft)_100%)] p-6 shadow-paper lg:flex">
+        <p className="text-[12px] font-medium tracking-[0.16em] text-muted uppercase">{a.rail.title}</p>
+        <ol className="mt-5 space-y-1.5">
+          {[...a.stepNames, a.rail.review].map((name, i) => {
+            const n = i + 1;
+            const done = n < index;
+            const current = n === index;
+            return (
+              <li
+                key={name}
+                aria-current={current ? "step" : undefined}
+                className={clsx(
+                  "flex min-h-11 items-center gap-3 rounded-full px-3.5 text-[15px] transition-[background-color,box-shadow,color] duration-500",
+                  current ? "bg-paper text-brown shadow-[0_10px_24px_-16px_rgb(81_68_59/0.55)]" : done ? "text-brown" : "text-muted",
+                )}
+              >
+                <span
+                  aria-hidden="true"
+                  className={clsx(
+                    "flex size-6 shrink-0 items-center justify-center rounded-full text-[12px] lining-nums transition-colors duration-500",
+                    done ? "bg-gold text-paper" : current ? "bg-brown text-ivory" : "border border-gold/60 text-muted",
+                  )}
+                >
+                  {done ? <Check size={12} strokeWidth={2.6} /> : n}
+                </span>
+                {name}
+              </li>
+            );
+          })}
+        </ol>
+        <div className="mt-8 border-t border-line pt-6">
+          <p className="font-serif text-[20px] leading-snug">{a.rail.help}</p>
+          <p className="mt-1.5 text-[13px] leading-relaxed text-muted">{a.rail.helpLine}</p>
+          <a href={contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="mt-4 flex min-h-10 items-center gap-2.5 text-[14px] text-brown">
+            <MessageCircle size={16} strokeWidth={1.5} className="text-gold" aria-hidden="true" />
+            <span className="ink-link lining-nums">{contact.phone}</span>
+          </a>
+          <a href={contact.mailHref} className="flex min-h-10 items-center gap-2.5 text-[14px] text-brown">
+            <Mail size={16} strokeWidth={1.5} className="text-gold" aria-hidden="true" />
+            <span className="ink-link break-all">{contact.email}</span>
+          </a>
+        </div>
+      </aside>
+
+      <div>
+      {/* Phones and iPad portrait: progress bars across the top */}
+      <div className="mb-8 sm:mb-10 lg:hidden">
         <p className="text-[13px] font-medium tracking-[0.08em] text-muted uppercase" aria-live="polite">
           {step === "review" ? a.reviewStep : fill(a.stepOf, { n: step, total: 4 })}
         </p>
@@ -382,6 +431,16 @@ export function Assessment({
           </button>
         </div>
       </form>
+
+      <p className="mt-6 text-center text-[14px] leading-relaxed text-muted lg:hidden">
+        {a.rail.help}{" "}
+        <a href={contact.whatsappHref} target="_blank" rel="noopener noreferrer" className="ink-link whitespace-nowrap text-brown lining-nums">
+          WhatsApp {contact.phone}
+        </a>
+        {" · "}
+        <a href={contact.mailHref} className="ink-link break-all text-brown">{contact.email}</a>
+      </p>
+      </div>
     </div>
   );
 }

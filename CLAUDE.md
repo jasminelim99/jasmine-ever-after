@@ -84,6 +84,11 @@ not yet chosen: keep checkout configurable.
     packages, policies or availability. Unknown questions get the hand-off to the team plus the enquiry form. See `docs/BACKEND.md`.
 - Wedding assessment and enquiries (Dec 2026): built, see `docs/BACKEND.md`.
   - Homepage invite → `/[lang]/assessment` (4 steps + review) → `POST /api/enquiries` → Supabase.
-  - WhatsApp click-to-chat uses `NEXT_PUBLIC_WHATSAPP_NUMBER`. Never hard-code a number, and never say a message was sent: opening WhatsApp is not sending.
+  - Business details (brand, WhatsApp 018-204 4589, email, address) live only in `src/lib/business.ts`; every page reads them from there. Never copy them into components or dictionaries, and never say a WhatsApp message was sent: opening WhatsApp is not sending.
   - Admin "Wedding Enquiries" lives at `/[lang]/admin/enquiries`, behind an interim password. It is separate from the couple's planner.
   - Never show "Thank you" unless the record was actually stored. With no storage configured, say so honestly.
+- Packages and payment (Dec 2026): see `docs/BACKEND.md`.
+  - Two packages, Package 1 RM3,888 and Package 2 RM6,888, edited at `/[lang]/admin/packages`. Never invent package names, inclusions or features; prices show as `RM3,888` (`formatRM`).
+  - Payment is in person at the store only: no payment gateway, no online checkout, no bank details anywhere on the site.
+  - The team records payments and activates packages by hand at `/[lang]/admin/payments` (Not Purchased → Interested → Pending In-Store Payment → Paid → Access Activated). The rules are in `src/lib/packages/rules.ts`: activation needs a confirmed payment. Registration never grants a package.
+  - The privacy policy is `pages.privacy` in the dictionaries. Points still to confirm are marked "To be confirmed" on the page; never claim absolute security or certifications.

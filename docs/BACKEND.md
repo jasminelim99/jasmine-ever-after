@@ -30,12 +30,13 @@
 |---|---|---|
 | `SUPABASE_URL` (or `NEXT_PUBLIC_SUPABASE_URL`) | Saving enquiries | From the Supabase project settings |
 | `SUPABASE_SERVICE_ROLE_KEY` | Saving and reading enquiries on the server | Secret. Only `src/lib/enquiry/store.ts` uses it, and it never reaches the browser |
-| `NEXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp buttons | The business number, e.g. `+60 12-345 6789`. It is read at build time, so rebuild after changing it. Without it, the buttons are hidden and the page explains |
 | `ADMIN_PASSWORD` | Admin sign-in (interim) | 12+ characters |
 | `ADMIN_SESSION_SECRET` | Signing the admin cookie | 32+ random characters |
-| `ENQUIRY_STORE=local-file` | Trying the flow on a laptop only | Writes `.data/enquiries.json` (gitignored). It is refused when `NODE_ENV=production` and is not for real customer data |
+| `ENQUIRY_STORE=local-file` | Trying the flow on a laptop only | Writes `.data/enquiries.json`, `.data/knowledge.json` and `.data/packages.json` (gitignored). It is refused when `NODE_ENV=production` and is not for real customer data |
 
 `.env.example` lists these with empty values.
+
+The business's own contact details (WhatsApp 018-204 4589, email, address) are not environment variables: they live in `src/lib/business.ts`, the one place to change them.
 
 ## Database
 Run `supabase/migrations/0001_enquiries_and_accounts.sql` once in the Supabase SQL editor. It creates these tables:
@@ -90,3 +91,30 @@ Run `supabase/migrations/0001_enquiries_and_accounts.sql` once in the Supabase S
 - The English Q&A is the owner's V1.0, unchanged.
 - The 简体中文 and Bahasa Malaysia translations and the alternative phrasings were written for this build. Please review them in the admin area.
 - The FAQ page and the pricing note now use the same wording as answer H3 about fair usage limits.
+
+# Packages and in-store payment
+
+## What the customer sees
+- **Pricing (`/#pricing`)** shows the two packages from the `packages` table: Package 1 RM3,888 and Package 2 RM6,888. No package names, inclusions or features are added: the page says each package is explained at the store.
+- **How to purchase:** register and explore → contact us on WhatsApp → visit the store to confirm the package → pay in person; the team then activates the package.
+- There is **no payment gateway, no online payment page and no bank account detail** anywhere on the site.
+- If the packages cannot be read, the section asks people to contact us instead of showing a guessed price.
+
+## What the team does (`/[lang]/admin`)
+- **Packages** (`/admin/packages`): edit each package's price (whole ringgit), English and Chinese name, and whether it is shown. Saving refreshes the website at once (`updateTag("packages")`).
+- **Payments & Access** (`/admin/payments`): one record per customer, created by hand or from a wedding assessment ("Track package & payment" on the enquiry).
+  - Statuses: Not Purchased, Interested, Pending In-Store Payment, Paid, Access Activated.
+  - **Confirm payment** needs a chosen package, the amount received and a tick confirming it was paid in person at the store. It records the amount, date and receipt note.
+  - **Activate access** is only offered, and only accepted by the server, after payment is confirmed.
+  - Deactivating keeps the payment record. Moving a record back before Paid (correction or refund) clears the payment. Every change is kept in the record's history.
+  - The rules live in `src/lib/packages/rules.ts` and are tested in `packages.test.ts`. The database enforces the same rules (`paid_has_payment`, `active_has_activation`).
+
+## Accounts and access
+- Customer accounts are not open yet (`/login` and `/signup` say so). Registration is kept separate from purchase: signing up never creates or changes a `customer_packages` row, and there is no insert or update policy for customers.
+- When accounts open, link a record to the account (`customer_packages.user_id`) and check `has_active_package(auth.uid())` (SQL) or `hasActiveAccess()` (TypeScript) before giving paid access.
+
+## Database
+Run `supabase/migrations/0003_packages_and_in_store_payments.sql` after 0001 and 0002. It creates `packages` (public read, team write, seeded with the two confirmed packages) and `customer_packages` (team only; a customer may read their own record once linked).
+
+# Privacy policy
+`/[lang]/privacy` is built from `pages.privacy` in the dictionaries. It includes the owner's statement and describes what the platform actually collects: the assessment, WhatsApp hand-off, in-store payment records, the on-device planner, the assistant (questions not stored) and cookies (language, admin sign-in). Items marked **To be confirmed** must be reviewed before public launch: registered business name and number, hosting and database providers and data location, vendor sharing, retention periods, and PDPA 2010 obligations and response times.

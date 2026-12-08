@@ -1,7 +1,8 @@
 import { Suspense } from "react";
 import Link from "next/link";
-import { ArrowLeft, Mail, MessageCircle } from "lucide-react";
-import { getDictionary, getLocale } from "@/i18n/dictionaries";
+import { ArrowLeft, ArrowUpRight, Mail, MessageCircle } from "lucide-react";
+import { getDictionary, getLocale, type Dictionary } from "@/i18n/dictionaries";
+import type { Locale } from "@/i18n/config";
 import { href } from "@/i18n/paths";
 import { enquiryStatuses } from "@/lib/enquiry/options";
 import { formatPhone } from "@/lib/enquiry/phone";
@@ -10,7 +11,8 @@ import type { Enquiry } from "@/lib/enquiry/schema";
 import { formatDate, formatMediumDate } from "@/lib/format";
 import { parseISODate } from "@/lib/plan/dates";
 import { intlLocale } from "@/i18n/config";
-import { Notice, StatusPill, adminControl } from "@/components/admin/ui";
+import { getPackageStore } from "@/lib/packages/store";
+import { Notice, PaymentPill, StatusPill, adminControl } from "@/components/admin/ui";
 import { selectChevron } from "@/components/ui/select-chevron";
 import { buttonBase, buttonStyles } from "@/components/ui/button-link";
 import { addNote, updateStatus } from "../../actions";
@@ -124,6 +126,8 @@ async function Detail({ params, searchParams }: { params: Props["params"]; searc
             )}
           </section>
 
+          <PackageLink locale={locale} dict={dict} enquiryId={e.id} />
+
           <section className="rounded-card border border-line bg-paper p-6">
             <form action={updateStatus}>
               <input type="hidden" name="lang" value={locale} />
@@ -170,5 +174,30 @@ async function Detail({ params, searchParams }: { params: Props["params"]; searc
         </div>
       </div>
     </>
+  );
+}
+
+/** Where this couple is with a package: open their payment record, or start one from this assessment. */
+async function PackageLink({ locale, dict, enquiryId }: { locale: Locale; dict: Dictionary; enquiryId: string }) {
+  const t = dict.admin.pay;
+  const store = getPackageStore();
+  if (!store.editable) return null;
+  const record = (await store.listCustomers().catch(() => [])).find((c) => c.enquiryId === enquiryId);
+  return (
+    <section className="rounded-card border border-gold/40 bg-[linear-gradient(135deg,var(--color-champagne-soft),var(--color-paper))] p-6">
+      {record ? (
+        <Link href={href(locale, `/admin/payments/${record.id}`)} className="flex items-center justify-between gap-3">
+          <span>
+            <span className="block text-[13px] text-muted">{t.tracked}</span>
+            <span className="mt-1.5 block"><PaymentPill status={record.status} label={t.statuses[record.status]} /></span>
+          </span>
+          <ArrowUpRight size={18} strokeWidth={1.5} aria-hidden="true" />
+        </Link>
+      ) : (
+        <Link href={`${href(locale, "/admin/payments/new")}?enquiry=${encodeURIComponent(enquiryId)}`} className={`${buttonBase} ${buttonStyles.outline} w-full px-6`}>
+          {t.track}
+        </Link>
+      )}
+    </section>
   );
 }

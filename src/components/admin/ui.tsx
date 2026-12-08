@@ -1,6 +1,7 @@
 import clsx from "clsx";
 import type { ReactNode } from "react";
 import type { EnquiryStatus } from "@/lib/enquiry/options";
+import type { PaymentStatus } from "@/lib/packages/types";
 
 const tone: Record<EnquiryStatus, string> = {
   new: "bg-brown text-ivory border-brown",
@@ -46,14 +47,14 @@ export const adminControl =
 /** Switch between the team's two areas. */
 export function AdminTabs({ items }: { items: { label: string; href: string; active: boolean }[] }) {
   return (
-    <nav aria-label="Admin" className="mb-8 flex gap-1 border-b border-line">
+    <nav aria-label="Admin" className="mb-8 flex gap-1 overflow-x-auto border-b border-line">
       {items.map((t) => (
         <a
           key={t.href}
           href={t.href}
           aria-current={t.active ? "page" : undefined}
           className={clsx(
-            "-mb-px inline-flex min-h-11 items-center border-b-2 px-4 text-[15px] transition-colors",
+            "-mb-px inline-flex min-h-11 shrink-0 items-center border-b-2 px-4 text-[15px] whitespace-nowrap transition-colors",
             t.active ? "border-brown text-brown" : "border-transparent text-muted hover:text-brown",
           )}
         >
@@ -61,5 +62,21 @@ export function AdminTabs({ items }: { items: { label: string; href: string; act
         </a>
       ))}
     </nav>
+  );
+}
+
+const paymentTone: Record<PaymentStatus, string> = {
+  not_purchased: "bg-paper text-muted border-line",
+  interested: "bg-champagne-soft text-brown border-taupe/70",
+  pending_payment: "bg-[#f3e6e1] text-[#7d4f44] border-[#e3cbc2]",
+  paid: "bg-[linear-gradient(135deg,var(--color-champagne),var(--color-champagne-soft))] text-brown border-gold/60",
+  activated: "bg-[#e7ede3] text-[#4f6648] border-[#cfdcc8]",
+};
+
+export function PaymentPill({ status, label }: { status: PaymentStatus; label: string }) {
+  return (
+    <span className={clsx("inline-flex items-center rounded-full border px-3 py-1 text-[12px] font-medium whitespace-nowrap", paymentTone[status])}>
+      {label}
+    </span>
   );
 }

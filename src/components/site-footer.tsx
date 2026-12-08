@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { href } from "@/i18n/paths";
+import { business } from "@/lib/business";
 import { Logo } from "./logo";
 
 export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -17,6 +18,24 @@ export function SiteFooter({ locale, dict }: { locale: Locale; dict: Dictionary 
         <div>
           <Logo home={href(locale)} label={dict.brand} />
           <p className="mt-6 max-w-[16rem] font-serif text-[28px] leading-tight text-muted italic">{f.tagline}</p>
+          <div className="mt-8">
+            <h2 className="font-sans text-[13px] font-medium tracking-normal text-muted">{f.reach}</h2>
+            <ul className="mt-3 space-y-1 text-[15px]">
+              <li>
+                <a href={`https://wa.me/${business.whatsapp}`} target="_blank" rel="noopener noreferrer" className="ink-link inline-flex min-h-10 items-center lining-nums">
+                  WhatsApp {business.phone}
+                </a>
+              </li>
+              <li>
+                <a href={business.mailHref} className="ink-link inline-flex min-h-10 items-center break-all">
+                  {business.email}
+                </a>
+              </li>
+              <li className="pt-1 leading-relaxed text-muted">
+                <address className="not-italic">{business.address[locale]}</address>
+              </li>
+            </ul>
+          </div>
         </div>
         {cols.map((c) => (
           <div key={c.title}>

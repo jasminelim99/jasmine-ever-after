@@ -62,7 +62,7 @@ public site, to avoid decorative controls.
 - `guests` (name, group, RSVP invited | pending | confirmed | declined, dietary, phone, email, notes)
 - `vendors` (name, category, contact person, phone, email, quoted, agreed, payment status, notes)
 - `important_dates` (title, date, notes); dashboard also shows milestone tasks and payment due dates
-- `entitlements` (user id, product lifetime, provider, reference, purchased at); provider-agnostic
+- `customer_packages` (team-recorded package, in-store payment and activation; linked to a user once accounts open)
 - Assistant (see section 6): `assistant_conversations`, `assistant_messages`,
   `assistant_unanswered`, `assistant_handover_requests`, `assistant_usage` (for fair-use limits)
 
@@ -73,13 +73,13 @@ agreed or actual - payments. Countdown and progress are computed from saved data
 Suggested checklist: a template of about 40 tasks grouped 12+, 9, 6, 4, 2, 1 months and final week,
 dated from the wedding date at onboarding; the couple can edit, complete or delete any of them.
 
-## 5. Payments (pending provider)
-- Pricing page shows one lifetime plan, with a clear line separating lifetime platform access from
-  AI fair-use limits and third-party costs.
-- A `PaymentProvider` interface (create checkout, verify webhook, grant entitlement). Until a provider
-  is chosen the "Get lifetime access" button leads to a clearly labelled "checkout coming soon" or
-  contact step, and a config flag decides whether the app requires an entitlement.
-- Candidates once region and currency are confirmed: Stripe (one-time Checkout), or a local gateway.
+## 5. Packages and payment (in store only)
+- Two packages, Package 1 RM3,888 and Package 2 RM6,888, stored in `packages` and edited in admin.
+- Payment is made in person at the store. There is no payment gateway, no online checkout and no bank
+  details on the site; this replaces the earlier plan for a `PaymentProvider` and online checkout.
+- The team records each customer's package and payment in `customer_packages` and activates access by
+  hand after payment (Not Purchased → Interested → Pending In-Store Payment → Paid → Access Activated).
+  Registration is separate and never grants a package. Details in `docs/BACKEND.md`.
 
 ## 6. AI Wedding Assistant
 - Chat UI with suggested question categories, conversation history, follow-up questions,

@@ -38,13 +38,12 @@ export function LogoutButton({ locale, label }: { locale: Locale; label: string 
   );
 }
 
-export function Tabs({ locale, dict, active }: { locale: Locale; dict: Dictionary; active: "enquiries" | "knowledge" }) {
+const areas = ["enquiries", "payments", "packages", "knowledge"] as const;
+
+export function Tabs({ locale, dict, active }: { locale: Locale; dict: Dictionary; active: (typeof areas)[number] }) {
   return (
     <AdminTabs
-      items={[
-        { label: dict.admin.tabs.enquiries, href: `/${locale}/admin/enquiries`, active: active === "enquiries" },
-        { label: dict.admin.tabs.knowledge, href: `/${locale}/admin/knowledge`, active: active === "knowledge" },
-      ]}
+      items={areas.map((a) => ({ label: dict.admin.tabs[a], href: `/${locale}/admin/${a}`, active: active === a }))}
     />
   );
 }
