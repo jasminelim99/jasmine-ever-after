@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "title": "Jasmine Ever After · Plan Your Dream Wedding",
+    "description": "A premium wedding planning platform: budget, guests, checklist, vendors and an AI wedding assistant, beautifully organised in one place."
+  },
+  "brand": "Jasmine Ever After",
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "vendors": "Vendors",
+    "inspiration": "Inspiration",
+    "pricing": "Pricing",
+    "login": "Log in",
+    "getStarted": "Get Started",
+    "menu": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "allFeatures": "All features"
+  },
+  "features": {
+    "dashboard": { "title": "Wedding Dashboard", "short": "Dashboard", "line": "Your countdown, progress and next steps at a glance.", "points": ["Countdown to your day", "Overall planning progress", "Upcoming tasks and important dates"] },
+    "budget": { "title": "Budget Planner", "short": "Budget Planner", "line": "Plan, track and pay every ringgit with confidence.", "points": ["Estimated and actual costs by category", "Deposits, payments and balances", "Remaining budget, always up to date"] },
+    "guests": { "title": "Guest List", "short": "Guest List", "line": "Invitations, RSVPs and dietary needs in one list.", "points": ["Group guests by family, friends or work", "Track invited, pending, confirmed and declined", "Search and filter in seconds"] },
+    "checklist": { "title": "Wedding Checklist", "short": "Checklist", "line": "A timeline of tasks, dated from your wedding day.", "points": ["Suggested milestones from your date", "Priorities, due dates and notes", "Add, edit and tick off anything"] },
+    "vendors": { "title": "Vendor Management", "short": "Vendors", "line": "Quotes, contacts and payments for every vendor.", "points": ["Every vendor's contact in one place", "Quoted and agreed prices side by side", "Payment status for each booking"] },
+    "assistant": { "title": "AI Wedding Assistant", "short": "AI Assistant", "line": "Thoughtful answers to your planning questions.", "points": ["Planning, budget and guest questions", "Traditions and timelines", "Answers in English or 中文"] }
+  },
+  "hero": {
+    "title": "Plan Your Dream Wedding",
+    "subtitle": "Everything you need to plan your special day, beautifully organised in one place.",
+    "primary": "Start Planning",
+    "secondary": "Explore Features",
+    "alt": "A bride and groom embracing beneath her veil in a golden field"
+  },
+  "glance": {
+    "title": "Your Wedding at a Glance",
+    "line": "Everything that matters, the moment you sign in.",
+    "sample": "Sample wedding",
+    "couple": "Mei & Adam",
+    "daysToGo": "days to go",
+    "progress": "Planning progress",
+    "tasksDone": "{done} of {total} tasks done",
+    "upcoming": "Upcoming",
+    "done": "Done",
+    "dates": "Important dates",
+    "budget": "Budget",
+    "spent": "Spent",
+    "remaining": "Remaining",
+    "tasks": [
+      { "title": "Book the venue", "done": true },
+      { "title": "Choose the photographer", "done": true },
+      { "title": "Cake tasting", "done": false, "when": "Sat, 14 Dec" },
+      { "title": "Send invitations", "done": false, "when": "Fri, 3 Jan" }
+    ],
+    "importantDates": [
+      { "title": "Engagement dinner", "when": "21 Dec" },
+      { "title": "Venue balance due", "when": "15 Feb" },
+      { "title": "Final dress fitting", "when": "29 May" }
+    ],
+    "alt": "A long reception table dressed with flowers and candles"
+  },
+  "how": {
+    "title": "How It Works",
+    "steps": [
+      { "title": "Tell Us About Your Wedding", "line": "Your date, your budget, your vision.", "alt": "Hands with wedding rings resting on a peach rose bouquet" },
+      { "title": "Organise Your Wedding Plan", "line": "Tasks, guests and vendors fall into place.", "alt": "A ceremony aisle lined with roses and garden chairs" },
+      { "title": "Enjoy Your Journey to Your Big Day", "line": "Less stress, more moments worth keeping.", "alt": "Newlyweds kissing as guests throw confetti" }
+    ]
+  },
+  "inspiration": {
+    "title": "Wedding Inspiration",
+    "line": "Four moods to begin your story.",
+    "styles": {
+      "classic": { "title": "Classic Elegance", "alt": "A bride holding a soft blush bouquet beside the groom" },
+      "minimal": { "title": "Modern Minimalist", "alt": "A bright, minimal loft with sheer white curtains" },
+      "garden": { "title": "Garden Romance", "alt": "A ceremony arch draped in fabric and flowers outdoors" },
+      "luxury": { "title": "Luxury Glamour", "alt": "A grand ballroom set with round tables and chandeliers" }
+    }
+  },
+  "vendors": {
+    "title": "Find Your Wedding Vendors",
+    "line": "Keep every vendor you choose in one private organiser.",
+    "prev": "Previous",
+    "next": "Next",
+    "categories": {
+      "venues": "Wedding Venues",
+      "photographers": "Photographers",
+      "videographers": "Videographers",
+      "makeup": "Makeup Artists",
+      "florists": "Florists",
+      "planners": "Wedding Planners",
+      "boutiques": "Bridal Boutiques"
+    }
+  },
+  "assistant": {
+    "title": "Your AI Wedding Assistant",
+    "line": "Ask anything about planning, budgets, guests or traditions.",
+    "cta": "Ask Your Wedding Assistant",
+    "demo": "Demo preview",
+    "try": "Try a question",
+    "name": "Wedding Assistant",
+    "questions": [
+      { "q": "When should we send invitations?", "a": "Most couples send invitations six to eight weeks before the wedding, with save-the-dates four to six months ahead. Would you like a simple timeline for the rest of your stationery?" },
+      { "q": "How do we start our budget?", "a": "Begin with your total, then give the largest share to venue and catering, which are usually the biggest costs. Keep about 10% aside for surprises. What total are you working with?" },
+      { "q": "Can you recommend a florist?", "a": "I can't recommend specific vendors yet. I can help you prepare questions for florists and compare their quotes in your Vendors list." }
+    ],
+    "alt": "Two gold wedding bands on ivory linen"
+  },
+  "pricing": {
+    "title": "One Payment. Forever Yours.",
+    "line": "Lifetime access to the platform. No monthly or yearly fees.",
+    "plan": "Lifetime Access",
+    "priceSoon": "Launch price announced soon",
+    "once": "one-time payment",
+    "includes": [
+      "Every planning tool",
+      "Your wedding data kept private",
+      "English and 中文",
+      "AI Wedding Assistant with a fair monthly limit"
+    ],
+    "aiNote": "Lifetime access covers the platform. The AI assistant has a monthly usage limit because it relies on third-party AI services.",
+    "cta": "Start Planning"
+  },
+  "closing": {
+    "title": "Your forever begins here",
+    "cta": "Start Planning",
+    "alt": "A bride and groom walking hand in hand across hills at dusk"
+  },
+  "footer": {
+    "tagline": "Weddings, beautifully organised.",
+    "company": "Company",
+    "product": "Product",
+    "legal": "Legal",
+    "about": "About Us",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions",
+    "photos": "Photography: Unsplash (placeholder images)",
+    "rights": "© 2026 Jasmine Ever After"
+  },
+  "pages": {
+    "features": { "title": "Features", "line": "Six tools, one calm place." },
+    "about": {
+      "title": "About Us",
+      "body": [
+        "Jasmine Ever After is a wedding planning platform created for couples in Malaysia who want planning to feel as beautiful as the day itself.",
+        "Budget, guests, checklist, vendors and a helpful assistant, all in one elegant place, in English and 中文."
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        { "q": "What does lifetime access mean?", "a": "You pay once and keep access to the platform. There are no monthly or yearly fees." },
+        { "q": "Is the AI assistant unlimited?", "a": "No. It has a fair monthly usage limit, because it relies on third-party AI services." },
+        { "q": "Which languages are supported?", "a": "English and Simplified Chinese, across the whole platform. Switch at any time." },
+        { "q": "Is our wedding information private?", "a": "Yes. Only you can see your wedding plan." },
+        { "q": "Can we use it on our phones?", "a": "Yes. It works beautifully on iPhone, iPad and desktop." },
+        { "q": "Which currency is used?", "a": "Malaysian ringgit (RM) by default." }
+      ]
+    },
+    "contact": { "title": "Contact", "body": "Our contact details will be published here before launch." },
+    "privacy": { "title": "Privacy Policy", "body": "Our privacy policy is being prepared and will be published before launch." },
+    "terms": { "title": "Terms & Conditions", "body": "Our terms and conditions are being prepared and will be published before launch." },
+    "accounts": { "title": "Accounts open soon", "body": "Sign-up and log-in are almost ready. Please check back soon.", "back": "Back to home" },
+    "notFound": { "title": "Page not found", "back": "Back to home" }
+  }
+}

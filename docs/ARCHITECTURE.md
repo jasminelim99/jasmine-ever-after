@@ -14,7 +14,9 @@ Status: proposed on 8 December 2026, awaiting owner approval. Scope follows `doc
 | Styling | Tailwind CSS with brand tokens as CSS variables | One design system, easy to keep consistent |
 | UI primitives | shadcn/ui (Radix) restyled to the brand | Accessible dialogs, menus, selects, tabs out of the box |
 | Icons | Lucide (thin line icons) | Matches the minimalist line-icon brief |
-| Fonts | Cormorant Garamond (headings) + Manrope (body), via next/font | Editorial serif + clean sans, self-hosted |
+| Fonts | Cormorant Garamond (headings) + Manrope (body), with Noto Serif SC / Noto Sans SC for Chinese, via next/font | Editorial serif + clean sans, self-hosted |
+| Languages | `app/[lang]` routes + JSON dictionaries (no i18n library) + `proxy.ts` locale redirect | English default and Simplified Chinese across the whole platform |
+| Currency | `Intl.NumberFormat`, MYR default | Malaysia first, other currencies by config |
 | Forms | React Hook Form + Zod | Validation shared between browser and server |
 | Database + auth | Supabase (Postgres, Auth, Row Level Security) | Real persistence, email login, and database-enforced privacy per wedding |
 | Data access | Next.js server actions + Supabase server client | No separate API server to run |
@@ -25,7 +27,8 @@ Status: proposed on 8 December 2026, awaiting owner approval. Scope follows `doc
 ## 3. Routes
 Marketing (public):
 - `/` homepage (sections A to J from the brief)
-- `/features`, `/vendors` (category guide, no listings), `/inspiration`, `/pricing`
+- `/features`; Vendors, Inspiration and Pricing are homepage sections (anchors) in v1.0
+- All routes are prefixed by language: `/en/...`, `/zh/...`
 - `/about`, `/faq`, `/contact`, `/privacy`, `/terms`
 
 Auth:

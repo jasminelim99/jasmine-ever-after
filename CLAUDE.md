@@ -51,4 +51,12 @@ fair-use limits; never promise unlimited AI or perpetual third-party services. P
 not yet chosen: keep checkout configurable.
 
 ## Status
-- Stage 1 (inspect + propose architecture): proposal written in `docs/ARCHITECTURE.md`, awaiting owner approval.
+- Stage 1 (architecture): approved.
+- Stage 2 (public website, EN + 中文): done on branch `claude/v1-build`, awaiting owner review.
+  - Languages: every route lives under `src/app/[lang]` (`en` default, `zh` = Simplified Chinese). All copy is in
+    `src/i18n/dictionaries/{en,zh}.json`; a test enforces that both files have the same keys. Never hard-code
+    user-facing text in components. `src/proxy.ts` redirects bare paths using the `jea_locale` cookie or browser language.
+    The dashboard, forms, notifications and AI assistant must use the same dictionaries; the assistant replies in the user's locale.
+  - Currency: MYR (RM) default via `src/lib/format.ts` (`formatMoney` takes any ISO currency for later markets).
+  - Photos: one manifest, `src/lib/images.ts`; files in `public/images/stock/`; credits in `docs/PHOTO-CREDITS.md`.
+  - Still placeholders: lifetime price, contact email, social links, Privacy/Terms text, login/signup (Stage 3).

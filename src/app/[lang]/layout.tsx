@@ -1,0 +1,57 @@
+import type { Metadata, Viewport } from "next";
+import { Cormorant_Garamond, Manrope, Noto_Sans_SC, Noto_Serif_SC } from "next/font/google";
+import { htmlLang, locales } from "@/i18n/config";
+import { getDictionary, getLocale } from "@/i18n/dictionaries";
+import "../globals.css";
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
+const notoSerifSC = Noto_Serif_SC({
+  weight: ["500", "600"],
+  variable: "--font-noto-serif-sc",
+  display: "swap",
+  preload: false,
+});
+const notoSansSC = Noto_Sans_SC({
+  weight: ["400", "500"],
+  variable: "--font-noto-sans-sc",
+  display: "swap",
+  preload: false,
+});
+
+export async function generateStaticParams() {
+  return locales.map((lang) => ({ lang }));
+}
+
+export async function generateMetadata(): Promise<Metadata> {
+  const dict = await getDictionary();
+  return {
+    title: dict.meta.title,
+    description: dict.meta.description,
+    alternates: { languages: { en: "/en", "zh-Hans": "/zh" } },
+  };
+}
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#f8f5f0",
+};
+
+export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
+  const locale = await getLocale();
+  return (
+    <html
+      lang={htmlLang[locale]}
+      className={`${cormorant.variable} ${manrope.variable} ${notoSerifSC.variable} ${notoSansSC.variable}`}
+    >
+      <body className="min-h-screen antialiased">{children}</body>
+    </html>
+  );
+}
