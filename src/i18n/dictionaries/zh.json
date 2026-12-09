@@ -11,7 +11,7 @@
     "inspiration": "灵感",
     "pricing": "价格",
     "login": "登录",
-    "getStarted": "开始规划",
+    "getStarted": "开始评估",
     "menu": "打开菜单",
     "close": "关闭菜单",
     "language": "语言",
@@ -93,7 +93,7 @@
   "hero": {
     "title": "规划您梦想中的婚礼",
     "subtitle": "打造一场美好婚礼所需的一切，都在这里用心整理。",
-    "primary": "开始规划",
+    "primary": "开始婚礼需求评估",
     "secondary": "探索功能",
     "alt": "柔和日光下，新郎在白色花拱旁轻吻新娘",
     "titleParts": [
@@ -244,7 +244,7 @@
   },
   "closing": {
     "title": "您的永恒，从这里开始",
-    "cta": "开始规划",
+    "cta": "开始婚礼需求评估",
     "alt": "两旁缀满鲜花的走道，通向白色花拱"
   },
   "footer": {

@@ -15,11 +15,11 @@ export default async function HomePage() {
   return (
     <>
       <Hero locale={locale} dict={dict} />
+      <AssessmentInvite locale={locale} dict={dict} />
       <FeatureIndex locale={locale} dict={dict} />
       <Glance locale={locale} dict={dict} />
       <HowItWorks dict={dict} />
       <Inspiration dict={dict} />
-      <AssessmentInvite locale={locale} dict={dict} />
       <Vendors locale={locale} dict={dict} />
       <Assistant locale={locale} dict={dict} />
       <Pricing locale={locale} dict={dict} />

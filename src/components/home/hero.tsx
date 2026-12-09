@@ -10,7 +10,7 @@ import { Photo } from "@/components/ui/photo";
 /**
  * Editorial hero.
  * Phone and tablet: a framed portrait above the headline, sized so the headline, one sentence
- * and Start Planning all sit in the first screen. Desktop: headline on ivory, the couple's
+ * and the assessment button all sit in the first screen. Desktop: headline on ivory, the couple's
  * portrait at full height beside it. The photograph is never tinted.
  */
 export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -46,7 +46,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <div aria-hidden="true" className="line-grow mt-8 hidden h-px w-28 bg-brown/35 sm:mt-10 lg:block" />
           <p className="rise rise-2 mt-4 max-w-[28rem] text-[16px] leading-relaxed text-pretty text-muted sm:mt-6 sm:text-[19px]">{h.subtitle}</p>
           <div className="rise rise-3 mt-6 flex flex-wrap items-center gap-x-7 gap-y-3 sm:mt-10">
-            <ButtonLink href={href(locale, "/plan")} className="group">
+            <ButtonLink href={href(locale, "/assessment")} className="group">
               {h.primary}
               <ArrowRight size={17} strokeWidth={1.5} aria-hidden="true" className="transition-transform duration-500 group-hover:translate-x-1" />
             </ButtonLink>

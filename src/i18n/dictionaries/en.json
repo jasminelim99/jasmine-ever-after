@@ -11,7 +11,7 @@
     "inspiration": "Inspiration",
     "pricing": "Pricing",
     "login": "Log in",
-    "getStarted": "Start Planning",
+    "getStarted": "Start Assessment",
     "menu": "Open menu",
     "close": "Close menu",
     "language": "Language",
@@ -93,7 +93,7 @@
   "hero": {
     "title": "Plan Your Dream Wedding",
     "subtitle": "Everything you need to create a beautiful celebration, thoughtfully organised in one place.",
-    "primary": "Start Planning",
+    "primary": "Start Your Wedding Assessment",
     "secondary": "Explore Features",
     "alt": "A bride and groom embracing beside a white floral arch in soft daylight",
     "titleParts": [
@@ -244,7 +244,7 @@
   },
   "closing": {
     "title": "Your Forever Begins Here",
-    "cta": "Start Planning",
+    "cta": "Start Your Wedding Assessment",
     "alt": "A flower-lined aisle leading to a white floral arch"
   },
   "footer": {

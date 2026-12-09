@@ -198,7 +198,7 @@ export function SiteHeader({
             </Link>
           </div>
           <Link
-            href={href(locale, "/plan")}
+            href={href(locale, "/assessment")}
             className="hidden min-h-11 items-center rounded-full bg-brown px-6 text-[14px] font-medium text-ivory transition-colors duration-500 hover:bg-[#3e332c] sm:inline-flex"
           >
             {labels.getStarted}
@@ -255,7 +255,7 @@ export function SiteHeader({
             <Link href={href(locale, "/login")} className="flex min-h-12 items-center justify-center rounded-full border border-brown/50">
               {labels.login}
             </Link>
-            <Link href={href(locale, "/plan")} className="flex min-h-12 items-center justify-center rounded-full bg-brown text-ivory">
+            <Link href={href(locale, "/assessment")} className="flex min-h-12 items-center justify-center rounded-full bg-brown text-ivory">
               {labels.getStarted}
             </Link>
           </div>

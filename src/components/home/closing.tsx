@@ -16,7 +16,7 @@ export function Closing({ locale, dict }: { locale: Locale; dict: Dictionary }) 
           <h2 className="mt-5 mx-auto max-w-5xl text-mega">{c.title}</h2>
         </div>
         <div className="reveal mt-10">
-          <ButtonLink href={href(locale, "/plan")}>{c.cta}</ButtonLink>
+          <ButtonLink href={href(locale, "/assessment")}>{c.cta}</ButtonLink>
         </div>
         <div className="curtain relative mx-auto mt-16 aspect-[4/5] w-full max-w-[520px] overflow-hidden rounded-t-full lg:mt-20">
           <Photo image={images.ceremony} alt={c.alt} sizes="(min-width: 640px) 520px, 100vw" />
