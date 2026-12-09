@@ -8,6 +8,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import type { Locale } from "@/i18n/config";
 import { href } from "@/i18n/paths";
 import { knowledgeAssistant, type ChatMessage } from "@/lib/assistant/types";
+import { SwanMark } from "@/components/swan";
 
 /** Sample questions answered live by the assistant, from the approved Q&A Index. */
 export function AssistantDemo({ labels, locale }: { labels: Dictionary["assistant"]; locale: Locale }) {
@@ -32,10 +33,7 @@ export function AssistantDemo({ labels, locale }: { labels: Dictionary["assistan
     <div className="w-full max-w-[520px] rounded-[1.5rem] border border-white/70 bg-paper/85 p-6 shadow-float backdrop-blur-xl sm:p-8">
       <div className="flex items-center justify-between gap-3 border-b border-line pb-5">
         <p className="flex items-center gap-3 font-serif text-[22px]">
-          <span aria-hidden="true" className="relative flex size-2.5">
-            <span className="absolute inset-0 animate-ping rounded-full bg-taupe opacity-60 motion-reduce:hidden" />
-            <span className="relative size-2.5 rounded-full bg-taupe" />
-          </span>
+          <SwanMark size={44} />
           {labels.name}
         </p>
         <span className="rounded-full border border-line px-3 py-1 text-[12px] text-muted">{labels.demo}</span>

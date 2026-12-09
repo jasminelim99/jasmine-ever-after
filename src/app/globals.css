@@ -172,6 +172,18 @@ html:lang(zh-Hans) body { line-height: 1.75; }
   }
 }
 
+/* The swan mascot: fades in, then drifts gently, as if on still water. */
+@keyframes swan-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes swan-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.swan-in { animation: swan-in 1.4s var(--ease-lux) both; }
+.swan-float { animation: swan-in 1.2s var(--ease-lux) both, swan-float 4.5s ease-in-out 1.2s infinite; }
+
 /* Photograph hover: a slow, slight zoom. */
 .zoom img { transition: transform 1.4s var(--ease-lux); }
 .zoom:hover img, .zoom:focus-visible img, .zoom:focus-within img { transform: scale(1.045); }
@@ -191,6 +203,6 @@ html:lang(zh-Hans) body { line-height: 1.75; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .rise, .unveil, .line-grow, .reveal, .curtain { animation: none !important; }
+  .rise, .unveil, .line-grow, .reveal, .curtain, .swan-in, .swan-float { animation: none !important; }
   .zoom img, .ink-link { transition: none; }
 }

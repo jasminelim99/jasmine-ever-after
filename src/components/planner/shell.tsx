@@ -1,5 +1,6 @@
 "use client";
 
+import { SwanMark } from "@/components/swan";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import clsx from "clsx";
@@ -163,9 +164,10 @@ export function PlannerShell({ children }: { children: ReactNode }) {
 
         <main className="mx-auto max-w-[1180px] px-5 pt-10 pb-24 sm:px-8 lg:px-12 lg:pt-14">
           {state === undefined ? (
-            <p className="py-32 text-center font-serif text-[22px] text-muted" aria-live="polite">
-              {t.app.common.loading}
-            </p>
+            <div className="flex flex-col items-center py-28 text-center" aria-live="polite">
+              <SwanMark size={104} priority className="swan-float shadow-paper" />
+              <p className="swan-in mt-7 font-serif text-[22px] text-muted">{t.app.common.loading}</p>
+            </div>
           ) : (
             children
           )}

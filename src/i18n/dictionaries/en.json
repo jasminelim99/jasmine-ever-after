@@ -1222,5 +1222,17 @@
       "tracked": "Package & payment record",
       "noStorage": "Payment records need the database. Once Supabase is connected you can record customers, confirm in-store payments and activate packages here."
     }
+  },
+  "mascot": {
+    "eyebrow": "Our signature",
+    "title": "Grace in every detail",
+    "line": "The swan is the symbol of Jasmine Ever After: elegance, romance and a love that lasts. It keeps you company at every step, from your first ideas to your wedding day.",
+    "values": [
+      "Elegance",
+      "Romance",
+      "Grace",
+      "Timeless beauty"
+    ],
+    "alt": "The Jasmine Ever After swan: a white swan with a champagne-gold crown, peonies and a satin ribbon on still water"
   }
 }

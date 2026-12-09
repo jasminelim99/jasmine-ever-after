@@ -1,5 +1,6 @@
 "use client";
 
+import { SwanMark } from "@/components/swan";
 import Link from "next/link";
 import { useState, type ChangeEvent, type ReactNode } from "react";
 import clsx from "clsx";
@@ -171,7 +172,10 @@ export function Dashboard() {
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_80%_at_0%_0%,rgb(233_222_208/0.55),transparent_60%)]" />
           <div className="relative">
             <p className="text-[12px] tracking-[0.24em] text-muted uppercase">{d.eyebrow}</p>
-            <p className="mt-6 text-[15px] text-muted">{d.welcome}</p>
+            <p className="mt-6 flex items-center gap-3 text-[15px] text-muted">
+              <SwanMark size={44} className="swan-in" />
+              {d.welcome}
+            </p>
             <h1 className="mt-1 text-[clamp(2.8rem,5.6vw,5.2rem)] leading-[0.98]">{names}</h1>
             <p className="mt-4 text-[15px]">
               {date && formatDate(date, locale)}

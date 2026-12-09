@@ -1,5 +1,6 @@
 "use client";
 
+import { SwanMark } from "@/components/swan";
 import clsx from "clsx";
 import { useEffect, useId, useRef, type ComponentProps, type ReactNode } from "react";
 import { X } from "lucide-react";
@@ -69,8 +70,9 @@ export function Ledger({ items }: { items: { label: string; value: ReactNode; hi
 
 export function Empty({ children, action }: { children: ReactNode; action?: ReactNode }) {
   return (
-    <div className="rounded-card border border-dashed border-taupe/80 px-6 py-14 text-center">
-      <p className="mx-auto max-w-sm font-serif text-[22px] leading-snug text-muted">{children}</p>
+    <div className="rounded-card border border-dashed border-taupe/80 px-6 py-12 text-center">
+      <SwanMark size={72} className="swan-in mx-auto opacity-90" />
+      <p className="mx-auto mt-5 max-w-sm font-serif text-[22px] leading-snug text-muted">{children}</p>
       {action && <div className="mt-6">{action}</div>}
     </div>
   );

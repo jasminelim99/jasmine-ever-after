@@ -9,6 +9,7 @@ import { knowledgeAssistant, type AssistantProvider, type ChatMessage } from "@/
 import { href } from "@/i18n/paths";
 import { usePlanner } from "./context";
 import { Button, PageHeader } from "./ui";
+import { SwanMark } from "@/components/swan";
 
 /** Answers come from the approved Q&A Index on the server. */
 const provider: AssistantProvider = knowledgeAssistant;
@@ -65,11 +66,26 @@ export function AssistantView() {
         {a.demoNote}
       </p>
 
-      <div className="flex flex-1 flex-col rounded-card border border-line bg-paper">
+      <div className="flex flex-1 flex-col overflow-hidden rounded-card border border-line bg-paper">
+        {/* Chat header: the swan is the assistant's face */}
+        <div className="flex items-center gap-3 border-b border-line bg-[linear-gradient(90deg,#f8ece6,var(--color-paper))] px-5 py-3.5 sm:px-8">
+          <SwanMark size={40} />
+          <p className="font-serif text-[19px] leading-tight">{a.name}</p>
+        </div>
         <div className="flex-1 space-y-5 p-5 sm:p-8" aria-live="polite">
-          <Bubble who={a.name} lang={locale}>
-            {a.intro}
-          </Bubble>
+          {messages.length === 0 ? (
+            <div className="flex flex-col items-center py-4 text-center sm:py-8">
+              <SwanMark size={112} className="swan-float shadow-paper" />
+              <p className="mt-5 font-serif text-[26px] leading-tight">{a.name}</p>
+              <p lang={locale === "zh" ? "zh-Hans" : locale} className="mt-3 max-w-lg text-[15px] leading-relaxed whitespace-pre-line text-muted">
+                {a.intro}
+              </p>
+            </div>
+          ) : (
+            <Bubble who={a.name} lang={locale}>
+              {a.intro}
+            </Bubble>
+          )}
           {messages.map((m, i) => (
             <Bubble key={i} who={m.role === "user" ? a.you : a.name} mine={m.role === "user"} lang={m.lang} enquiry={m.enquiry ? { label: m.enquiry, href: href(locale, "/assessment") } : undefined}>
               {m.text}
@@ -138,7 +154,10 @@ export function AssistantView() {
 function Bubble({ who, mine, lang, enquiry, children }: { who: string; mine?: boolean; lang: string; enquiry?: { label: string; href: string }; children: string }) {
   return (
     <div className={clsx("flex flex-col", mine ? "items-end" : "items-start")}>
-      <span className="mb-1.5 text-[12px] text-muted">{who}</span>
+      <span className="mb-1.5 flex items-center gap-2 text-[12px] text-muted">
+        {!mine && <SwanMark size={26} />}
+        {who}
+      </span>
       <p
         lang={lang === "zh" ? "zh-Hans" : lang}
         className={clsx(
