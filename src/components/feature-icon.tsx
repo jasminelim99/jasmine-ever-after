@@ -1,6 +1,7 @@
 import {
   Armchair,
   CalendarCheck,
+  ClipboardList,
   LayoutGrid,
   MessageCircleHeart,
   Settings2,
@@ -19,6 +20,7 @@ const icons = {
   seating: Armchair,
   assistant: MessageCircleHeart,
   settings: Settings2,
+  assessment: ClipboardList,
 } as const;
 
 /** Thin line icon for each planning tool. */

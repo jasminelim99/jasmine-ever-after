@@ -35,10 +35,12 @@ export function SiteHeader({
   locale,
   labels,
   features,
+  assessment,
 }: {
   locale: Locale;
   labels: Labels;
   features: { id: string; title: string; line: string }[];
+  assessment: { title: string; line: string };
 }) {
   const [open, setOpen] = useState(false);
   const [drop, setDrop] = useState(false);
@@ -97,7 +99,12 @@ export function SiteHeader({
     <header
       className={clsx(
         "sticky top-0 z-40 border-b transition-[background-color,border-color,backdrop-filter] duration-500",
-        clear ? "border-transparent bg-transparent" : "border-line/70 bg-ivory/90 backdrop-blur-md",
+        clear
+          ? "border-transparent bg-transparent"
+          : open
+            ? // No backdrop-filter while the mobile menu is open: it would trap the fixed menu inside the bar.
+              "border-line/70 bg-ivory"
+            : "border-line/70 bg-ivory/90 backdrop-blur-md",
       )}
     >
       <div className="mx-auto flex h-[76px] max-w-[1320px] items-center gap-6 px-5 sm:px-8">
@@ -135,6 +142,17 @@ export function SiteHeader({
               hidden={!drop}
               className="absolute top-full left-1/2 mt-3 w-[600px] -translate-x-1/2 rounded-card border border-line bg-paper p-3 shadow-float"
             >
+              <Link
+                href={href(locale, "/assessment")}
+                className="mb-1 flex items-center gap-3 rounded-xl border border-gold/30 bg-gradient-to-r from-[#f3ebe0] to-[#faf6f0] p-3 transition-colors hover:border-gold/60"
+              >
+                <FeatureIcon id="assessment" className="shrink-0 text-gold" size={22} />
+                <span className="min-w-0 flex-1">
+                  <span className="block text-[15px] font-medium">{assessment.title}</span>
+                  <span className="mt-0.5 block text-[13px] leading-snug text-muted">{assessment.line}</span>
+                </span>
+                <ChevronDown size={16} strokeWidth={1.6} className="-rotate-90 shrink-0 text-gold" aria-hidden="true" />
+              </Link>
               <ul className="grid grid-cols-2 gap-1">
                 {features.map((f) => (
                   <li key={f.id}>
@@ -208,6 +226,16 @@ export function SiteHeader({
             {labels.home}
           </Link>
           <p className="pt-5 pb-2 text-[13px] text-muted">{labels.features}</p>
+          <Link
+            href={href(locale, "/assessment")}
+            className="mb-1 flex min-h-12 items-center gap-3 rounded-xl border border-gold/30 bg-[#f3ebe0] px-3 py-2 text-[16px]"
+          >
+            <FeatureIcon id="assessment" size={20} className="shrink-0 text-gold" />
+            <span>
+              <span className="block">{assessment.title}</span>
+              <span className="block text-[13px] text-muted">{assessment.line}</span>
+            </span>
+          </Link>
           <ul className="grid grid-cols-2 gap-x-4 border-b border-line pb-4">
             {features.map((f) => (
               <li key={f.id}>
