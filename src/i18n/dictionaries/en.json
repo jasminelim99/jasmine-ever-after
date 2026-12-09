@@ -180,20 +180,22 @@
       "classic": {
         "title": "Classic Elegance",
         "line": "Timeless lace, white roses, soft light.",
-        "alt": "A smiling bride in a lace gown and long veil holding white roses"
+        "alt": "An indoor ceremony with tall windows, a crystal chandelier and a white floral arch"
       },
       "minimal": {
         "title": "Modern Minimalist",
-        "line": "Clean lines and quiet, airy spaces."
+        "line": "Clean lines and quiet, airy spaces.",
+        "alt": "A modern ceremony backdrop of curved white panels with minimal white flowers"
       },
       "garden": {
         "title": "Garden Romance",
         "line": "Blooms, open sky and golden afternoons.",
-        "alt": "A garden ceremony aisle leading to a draped white floral arch on a terrace"
+        "alt": "An outdoor terrace ceremony with a draped floral arch in white and blush roses"
       },
       "luxury": {
         "title": "Luxury Glamour",
-        "line": "Grand florals and mirrored aisles."
+        "line": "Grand florals and mirrored aisles.",
+        "alt": "A grand reception with crystal chandeliers, hanging florals and gold-accented chairs"
       }
     }
   },

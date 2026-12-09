@@ -2,7 +2,7 @@ import type { FeatureId } from "@/i18n/paths";
 
 /**
  * Every photograph the site uses, in one place: the Jasmine Ever After brand images
- * supplied by the owner (four scenes, three How It Works step photos and seven Features photos). To change one, replace the file in /public/images/brand/ (or add a
+ * supplied by the owner (four scenes, three How It Works step photos, four Inspiration venues and seven Features photos). To change one, replace the file in /public/images/brand/ (or add a
  * new file and point `src` at it) and update its size and focal point here.
  * Sections without a dedicated photograph use typography instead of stock images.
  */
@@ -28,6 +28,14 @@ export const images = {
 } satisfies Record<string, SiteImage>;
 
 export type ImageKey = keyof typeof images;
+
+/** The four Wedding Inspiration moods, one owner-supplied venue photograph each. */
+export const inspirationPhotos = {
+  classic: brand("inspiration-classic-elegance.jpg", "50% 50%", 760, 504),
+  minimal: brand("inspiration-modern-minimalist.jpg", "50% 55%", 761, 504),
+  garden: brand("inspiration-garden-romance.jpg", "45% 55%", 760, 505),
+  luxury: brand("inspiration-luxury-glamour.jpg", "50% 50%", 761, 505),
+} satisfies Record<string, SiteImage>;
 
 /** One owner-supplied photograph for each planning tool on the Features page (cut from the owner's set of seven). */
 export const featurePhotos = {
