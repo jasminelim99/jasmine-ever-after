@@ -11,7 +11,7 @@
     "inspiration": "Inspiration",
     "pricing": "Pricing",
     "login": "Log in",
-    "getStarted": "Start Assessment",
+    "getStarted": "Begin Now",
     "menu": "Open menu",
     "close": "Close menu",
     "language": "Language",
@@ -93,7 +93,7 @@
   "hero": {
     "title": "Plan Your Dream Wedding",
     "subtitle": "Everything you need to create a beautiful celebration, thoughtfully organised in one place.",
-    "primary": "Start Your Wedding Assessment",
+    "primary": "Tell Us Your Wedding Dreams",
     "secondary": "Explore Features",
     "alt": "A bride and groom embracing beside a white floral arch in soft daylight",
     "titleParts": [
@@ -244,7 +244,7 @@
   },
   "closing": {
     "title": "Your Forever Begins Here",
-    "cta": "Start Your Wedding Assessment",
+    "cta": "Tell Us Your Wedding Dreams",
     "alt": "A flower-lined aisle leading to a white floral arch"
   },
   "footer": {
@@ -259,7 +259,7 @@
     "terms": "Terms & Conditions",
     "photos": "Imagery © Jasmine Ever After",
     "rights": "© 2026 Jasmine Ever After",
-    "assessment": "Wedding Assessment",
+    "assessment": "Begin Your Dream Wedding",
     "reach": "Get in touch"
   },
   "pages": {
@@ -325,7 +325,7 @@
       "storeNote": "Packages are explained, confirmed and paid in person at our store.",
       "assessmentTitle": "Tell us about your wedding",
       "assessmentLine": "Share your date, guests and budget in four short steps, so we can prepare before we speak.",
-      "assessmentCta": "Start the Wedding Assessment"
+      "assessmentCta": "Begin Your Dream Wedding"
     },
     "privacy": {
       "title": "Privacy Policy",
@@ -347,7 +347,7 @@
             "We only collect what you choose to give us, for the purposes below."
           ],
           "list": [
-            "Wedding Assessment: the bride's and groom's names, WhatsApp number, email (optional), wedding location, date, celebration type, guest count, venue, the services and styles you are interested in, your budget range, planning progress and any notes. We use these to understand your wedding and to contact you about your enquiry. We ask for your consent before you send the form.",
+            "The Begin Your Dream Wedding form: the bride's and groom's names, WhatsApp number, email (optional), wedding location, date, celebration type, guest count, venue, the services and styles you are interested in, your budget range, planning progress and any notes. We use these to understand your wedding and to contact you about your enquiry. We ask for your consent before you send the form.",
             "WhatsApp: if you choose to message us on WhatsApp, the website only opens WhatsApp with your message written out. Nothing is sent until you tap Send in WhatsApp, and WhatsApp's own terms and privacy policy apply to that conversation.",
             "Packages and payment: when you buy a package at our store, our team records your name, contact details, the package, the amount paid, the payment date and a receipt reference, so we can confirm your purchase and activate your package. Payment is made in person at the store. We do not take card or bank details through this website.",
             "Wedding planner: your budget, guests, checklist, vendors and seating are currently saved only in your own browser on your device. They are not sent to us. You can download or delete them from Settings at any time.",
@@ -729,17 +729,17 @@
     "assistant": "Your concierge",
     "pricing": "Packages",
     "closing": "Begin",
-    "assessment": "Wedding assessment"
+    "assessment": "Begin your dream wedding"
   },
   "assessment": {
     "meta": {
-      "title": "Wedding Assessment · Jasmine Ever After",
+      "title": "Begin Your Dream Wedding · Jasmine Ever After",
       "description": "Tell us about your dream wedding — four short steps, and our team will be in touch."
     },
     "invite": {
       "title": "Tell Us About Your Dream Wedding",
       "line": "Share a little about your wedding plans so we can better understand your needs and help you get started.",
-      "cta": "Start Your Wedding Assessment",
+      "cta": "Begin Your Dream Wedding",
       "time": "Four short steps · about 3 minutes",
       "steps": [
         "About you",
@@ -748,7 +748,7 @@
         "Budget & planning"
       ]
     },
-    "title": "Your Wedding Assessment",
+    "title": "Begin Your Dream Wedding",
     "line": "Four short steps. Fields marked * are required.",
     "stepOf": "Step {n} of {total}",
     "reviewStep": "Final review",
@@ -785,7 +785,7 @@
     "back": "Previous",
     "next": "Continue",
     "toReview": "Review my details",
-    "submit": "Submit my assessment",
+    "submit": "Send my details",
     "submitting": "Sending…",
     "edit": "Edit",
     "selected": "{n} selected",
@@ -924,7 +924,7 @@
       "notConfiguredNoWa": "Online submissions aren't switched on yet. Your answers are still on this page; please try again later.",
       "errorTitle": "Your details weren't sent",
       "errorLine": "Something went wrong on our side and nothing was saved. Please try again in a moment.",
-      "rateLimited": "Several assessments were sent from here in a short time. Please wait a few minutes and try again.",
+      "rateLimited": "Several forms were sent from here in a short time. Please wait a few minutes and try again.",
       "offline": "We couldn't reach the server. Check your connection and try again.",
       "retry": "Try again"
     },
@@ -958,7 +958,7 @@
       "colon": ": "
     },
     "rail": {
-      "title": "Your assessment",
+      "title": "Your dream wedding",
       "review": "Review",
       "help": "Prefer to talk?",
       "helpLine": "We're happy to help on WhatsApp or by email."
