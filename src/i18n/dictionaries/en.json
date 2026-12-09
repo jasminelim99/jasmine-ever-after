@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Jasmine Ever After · Plan Your Dream Wedding",
+    "title": "Jasmine Ever After · Begin Your Dream Wedding",
     "description": "A premium wedding planning platform: budget, guests, checklist, vendors, seating and an AI wedding assistant, thoughtfully organised in one place."
   },
   "brand": "Jasmine Ever After",
@@ -91,13 +91,13 @@
     }
   },
   "hero": {
-    "title": "Plan Your Dream Wedding",
+    "title": "Begin Your Dream Wedding",
     "subtitle": "Everything you need to create a beautiful celebration, thoughtfully organised in one place.",
     "primary": "Tell Us Your Wedding Dreams",
     "secondary": "Explore Features",
     "alt": "A bride and groom embracing beside a white floral arch in soft daylight",
     "titleParts": [
-      "Plan Your",
+      "Begin Your",
       "Dream Wedding"
     ]
   },
