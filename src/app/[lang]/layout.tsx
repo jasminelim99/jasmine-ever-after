@@ -38,6 +38,15 @@ export async function generateMetadata(): Promise<Metadata> {
     title: dict.meta.title,
     description: dict.meta.description,
     alternates: { languages: { en: "/en", "zh-Hans": "/zh" } },
+    manifest: "/manifest.json",
+    // The swan app icon. favicon.ico (browser tab) comes from src/app/favicon.ico.
+    icons: {
+      icon: [{ url: "/icon-192.png", type: "image/png", sizes: "192x192" }],
+      apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+    },
+    appleWebApp: { capable: true, title: dict.brand, statusBarStyle: "default" },
+    // Next emits the newer mobile-web-app-capable; older iPadOS versions read only this one.
+    other: { "apple-mobile-web-app-capable": "yes" },
     openGraph: {
       type: "website",
       siteName: dict.brand,
