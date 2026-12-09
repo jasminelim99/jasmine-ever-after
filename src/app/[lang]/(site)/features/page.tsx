@@ -5,6 +5,9 @@ import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { featureIds, href, planPath } from "@/i18n/paths";
 import { FeatureIcon } from "@/components/feature-icon";
 import { ButtonLink } from "@/components/ui/button-link";
+import { Glance } from "@/components/home/glance";
+import { Vendors } from "@/components/home/vendors";
+import { Assistant } from "@/components/home/assistant";
 
 export async function generateMetadata(): Promise<Metadata> {
   const dict = await getDictionary();
@@ -19,7 +22,8 @@ export default async function FeaturesPage() {
         <h1 className="rise text-display">{dict.pages.features.title}</h1>
         <p className="rise rise-2 mt-5 max-w-md text-[18px] text-muted">{dict.pages.features.line}</p>
       </section>
-      <div className="mx-auto max-w-[1320px] px-5 pb-28 sm:px-8">
+      <Glance locale={locale} dict={dict} />
+      <div className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 lg:py-28">
         {featureIds.map((id, i) => {
           const f = dict.features[id];
           return (
@@ -60,6 +64,8 @@ export default async function FeaturesPage() {
           );
         })}
       </div>
+      <Vendors locale={locale} dict={dict} />
+      <Assistant locale={locale} dict={dict} />
     </>
   );
 }

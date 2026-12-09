@@ -88,7 +88,7 @@ export function SiteHeader({
   const scrolled = useSyncExternalStore(subscribeScroll, () => window.scrollY > 24, () => false);
   const clear = isHome && !scrolled && !open && !drop;
   const links = [
-    { label: labels.vendors, to: href(locale, "/#vendors") },
+    { label: labels.vendors, to: href(locale, "/features#vendor-directory") },
     { label: labels.inspiration, to: href(locale, "/#inspiration") },
     { label: labels.pricing, to: href(locale, "/#pricing") },
   ];

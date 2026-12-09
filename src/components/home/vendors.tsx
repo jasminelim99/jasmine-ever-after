@@ -20,7 +20,7 @@ export function Vendors({ locale, dict }: { locale: Locale; dict: Dictionary }) 
   const v = dict.vendors;
   const to = href(locale, "/features#vendors");
   return (
-    <section id="vendors" className="bg-beige py-24 lg:py-36">
+    <section id="vendor-directory" className="scroll-mt-20 bg-beige py-24 lg:py-36">
       <div className="mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-4">
           <div className="reveal">
