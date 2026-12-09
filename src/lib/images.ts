@@ -31,10 +31,10 @@ export type ImageKey = keyof typeof images;
 
 /** The four Wedding Inspiration moods, one owner-supplied venue photograph each. */
 export const inspirationPhotos = {
-  classic: brand("inspiration-classic-elegance.jpg", "50% 50%", 760, 504),
-  minimal: brand("inspiration-modern-minimalist.jpg", "50% 55%", 761, 504),
-  garden: brand("inspiration-garden-romance.jpg", "45% 55%", 760, 505),
-  luxury: brand("inspiration-luxury-glamour.jpg", "50% 50%", 761, 505),
+  classic: brand("inspiration-classic-elegance.jpg", "50% 50%", 1672, 941),
+  minimal: brand("inspiration-modern-minimalist.jpg", "50% 50%", 1671, 941),
+  garden: brand("inspiration-garden-romance.jpg", "50% 50%", 1671, 941),
+  luxury: brand("inspiration-luxury-glamour.jpg", "50% 50%", 1670, 941),
 } satisfies Record<string, SiteImage>;
 
 /** One owner-supplied photograph for each planning tool on the Features page (the owner's seven HD images; shown square so portrait and landscape shots match). */

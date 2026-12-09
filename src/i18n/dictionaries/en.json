@@ -180,22 +180,22 @@
       "classic": {
         "title": "Classic Elegance",
         "line": "Timeless lace, white roses, soft light.",
-        "alt": "An indoor ceremony with tall windows, a crystal chandelier and a white floral arch"
+        "alt": "A grand ballroom ceremony with crystal chandeliers, ivory draping, floral urns and a candlelit marble aisle"
       },
       "minimal": {
         "title": "Modern Minimalist",
         "line": "Clean lines and quiet, airy spaces.",
-        "alt": "A modern ceremony backdrop of curved white panels with minimal white flowers"
+        "alt": "A bright reception under a white draped ceiling, with long tables, simple white flowers and champagne chairs"
       },
       "garden": {
         "title": "Garden Romance",
         "line": "Blooms, open sky and golden afternoons.",
-        "alt": "An outdoor terrace ceremony with a draped floral arch in white and blush roses"
+        "alt": "A garden ceremony with a pastel floral arch, flowing white curtains and a petal-strewn aisle on the lawn"
       },
       "luxury": {
         "title": "Luxury Glamour",
         "line": "Grand florals and mirrored aisles.",
-        "alt": "A grand reception with crystal chandeliers, hanging florals and gold-accented chairs"
+        "alt": "A dramatic ballroom reception with crystal chandeliers, hanging candles, purple and pink lighting and long banquet tables"
       }
     }
   },

@@ -24,7 +24,7 @@ export function Inspiration({ dict }: { dict: Dictionary }) {
             return (
               <li key={key} className={i % 2 ? "reveal sm:mt-20 lg:mt-32" : "reveal"}>
                 <figure>
-                  <div className="zoom relative aspect-[3/2] overflow-hidden rounded-card bg-beige shadow-paper">
+                  <div className="zoom relative aspect-[16/9] overflow-hidden rounded-card bg-beige shadow-paper">
                     <Photo image={inspirationPhotos[key]} alt={m.alt} sizes="(min-width: 1320px) 610px, (min-width: 640px) 50vw, 100vw" />
                   </div>
                   <figcaption className="mt-6 flex items-baseline gap-5">
