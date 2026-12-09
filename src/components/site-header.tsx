@@ -103,7 +103,15 @@ export function SiteHeader({
       <div className="mx-auto flex h-[76px] max-w-[1320px] items-center gap-6 px-5 sm:px-8">
         <Logo home={href(locale)} label={labels.brand} />
 
-        <nav className="ml-6 hidden items-center gap-8 lg:flex" aria-label={labels.brand} onClick={closeOnLink}>
+        <nav
+          className={clsx(
+            "ml-2 hidden items-center gap-6 rounded-full transition-[background-color,padding] duration-500 lg:flex xl:ml-6 xl:gap-8",
+            // Over the hero the last links can reach the photograph: the same soft backing as the right-hand group.
+            clear && "bg-paper/85 px-5 backdrop-blur-md",
+          )}
+          aria-label={labels.brand}
+          onClick={closeOnLink}
+        >
           <Link
             href={href(locale)}
             aria-current={isHome ? "page" : undefined}
