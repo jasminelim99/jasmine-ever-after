@@ -3,7 +3,8 @@ import clsx from "clsx";
 import { ArrowRight, Check } from "lucide-react";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 import { featureIds, href, planPath } from "@/i18n/paths";
-import { FeatureIcon } from "@/components/feature-icon";
+import { Photo } from "@/components/ui/photo";
+import { featurePhotos } from "@/lib/images";
 import { ButtonLink } from "@/components/ui/button-link";
 import { Glance } from "@/components/home/glance";
 import { Vendors } from "@/components/home/vendors";
@@ -33,16 +34,16 @@ export default async function FeaturesPage() {
               className="grid scroll-mt-28 items-center gap-10 border-t border-line py-14 md:grid-cols-2 md:gap-16 lg:py-20"
             >
               <div
-                aria-hidden="true"
                 className={clsx(
-                  "reveal flex aspect-[5/4] flex-col justify-between rounded-card p-8 sm:p-12",
-                  i % 2 ? "bg-champagne/60 md:order-2" : "bg-beige",
+                  "reveal relative aspect-[4/5] w-full overflow-hidden rounded-card bg-beige shadow-paper md:max-w-[520px]",
+                  i % 2 ? "md:order-2 md:justify-self-end" : "md:justify-self-start",
                 )}
               >
-                <FeatureIcon id={id} size={34} className="text-brown/70" />
-                <span className="font-serif text-[clamp(7rem,14vw,12rem)] leading-[0.8] font-light text-brown/85 lining-nums">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
+                <Photo
+                  image={featurePhotos[id]}
+                  alt={dict.pages.features.photoAlt[id]}
+                  sizes="(min-width: 768px) 520px, 100vw"
+                />
               </div>
               <div className="reveal">
                 <h2 className="text-h2">{f.title}</h2>

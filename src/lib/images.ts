@@ -1,6 +1,8 @@
+import type { FeatureId } from "@/i18n/paths";
+
 /**
  * Every photograph the site uses, in one place: the Jasmine Ever After brand images
- * supplied by the owner (four scenes plus three How It Works step photos). To change one, replace the file in /public/images/brand/ (or add a
+ * supplied by the owner (four scenes, three How It Works step photos and seven Features photos). To change one, replace the file in /public/images/brand/ (or add a
  * new file and point `src` at it) and update its size and focal point here.
  * Sections without a dedicated photograph use typography instead of stock images.
  */
@@ -26,6 +28,17 @@ export const images = {
 } satisfies Record<string, SiteImage>;
 
 export type ImageKey = keyof typeof images;
+
+/** One owner-supplied photograph for each planning tool on the Features page (cut from the owner's set of seven). */
+export const featurePhotos = {
+  dashboard: brand("wedding-dashboard.jpg", "50% 30%", 382, 506),
+  budget: brand("budget-planner.jpg", "50% 50%", 368, 506),
+  guests: brand("guest-management.jpg", "50% 55%", 382, 506),
+  checklist: brand("checklist-timeline.jpg", "50% 50%", 375, 506),
+  vendors: brand("vendor-management.jpg", "40% 50%", 504, 509),
+  seating: brand("seating-arrangement.jpg", "50% 50%", 480, 509),
+  assistant: brand("ai-wedding-assistant.jpg", "62% 50%", 533, 509),
+} satisfies Record<FeatureId, SiteImage>;
 
 /**
  * Places designed for photography the owner will supply later. While a slot is `null` the site

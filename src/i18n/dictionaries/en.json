@@ -266,7 +266,16 @@
     "features": {
       "title": "Features",
       "line": "Seven tools, one calm place.",
-      "open": "Open {name}"
+      "open": "Open {name}",
+      "photoAlt": {
+        "dashboard": "A bride and groom embracing beside white flowers",
+        "budget": "A wedding budget sheet in RM beside gold rings and a pen",
+        "guests": "A reception table with a guest name card and blush roses",
+        "checklist": "A wedding checklist notebook beside a calendar and flowers",
+        "vendors": "A floral ceremony arch and reception tables in soft daylight",
+        "seating": "Round reception tables with gold chairs",
+        "assistant": "A laptop showing the AI Wedding Assistant beside roses and coffee"
+      }
     },
     "about": {
       "title": "About Us",
