@@ -5,7 +5,7 @@ import { SwanArt } from "@/components/swan";
 export function BrandSwan({ dict }: { dict: Dictionary }) {
   const m = dict.mascot;
   return (
-    <section className="bg-[radial-gradient(ellipse_at_30%_50%,#f8ece6_0%,var(--color-ivory)_62%)]">
+    <section className="bg-[radial-gradient(ellipse_at_30%_50%,#f8ece6_0%,transparent_58%),linear-gradient(180deg,var(--color-cream)_0%,var(--color-ivory)_100%)]">
       <div className="mx-auto grid max-w-[1180px] items-center gap-8 px-5 py-20 sm:px-8 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-14 lg:py-28">
         <div className="reveal mx-auto w-full max-w-[300px] md:max-w-[420px]">
           <SwanArt alt={m.alt} sizes="(min-width: 768px) 420px, 300px" className="swan-in" />

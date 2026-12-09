@@ -14,9 +14,9 @@ export default async function HomePage() {
       <Hero locale={locale} dict={dict} />
       <AssessmentInvite locale={locale} dict={dict} />
       <HowItWorks dict={dict} />
-      <BrandSwan dict={dict} />
       <Inspiration dict={dict} />
       <Pricing locale={locale} dict={dict} />
+      <BrandSwan dict={dict} />
       <Closing locale={locale} dict={dict} />
     </>
   );
