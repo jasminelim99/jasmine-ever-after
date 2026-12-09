@@ -35,14 +35,14 @@ export default async function FeaturesPage() {
             >
               <div
                 className={clsx(
-                  "reveal relative aspect-[4/5] w-full overflow-hidden rounded-card bg-beige shadow-paper md:max-w-[520px]",
+                  "reveal relative aspect-square w-full overflow-hidden rounded-card bg-beige shadow-paper md:max-w-[560px]",
                   i % 2 ? "md:order-2 md:justify-self-end" : "md:justify-self-start",
                 )}
               >
                 <Photo
                   image={featurePhotos[id]}
                   alt={dict.pages.features.photoAlt[id]}
-                  sizes="(min-width: 768px) 520px, 100vw"
+                  sizes="(min-width: 768px) 560px, 100vw"
                 />
               </div>
               <div className="reveal">

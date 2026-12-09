@@ -37,15 +37,15 @@ export const inspirationPhotos = {
   luxury: brand("inspiration-luxury-glamour.jpg", "50% 50%", 761, 505),
 } satisfies Record<string, SiteImage>;
 
-/** One owner-supplied photograph for each planning tool on the Features page (cut from the owner's set of seven). */
+/** One owner-supplied photograph for each planning tool on the Features page (the owner's seven HD images; shown square so portrait and landscape shots match). */
 export const featurePhotos = {
-  dashboard: brand("wedding-dashboard.jpg", "50% 30%", 382, 506),
-  budget: brand("budget-planner.jpg", "50% 50%", 368, 506),
-  guests: brand("guest-management.jpg", "50% 55%", 382, 506),
-  checklist: brand("checklist-timeline.jpg", "50% 50%", 375, 506),
-  vendors: brand("vendor-management.jpg", "40% 50%", 504, 509),
-  seating: brand("seating-arrangement.jpg", "50% 50%", 480, 509),
-  assistant: brand("ai-wedding-assistant.jpg", "62% 50%", 533, 509),
+  dashboard: brand("wedding-dashboard.jpg", "50% 22%", 1086, 1449),
+  budget: brand("wedding-budget-planner.jpg", "50% 62%", 1086, 1448),
+  guests: brand("wedding-guest-management.jpg", "50% 62%", 1086, 1448),
+  checklist: brand("wedding-checklist-timeline.jpg", "50% 55%", 1086, 1448),
+  vendors: brand("wedding-vendor-management.jpg", "50% 45%", 1199, 1312),
+  seating: brand("wedding-seating-arrangement.jpg", "50% 55%", 1199, 1312),
+  assistant: brand("ai-wedding-assistant.jpg", "62% 50%", 1448, 1086),
 } satisfies Record<FeatureId, SiteImage>;
 
 /**
