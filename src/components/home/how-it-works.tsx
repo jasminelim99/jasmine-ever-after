@@ -22,8 +22,7 @@ export function HowItWorks({ dict }: { dict: Dictionary }) {
     <section className="bg-ivory py-24 lg:py-36">
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
         <div className="reveal">
-          <p className="eyebrow">{dict.eyebrows.how}</p>
-          <h2 className="mt-5 text-h2">{dict.how.title}</h2>
+          <h2 className="text-h2">{dict.how.title}</h2>
         </div>
         <ol className={clsx("grid gap-12 sm:grid-cols-3 sm:gap-8 lg:gap-14", withPhotos ? "mt-14 lg:mt-16" : "mt-14 lg:mt-20")}>
           {dict.how.steps.map((s, i) => {

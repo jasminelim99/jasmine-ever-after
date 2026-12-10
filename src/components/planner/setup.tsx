@@ -61,10 +61,12 @@ export function Setup() {
           </label>
           <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-4 sm:col-span-2">
             <Button type="submit">{s.start}</Button>
-            <span className="text-[14px] text-muted">{s.or}</span>
-            <Button variant="quiet" onClick={() => savePlan(samplePlan(new Date()))}>
-              {s.sample}
-            </Button>
+            <span className="flex items-center gap-x-6">
+              <span className="text-[14px] text-muted">{s.or}</span>
+              <Button variant="quiet" onClick={() => savePlan(samplePlan(new Date()))}>
+                {s.sample}
+              </Button>
+            </span>
           </div>
         </form>
       </div>

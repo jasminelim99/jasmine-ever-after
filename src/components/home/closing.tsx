@@ -12,8 +12,7 @@ export function Closing({ locale, dict }: { locale: Locale; dict: Dictionary }) 
     <section className="overflow-hidden bg-[linear-gradient(180deg,var(--color-ivory),var(--color-champagne))] pt-24 lg:pt-36">
       <div className="mx-auto max-w-[1320px] px-5 text-center sm:px-8">
         <div className="reveal">
-          <p className="eyebrow eyebrow-center">{dict.eyebrows.closing}</p>
-          <h2 className="mt-5 mx-auto max-w-5xl text-mega">{c.title}</h2>
+          <h2 className="mx-auto max-w-5xl text-mega">{c.title}</h2>
         </div>
         <div className="reveal mt-10">
           <ButtonLink href={href(locale, "/assessment")}>{c.cta}</ButtonLink>

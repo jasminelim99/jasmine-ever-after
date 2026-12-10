@@ -13,8 +13,7 @@ export function Assistant({ locale, dict }: { locale: Locale; dict: Dictionary }
       <div className="mx-auto grid max-w-[1320px] items-center gap-12 px-5 py-24 sm:px-8 lg:min-h-[760px] lg:grid-cols-2 lg:gap-20 lg:py-32">
         <div>
           <div className="reveal">
-          <p className="eyebrow">{dict.eyebrows.assistant}</p>
-          <h2 className="mt-5 text-h2">{a.title}</h2>
+          <h2 className="text-h2">{a.title}</h2>
         </div>
           <p className="reveal mt-5 max-w-md text-[17px] text-muted">{a.line}</p>
           <div className="reveal mt-10">

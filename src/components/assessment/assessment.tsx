@@ -438,7 +438,7 @@ export function Assessment({
           WhatsApp {contact.phone}
         </a>
         {" · "}
-        <a href={contact.mailHref} className="ink-link break-all text-brown">{contact.email}</a>
+        <a href={contact.mailHref} className="ink-link whitespace-nowrap text-brown">{contact.email}</a>
       </p>
       </div>
     </div>

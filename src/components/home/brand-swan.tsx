@@ -1,9 +1,20 @@
 import type { Dictionary } from "@/i18n/dictionaries";
+import type { CSSProperties } from "react";
 import { SwanArt } from "@/components/swan";
 
-/** A quiet introduction to the brand's swan: the artwork beside a short note and four values. */
+/** Splits a sentence into words (Chinese included) so each can brighten in turn as it scrolls by. */
+function words(text: string) {
+  return Array.from(new Intl.Segmenter(undefined, { granularity: "word" }).segment(text), (s) => s.segment);
+}
+
+/**
+ * A quiet introduction to the brand's swan: the artwork beside a short note and four values.
+ * The note is the page's one scroll-led moment: its words brighten one after another as the
+ * section passes (fully visible where scroll timelines or motion are unavailable).
+ */
 export function BrandSwan({ dict }: { dict: Dictionary }) {
   const m = dict.mascot;
+  const parts = words(m.line);
   return (
     <section className="bg-[radial-gradient(ellipse_at_30%_50%,#f8ece6_0%,transparent_58%),linear-gradient(180deg,var(--color-cream)_0%,var(--color-ivory)_100%)]">
       <div className="mx-auto grid max-w-[1180px] items-center gap-8 px-5 py-20 sm:px-8 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-14 lg:py-28">
@@ -11,9 +22,18 @@ export function BrandSwan({ dict }: { dict: Dictionary }) {
           <SwanArt alt={m.alt} sizes="(min-width: 768px) 420px, 300px" className="swan-in" />
         </div>
         <div className="reveal text-center md:text-left">
-          <p className="eyebrow eyebrow-center md:after:hidden">{m.eyebrow}</p>
-          <h2 className="mt-5 text-h2">{m.title}</h2>
-          <p className="mx-auto mt-5 max-w-md text-[17px] leading-relaxed text-muted md:mx-0">{m.line}</p>
+          <h2 className="text-h2">{m.title}</h2>
+          <p className="scrub mx-auto mt-6 max-w-lg font-serif text-[22px] leading-snug text-brown sm:text-[25px] md:mx-0" style={{ "--n": parts.length } as CSSProperties}>
+            {parts.map((w, i) =>
+              w.trim() ? (
+                <span key={i} className="scrub-word" style={{ "--i": i } as CSSProperties}>
+                  {w}
+                </span>
+              ) : (
+                w
+              ),
+            )}
+          </p>
           <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 md:justify-start">
             {m.values.map((v, i) => (
               <li key={v} className="flex items-center gap-6 font-serif text-[20px] text-brown/85">

@@ -12,8 +12,7 @@ export function AssessmentInvite({ locale, dict }: { locale: Locale; dict: Dicti
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
         <div className="reveal relative overflow-hidden rounded-card border border-line bg-[radial-gradient(ellipse_at_85%_15%,var(--color-paper)_0%,var(--color-champagne-soft)_55%,var(--color-champagne)_130%)] shadow-paper lg:grid lg:grid-cols-[1.05fr_1fr]">
           <div className="relative px-6 py-14 sm:px-12 sm:py-16 lg:px-16 lg:py-24">
-            <p className="eyebrow">{dict.eyebrows.assessment}</p>
-            <h2 className="mt-5 max-w-xl text-h2">{a.title}</h2>
+            <h2 className="max-w-xl text-h2">{a.title}</h2>
             <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted">{a.line}</p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
               <ButtonLink href={href(locale, "/assessment")} className="w-full sm:w-auto">

@@ -10,8 +10,7 @@ export function Glance({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
         <div className="flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
           <div className="reveal">
-          <p className="eyebrow">{dict.eyebrows.glance}</p>
-          <h2 className="mt-5 max-w-xl text-h2">{g.title}</h2>
+          <h2 className="max-w-xl text-h2">{g.title}</h2>
         </div>
           <p className="reveal max-w-xs text-[17px] text-muted">{g.line}</p>
         </div>

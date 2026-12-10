@@ -28,12 +28,11 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
       <div className="flex items-center px-5 pt-7 pb-12 sm:px-8 sm:pt-10 sm:pb-16 lg:pt-[120px] lg:pr-16 lg:pb-16 lg:pl-[max(2rem,calc((100vw-1320px)/2+2rem))]">
         <div className="max-w-[640px]">
-          <p className="rise eyebrow hidden lg:inline-flex">{dict.brand}</p>
           <h1
             className={
               zh
-                ? "rise text-[clamp(2.9rem,6.4vw,6.4rem)] text-brown lg:mt-7"
-                : "rise text-[clamp(3.1rem,9vw,8.6rem)] leading-[0.92] text-brown lg:mt-7"
+                ? "rise text-[clamp(2.9rem,6.4vw,6.4rem)] text-brown"
+                : "rise text-[clamp(3.1rem,9vw,8.6rem)] leading-[0.92] text-brown"
             }
           >
             {h.titleParts.map((part, i) => (

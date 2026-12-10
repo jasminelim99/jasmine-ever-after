@@ -42,6 +42,10 @@
 
 :root {
   color-scheme: light;
+  /* Browser surfaces in the palette: scrollbar, text caret and link underlines. */
+  scrollbar-color: var(--color-taupe) var(--color-ivory);
+  accent-color: var(--color-brown);
+  caret-color: var(--color-brown);
 }
 
 html {
@@ -61,6 +65,8 @@ body {
 }
 
 @layer base {
+  a { text-underline-offset: 0.22em; text-decoration-thickness: 1px; }
+
   h1,
   h2,
   h3 {
@@ -170,6 +176,31 @@ html:lang(zh-Hans) body { line-height: 1.75; }
     animation-timeline: view();
     animation-range: entry 0% cover 35%;
   }
+
+  /* Inspiration photographs: each settles from slightly smaller into its frame as it arrives. */
+  @keyframes settle {
+    from { transform: scale(0.9); opacity: 0.35; }
+    to { transform: none; opacity: 1; }
+  }
+  .settle {
+    animation: settle linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
+  }
+
+  /* The swan note: words brighten one after another as the sentence passes through the screen. */
+  @keyframes scrub {
+    from { opacity: 0.16; }
+    to { opacity: 1; }
+  }
+  .scrub { view-timeline-name: --scrub; }
+  .scrub-word {
+    animation: scrub linear both;
+    animation-timeline: --scrub;
+    animation-range:
+      cover calc(18% + 30% * var(--i) / var(--n))
+      cover calc(24% + 30% * var(--i) / var(--n));
+  }
 }
 
 /* The swan mascot: fades in, then drifts gently, as if on still water. */
@@ -186,7 +217,7 @@ html:lang(zh-Hans) body { line-height: 1.75; }
 
 /* Photograph hover: a slow, slight zoom. */
 .zoom img { transition: transform 1.4s var(--ease-lux); }
-.zoom:hover img, .zoom:focus-visible img, .zoom:focus-within img { transform: scale(1.045); }
+.zoom:hover img, .zoom:focus-visible img, .zoom:focus-within img { transform: scale(1.03); }
 
 /* Text link with an underline that draws in. */
 .ink-link {
@@ -203,6 +234,6 @@ html:lang(zh-Hans) body { line-height: 1.75; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .rise, .unveil, .line-grow, .reveal, .curtain, .swan-in, .swan-float { animation: none !important; }
+  .rise, .unveil, .line-grow, .reveal, .curtain, .settle, .scrub-word, .swan-in, .swan-float { animation: none !important; }
   .zoom img, .ink-link { transition: none; }
 }

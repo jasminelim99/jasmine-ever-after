@@ -14,24 +14,19 @@ export async function Pricing({ locale, dict }: { locale: Locale; dict: Dictiona
     <section id="pricing" className="scroll-mt-20 bg-[linear-gradient(180deg,var(--color-paper)_0%,var(--color-cream)_100%)]">
       <div className="mx-auto max-w-[1320px] px-5 py-24 sm:px-8 lg:py-36">
         <div className="text-center">
-          <p className="reveal eyebrow eyebrow-center">{dict.eyebrows.pricing}</p>
-          <h2 className="reveal mx-auto mt-5 max-w-4xl text-display">{p.title}</h2>
+          <h2 className="reveal mx-auto max-w-4xl text-display">{p.title}</h2>
           <p className="reveal mx-auto mt-6 max-w-lg text-[17px] text-muted">{p.line}</p>
         </div>
 
         <div className="reveal mx-auto mt-16 max-w-5xl">
           {packages && packages.length > 0 ? (
             <ul className={packages.length > 1 ? "grid gap-5 md:grid-cols-2" : "mx-auto grid max-w-md"}>
-              {packages.map((pkg, i) => (
+              {packages.map((pkg) => (
                 <li
                   key={pkg.id}
-                  className="relative overflow-hidden rounded-card border border-line bg-paper p-8 shadow-paper sm:p-10"
+                  className="rounded-card border border-line bg-paper p-8 shadow-paper sm:p-10"
                 >
-                  <span aria-hidden="true" className="absolute inset-x-0 top-0 h-[3px] bg-[linear-gradient(90deg,var(--color-gold),var(--color-brown))] opacity-70" />
-                  <p className="flex items-baseline justify-between gap-4">
-                    <span className="text-[12px] font-medium tracking-[0.16em] text-muted uppercase">{pkg.name[locale]}</span>
-                    <span aria-hidden="true" className="font-serif text-[26px] leading-none text-gold lining-nums">{String(i + 1).padStart(2, "0")}</span>
-                  </p>
+                  <p className="text-[12px] font-medium tracking-[0.16em] text-muted uppercase">{pkg.name[locale]}</p>
                   <p className="mt-8 font-serif text-[clamp(3rem,6vw,4.4rem)] leading-none lining-nums">{formatRM(pkg.price)}</p>
                   <p className="mt-3 text-[14px] text-muted">{p.currency}</p>
                   <p className="mt-8 rounded-soft bg-champagne-soft px-4 py-3 text-[14px] leading-relaxed text-brown">{p.details}</p>

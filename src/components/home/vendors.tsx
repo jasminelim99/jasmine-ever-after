@@ -24,8 +24,7 @@ export function Vendors({ locale, dict }: { locale: Locale; dict: Dictionary }) 
       <div className="mx-auto grid max-w-[1320px] gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-4">
           <div className="reveal">
-          <p className="eyebrow">{dict.eyebrows.vendors}</p>
-          <h2 className="mt-5 text-h2">{v.title}</h2>
+          <h2 className="text-h2">{v.title}</h2>
         </div>
           <p className="reveal mt-5 max-w-sm text-[17px] text-muted">{v.line}</p>
           <Link href={href(locale, "/plan/vendors")} className="reveal ink-link mt-10 inline-flex items-center gap-2 text-[15px]">
