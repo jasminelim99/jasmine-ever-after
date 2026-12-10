@@ -8,6 +8,32 @@ function words(text: string) {
 }
 
 /**
+ * Units a heading may break between. The segmenter leaves some Chinese words as single
+ * characters (每|个), so single characters are paired up, a measure word stays with its noun and
+ * punctuation stays with the word before it: 优雅|藏在|每个细节|里。
+ */
+function phrases(text: string) {
+  const out: string[] = [];
+  let single = false;
+  for (const w of words(text)) {
+    const last = out.length - 1;
+    if (/^[\p{P}]$/u.test(w) && last >= 0) out[last] += w;
+    else if (last >= 0 && /^[每这那一各]个$/u.test(out[last]) && /\p{Script=Han}/u.test(w)) {
+      out[last] += w;
+      single = false;
+      continue;
+    }
+    else if (/^\p{Script=Han}$/u.test(w) && single) {
+      out[last] += w;
+      single = false;
+      continue;
+    } else out.push(w);
+    single = /^\p{Script=Han}$/u.test(w);
+  }
+  return out;
+}
+
+/**
  * A quiet introduction to the brand's swan: the artwork beside a short note and four values.
  * The note is the page's one scroll-led moment: its words brighten one after another as the
  * section passes (fully visible where scroll timelines or motion are unavailable).
@@ -22,8 +48,11 @@ export function BrandSwan({ dict }: { dict: Dictionary }) {
           <SwanArt alt={m.alt} sizes="(min-width: 768px) 420px, 300px" className="swan-in" />
         </div>
         <div className="reveal text-center md:text-left">
-          <h2 className="text-h2">{m.title}</h2>
-          <p className="scrub mx-auto mt-6 max-w-lg font-serif text-[22px] leading-snug text-brown sm:text-[25px] md:mx-0" style={{ "--n": parts.length } as CSSProperties}>
+          {/* Whole words stay together, so a Chinese heading never breaks inside a word such as 每个. */}
+          <h2 className="text-h2">
+            {phrases(m.title).map((w, i) => (w.trim() ? <span key={i} className="inline-block">{w}</span> : w))}
+          </h2>
+          <p className="scrub mx-auto mt-6 max-w-lg font-serif text-balance text-[22px] leading-snug text-brown sm:text-[25px] md:mx-0" style={{ "--n": parts.length } as CSSProperties}>
             {parts.map((w, i) =>
               w.trim() ? (
                 <span key={i} className="scrub-word" style={{ "--i": i } as CSSProperties}>
