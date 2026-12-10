@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Jasmine Ever After · 规划您梦想中的婚礼",
+    "title": "Jasmine Ever After · 梦想婚礼，由此开启",
     "description": "高端婚礼规划平台：预算、宾客、清单、供应商、座位安排与 AI 婚礼助理，一处优雅打理。"
   },
   "brand": "Jasmine Ever After",
@@ -91,14 +91,14 @@
     }
   },
   "hero": {
-    "title": "规划您梦想中的婚礼",
+    "title": "梦想婚礼，由此开启",
     "subtitle": "打造一场美好婚礼所需的一切，都在这里用心整理。",
     "primary": "说说您梦想中的婚礼",
     "secondary": "探索功能",
     "alt": "柔和日光下，新郎在白色花拱旁轻吻新娘",
     "titleParts": [
-      "规划您",
-      "梦想中的婚礼"
+      "梦想婚礼，",
+      "由此开启"
     ]
   },
   "index": {
@@ -107,7 +107,7 @@
     "open": "了解更多"
   },
   "glance": {
-    "title": "您的婚礼，一目了然",
+    "title": "婚礼筹备，尽在掌握",
     "line": "一本私密的婚礼手记，所有重要事项尽在眼前。",
     "sample": "示例婚礼",
     "couple": "Mei & Adam",
