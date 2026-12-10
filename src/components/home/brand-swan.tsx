@@ -34,7 +34,7 @@ function phrases(text: string) {
 }
 
 /**
- * A quiet introduction to the brand's swan: the artwork beside a short note and four values.
+ * A quiet introduction to the brand's swan: the artwork beside a heading and a short note.
  * The note is the page's one scroll-led moment: its words brighten one after another as the
  * section passes (fully visible where scroll timelines or motion are unavailable).
  */
@@ -63,14 +63,6 @@ export function BrandSwan({ dict }: { dict: Dictionary }) {
               ),
             )}
           </p>
-          <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 md:justify-start">
-            {m.values.map((v, i) => (
-              <li key={v} className="flex items-center gap-6 font-serif text-[20px] text-brown/85">
-                {i > 0 && <span aria-hidden="true" className="size-1 rounded-full bg-gold" />}
-                {v}
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
     </section>
